@@ -1,266 +1,336 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="meta.title">Bifrost DevOps - Real-environment DevOps training</title>
-  <meta name="description" data-i18n-attr="content:meta.description" content="Train against broken pipelines, opinionated clusters and real pressure. From juniors to seniors, solo or squad. No sanitized sandboxes.">
-  <meta name="theme-color" content="#0b2447">
-  <meta property="og:title" content="Bifrost DevOps">
-  <meta property="og:description" content="Friday deploys should not be a bet. Ours are not. Mostly.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/space-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/i18n.js" defer></script>
-  <script src="js/main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bifrost DevOps — Real-environment DevOps training</title>
+<meta name="description" content="Train on pipelines that fail, clusters with opinions and real pressure. From junior to SRE, solo or squad. Portfolio demo: plans and pricing are not live.">
+<meta name="theme-color" content="#edf2fb">
+<link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 </head>
-<body>
-  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+<body id="top">
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
-  <!-- ============ HEADER ============ -->
+<div class="top" id="top-panel">
+
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html">
-        <img src="assets/img/logo.svg" width="160" height="37" alt="Bifrost DevOps - Home" data-i18n-attr="alt:nav.home">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="Bifrost DevOps — home">
+        <strong>Bifrost</strong>
+        <svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true">
+          <path d="M8.5 1.4v14.2M1.4 8.5h14.2M3.5 3.5l10 10M13.5 3.5l-10 10" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
       </a>
 
-                <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Language">
-            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
-            <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
-          </div>
+      <div class="menu" id="primary-menu">
+        <nav class="nav" aria-label="Primary">
+          <a href="intelligence.html">Intelligence</a>
+          <a href="gauntlet.html">The Gauntlet</a>
+          <a href="ctf.html">CTF</a>
+          <a href="briefing.html">Briefing</a>
+          <a href="operations.html">Operations</a>
+        </nav>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
-              data-i18n-attr="aria-label:nav.open" aria-label="Open menu">
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Main">
-        <ul class="nav-list">
-          <li><a href="intelligence.html" data-i18n="nav.intelligence">Intelligence</a></li>
-          <li><a href="gauntlet.html" data-i18n="nav.gauntlet">The Gauntlet</a></li>
-          <li><a href="ctf.html" data-i18n="nav.ctf">CTF</a></li>
-          <li><a href="briefing.html" data-i18n="nav.briefing">Briefing</a></li>
-          <li><a href="operations.html" data-i18n="nav.operations">Operations</a></li>
-        </ul>
-        <div class="nav-actions">
-          <div class="nav-login-row"><a class="nav-login" href="login.html" data-i18n="nav.login">Log in</a><a class="btn btn-primary" href="signup.html" data-i18n="cta.initialize">Start</a></div>
+        <div class="header-actions">
+          <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Cambiar idioma">ES</button>
+          <a class="text-link bare" href="login.html" data-i18n="nav.login">Log in</a>
+          <a class="btn" href="signup.html" data-i18n="cta.initialize">Start</a>
         </div>
-      </nav>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 5.5h16M2 10h16M2 14.5h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
     </div>
   </header>
 
-  <main id="main">
-    <!-- ============ HERO ============ -->
-    <section class="hero container" aria-labelledby="hero-title">
-      <h1 class="hero-title" id="hero-title">
-        <span class="line" data-i18n="hero.l1">Friday Deploys</span>
-        <span class="line" data-i18n="hero.l2">Should Not Be Scary.</span>
-        <span class="line gradient-text" data-i18n="hero.l3">Ours Are. Mostly.</span>
-      </h1>
+  <section class="opening shell" aria-labelledby="hero-title">
+    <h1 id="hero-title">
+      <span data-i18n="hero.l1">Friday Deploys</span>
+      <span data-i18n="hero.l2">Should Not Be Scary.</span>
+      <span data-i18n="hero.l3">Ours Are. Mostly.</span>
+    </h1>
+  </section>
 
-      <div class="hero-copy">
-        <p>
-          <span data-i18n="hero.p1">The 2 AM pager buzz is not bad luck: it is your 6 PM deploy coming back for a visit. Your dashboards say everything is fine while a disk fills up for no good reason.</span>
-          <strong class="accent" data-i18n="hero.p1b">Ready to stop deploying with your eyes closed?</strong>
-        </p>
-        <p data-i18n="hero.p2">Most platforms? Sanitized sandboxes with a hint button. We drop you into an environment that behaves like production: inherited configs, noisy logs and things failing in chains.</p>
-        <p><strong class="accent" data-i18n="hero.p3">Fancy slides? No. Friday deploys that do not ruin Monday? Welcome home.</strong></p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="signup.html" data-i18n="cta.initialize">Start</a>
-          <a class="link-arrow" href="#tracks" data-i18n="hero.secondary">See the pillars</a>
+  <a class="scroll-cue" href="#intro" aria-label="Scroll to content">
+    <svg width="22" height="13" viewBox="0 0 22 13" aria-hidden="true">
+      <path d="M1.5 1.5 11 11l10-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</div>
+
+<main id="main">
+
+  <!-- intro -->
+  <section class="intro shell" id="intro" aria-label="What this is">
+    <div class="intro-grid">
+      <div class="reveal">
+        <p class="lead" data-i18n="hero.p1">The 2 AM pager buzz is not bad luck: it is your 6 PM deploy coming to collect.</p>
+        <p data-i18n="hero.p1b">Ready to stop deploying with your eyes closed?</p>
+      </div>
+      <div class="reveal">
+        <p data-i18n="hero.p2">Most platforms? Sanitized sandboxes with a hint button. We drop you into an environment that behaves like production.</p>
+      </div>
+      <div class="reveal">
+        <p data-i18n="hero.p3">Another wall certificate? No. Knowing how to recover production on a Friday? That yes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- tracks -->
+  <section class="section shell" id="tracks" aria-labelledby="tracks-title">
+    <div class="section-head">
+      <h2 id="tracks-title" data-i18n="tracks.title">Pick Your Poison</h2>
+      <p class="after" data-i18n="tracks.question">Where do you start?</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: a pipeline with three stages" data-alt-en="Reference illustration: a pipeline with three stages" data-alt-es="Ilustración de referencia: un pipeline de tres etapas">
+            <g fill="none" stroke="#468faf" stroke-width="1.6" stroke-linecap="round">
+              <path d="M14 50h20M54 50h18M94 50h18M134 50h12"/>
+              <rect x="34" y="34" width="20" height="32" rx="5"/><rect x="72" y="34" width="22" height="32" rx="5"/><rect x="112" y="34" width="22" height="32" rx="5"/>
+            </g>
+            <circle cx="44" cy="50" r="3.4" fill="#468faf"/><circle cx="83" cy="50" r="3.4" fill="#ff6b35"/><circle cx="123" cy="50" r="3.4" fill="#468faf"/>
+          </svg>
         </div>
+        <h3 data-i18n="t1.h">CI/CD Without Theater</h3>
+        <p data-i18n="t1.p">Pipelines that run where they should: fast, reliable and boring. No ten-approval chains nobody reads.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: stacked configuration blocks under version control" data-alt-en="Reference illustration: stacked configuration blocks under version control" data-alt-es="Ilustración de referencia: bloques de configuración versionados">
+            <g fill="none" stroke="#468faf" stroke-width="1.6">
+              <rect x="28" y="22" width="104" height="20" rx="5"/>
+              <rect x="28" y="48" width="104" height="20" rx="5"/>
+              <rect x="28" y="74" width="70" height="16" rx="5"/>
+            </g>
+            <g fill="#16425b" opacity=".5"><rect x="38" y="29" width="34" height="6" rx="3"/><rect x="38" y="55" width="48" height="6" rx="3"/></g>
+            <circle cx="120" cy="82" r="5" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <h3 data-i18n="t2.h">Infrastructure as Code</h3>
+        <p data-i18n="t2.p">If your infrastructure is not versioned, it does not exist. Terraform with real review and plans that do not surprise anyone.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: a cluster of nodes with one failing" data-alt-en="Reference illustration: a cluster of nodes with one failing" data-alt-es="Ilustración de referencia: un clúster de nodos con uno fallando">
+            <g fill="none" stroke="#468faf" stroke-width="1.6">
+              <circle cx="80" cy="50" r="14"/>
+              <circle cx="34" cy="30" r="9"/><circle cx="34" cy="70" r="9"/>
+              <circle cx="126" cy="30" r="9"/><circle cx="126" cy="70" r="9"/>
+              <path d="M43 36l24 9M43 64l24-9M117 36l-24 9M117 64l-24-9"/>
+            </g>
+            <circle cx="126" cy="70" r="9" fill="#ff6b35" opacity=".9"/>
+          </svg>
+        </div>
+        <h3 data-i18n="t3.h">Kubernetes Under Fire</h3>
+        <p data-i18n="t3.p">Manifests you still understand in December. Probes, limits and rollbacks that do not require a ritual.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: a metrics chart with an alert threshold" data-alt-en="Reference illustration: a metrics chart with an alert threshold" data-alt-es="Ilustración de referencia: un gráfico de métricas con umbral de alerta">
+            <g fill="none" stroke="#468faf" stroke-width="1.6" stroke-linecap="round">
+              <path d="M20 78h120M20 78V24"/>
+              <path d="M28 62l18-14 16 8 18-22 16 14 20-18"/>
+              <path d="M20 44h120" stroke-dasharray="4 5" opacity=".7"/>
+            </g>
+            <circle cx="116" cy="28" r="4.5" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <h3 data-i18n="t4.h">Observability That Answers</h3>
+        <p data-i18n="t4.p">Metrics, logs and traces that reply before your client does. Alerts that do not scream about everything.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: a gradual rollout split into three phases" data-alt-en="Reference illustration: a gradual rollout split into three phases" data-alt-es="Ilustración de referencia: un rollout gradual en tres fases">
+            <g fill="none" stroke="#468faf" stroke-width="1.6">
+              <rect x="24" y="38" width="30" height="26" rx="5"/>
+              <rect x="64" y="38" width="30" height="26" rx="5"/>
+              <rect x="104" y="38" width="30" height="26" rx="5"/>
+              <path d="M54 51h10M94 51h10"/>
+            </g>
+            <g fill="#16425b" opacity=".45"><rect x="30" y="46" width="18" height="10" rx="3"/></g>
+            <g fill="#468faf" opacity=".7"><rect x="70" y="46" width="18" height="10" rx="3"/></g>
+            <g fill="#ff6b35"><rect x="110" y="46" width="18" height="10" rx="3"/></g>
+          </svg>
+        </div>
+        <h3 data-i18n="t5.h">Friday Deploy Drills</h3>
+        <p data-i18n="t5.p">Feature flags, gradual rollouts and rollback plans that are not a wish. Deploying on Friday stops being a bet.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: log lines being traced back to a cause" data-alt-en="Reference illustration: log lines being traced back to a cause" data-alt-es="Ilustración de referencia: líneas de log trazadas hasta su causa">
+            <g fill="#16425b" opacity=".38">
+              <rect x="24" y="28" width="58" height="6" rx="3"/><rect x="24" y="42" width="80" height="6" rx="3"/>
+              <rect x="24" y="56" width="44" height="6" rx="3"/><rect x="24" y="70" width="66" height="6" rx="3"/>
+            </g>
+            <g fill="none" stroke="#ff6b35" stroke-width="1.8">
+              <circle cx="118" cy="52" r="16"/><path d="M130 64l10 10"/>
+            </g>
+          </svg>
+        </div>
+        <h3 data-i18n="t6.h">Incident Forensics</h3>
+        <p data-i18n="t6.p">Rebuild what happened from incomplete logs and a confusing Slack thread. No invented villains.</p>
+      </article>
+    </div>
+
+    <p class="cards-more">
+      <a class="text-link" href="gauntlet.html" data-i18n="tracks.all">See all ten tracks</a>
+    </p>
+  </section>
+
+  <!-- audience -->
+  <section class="section shell" id="operations" aria-labelledby="aud-title">
+    <div class="audience">
+      <div>
+        <h2 id="aud-title">
+          <span data-i18n="aud.l1">Juniors to Seniors.</span><br>
+          <span data-i18n="aud.l2">Solo or Squad.</span>
+        </h2>
       </div>
-    </section>
-
-    <hr class="divider container">
-
-    <!-- ============ TRACKS ============ -->
-    <section class="tracks container" id="tracks" aria-labelledby="tracks-title">
-      <div class="tracks-intro">
-        <h2 class="h2" id="tracks-title" data-i18n="tracks.title">Pick Your Poison</h2>
-        <p class="tracks-lead">
-          <span data-i18n="tracks.lead1">The pipeline is red.</span>
-          <span data-i18n="tracks.lead2">The clock is ticking.</span>
-        </p>
-        <p class="tracks-question gradient-text" data-i18n="tracks.question">Where do you start?</p>
+      <div class="aud-list">
+        <p class="reveal"><strong data-i18n="aud.p1">Junior? Break a pipeline without breaking the company.</strong></p>
+        <p class="reveal"><strong data-i18n="aud.p2">Senior? Defend your architecture from someone who deployed on Friday without reading the rollback plan.</strong></p>
+        <p class="reveal" data-i18n="aud.p3">Global top-tier talent, veterans sharpening rusty blades, and yes, those of you “upskilling” on company time.</p>
+        <p class="aud-note" data-i18n="aud.p3b">We won’t tell your boss if you don’t.</p>
       </div>
+    </div>
+  </section>
 
-      <div class="tracks-list-wrap">
-        <ul class="tracks-list">
-          <li>
-            <h3 data-i18n="t1.h">CI/CD Without Theater</h3>
-            <p data-i18n="t1.p">Pipelines that run where they should: fast, reliable and boring. No ten-approval chains nobody reads.</p>
-          </li>
-          <li>
-            <h3 data-i18n="t2.h">Infrastructure as Code</h3>
-            <p data-i18n="t2.p">If your infrastructure is not versioned, it does not exist. Terraform with real review and plans that do not surprise anyone.</p>
-          </li>
-          <li>
-            <h3 data-i18n="t3.h">Kubernetes Under Fire</h3>
-            <p data-i18n="t3.p">Manifests you still understand in December. Probes, limits and rollbacks that do not require a ritual.</p>
-          </li>
-          <li>
-            <h3 data-i18n="t4.h">Observability That Answers</h3>
-            <p data-i18n="t4.p">Metrics, logs and traces that reply before your client does. Alerts that do not scream about everything.</p>
-          </li>
-          <li>
-            <h3 data-i18n="t5.h">Friday Deploy Drills</h3>
-            <p data-i18n="t5.p">Feature flags, gradual rollouts and rollback plans that are not a wish. Deploying on Friday stops being a bet.</p>
-          </li>
-          <li>
-            <h3 data-i18n="t6.h">Incident Forensics</h3>
-            <p data-i18n="t6.p">Rebuild what happened from incomplete logs and a confusing Slack thread. No invented villains.</p>
-          </li>
-          <li>
-            <h3 data-i18n="t7.h">Backups That Restore</h3>
-            <p data-i18n="t7.p">A backup without a restore test is a wish. Automate actually checking it, not just dreaming about it.</p>
-          </li>
-          <li>
-            <h3 data-i18n="t8.h">Honest Automation</h3>
-            <p data-i18n="t8.p">Automate what truly repeats. Document the rest and keep living. Scripts nobody understands are debt too.</p>
-          </li>
-          <li>
-            <h3 data-i18n="t9.h">Cost and Capacity</h3>
-            <p data-i18n="t9.p">The cloud is not free and autoscaling is not a budget strategy. Read the bill before finance does.</p>
-          </li>
-          <li>
-            <h3 data-i18n="t10.h">Controlled Game Days</h3>
-            <p data-i18n="t10.p">We break things on purpose, with permission and an exit plan. Controlled friction builds muscle.</p>
-          </li>
+  <!-- pricing -->
+  <section class="section shell" id="pricing" aria-labelledby="price-title">
+    <div class="price-head">
+      <h2 id="price-title" data-i18n="price.title">Choose Your Plan</h2>
+      <p class="after" data-i18n="price.sub">Pricing drops soon. The labs won’t get any easier.</p>
+    </div>
+
+    <div class="plans">
+      <article class="plan reveal">
+        <div class="head">
+          <span class="mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 13.5 9 3l6 10.5z" fill="none" stroke="#16425b" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="name" data-i18n="plan1.name">Recruit</span>
+        </div>
+        <p class="amount"><span data-i18n="price.soon">—</span><small data-i18n="price.per">per month</small></p>
+        <p class="for" data-i18n="plan1.for">For juniors done with tutorials.</p>
+        <button class="btn btn--ghost" type="button" disabled aria-disabled="true" data-i18n="price.notify">Notify me</button>
+      </article>
+
+      <article class="plan plan--tinted reveal">
+        <span class="badge" data-i18n="plan2.badge">Recommended</span>
+        <div class="head">
+          <span class="mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 2.5 11 7l4.5.6-3.4 3.1.9 4.5L9 13l-4 2.2.9-4.5L2.5 7.6 7 7z" fill="none" stroke="#16425b" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="name" data-i18n="plan2.name">Operator</span>
+        </div>
+        <p class="amount"><span data-i18n="price.soon">—</span><small data-i18n="price.per">per month</small></p>
+        <p class="for" data-i18n="plan2.for">For pros who need the real thing.</p>
+        <button class="btn btn--ghost" type="button" disabled aria-disabled="true" data-i18n="price.notify">Notify me</button>
+      </article>
+
+      <article class="plan plan--dark reveal">
+        <div class="head">
+          <span class="mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 18 18"><circle cx="6.5" cy="7" r="2.4" fill="none" stroke="#caf0f8" stroke-width="1.4"/><circle cx="12" cy="6" r="2" fill="none" stroke="#caf0f8" stroke-width="1.4"/><path d="M2.5 15c0-2.5 1.8-4 4-4s4 1.5 4 4M10 15c.2-2 1.4-3.2 3.2-3.2 1.4 0 2.3.9 2.3 3.2" fill="none" stroke="#caf0f8" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </span>
+          <span class="name" data-i18n="plan3.name">Squad</span>
+        </div>
+        <p class="amount"><span data-i18n="price.soon">—</span><small data-i18n="price.per">per month</small></p>
+        <p class="for" data-i18n="plan3.for">For teams and companies (B2B).</p>
+        <button class="btn btn--on-dark" type="button" disabled aria-disabled="true" data-i18n="price.talk">Talk to us</button>
+      </article>
+    </div>
+
+    <p class="demo-note" role="note">
+      <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true">
+        <path d="M7.5 1.6 14 13.2H1z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M7.5 6v3.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="7.5" cy="11.2" r=".8" fill="currentColor"/>
+      </svg>
+      <span data-i18n="price.demo">Portfolio demo: plans and pricing are not live.</span>
+    </p>
+  </section>
+
+  <!-- closing -->
+  <section class="closing" id="final" aria-labelledby="final-title">
+    <div class="shell">
+      <h2 id="final-title" data-i18n="final.text">Done scrolling?</h2>
+      <div class="actions">
+        <a class="btn" href="signup.html" data-i18n="cta.hack">Time to Ship</a>
+        <a class="btn btn--ghost" href="ctf.html">CTF</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <nav class="foot-col" aria-label="Company">
+        <p class="foot-title" data-i18n="f.company">Company</p>
+        <ul>
+          <li><a href="about.html" data-i18n="f.about">About</a></li>
+          <li><a href="briefing.html" data-i18n="f.blog">Blog</a></li>
+          <li><a href="contact.html" data-i18n="f.contact">Contact</a></li>
         </ul>
-        <p class="tracks-stat" data-i18n="tracks.stat">80+ Labs. Weekly Updates. No Fluff. Just Logs.</p>
-        <a class="btn btn-primary" href="gauntlet.html" data-i18n="cta.fight">Pick Your Battle</a>
-      </div>
-    </section>
-
-    <!-- ============ PHOTO STRIP (placeholders) ============ -->
-    <div class="gallery">
-      <div class="ph ph-1" role="img" data-i18n-attr="aria-label:img.1" aria-label="Placeholder: two people working at a desk">
-        <span class="ph-label">IMG 01 · <span data-i18n="img.1s">Real racks, not mockups</span></span>
-      </div>
-      <div class="ph ph-2" role="img" data-i18n-attr="aria-label:img.2" aria-label="Placeholder: person on a laptop in blue light">
-        <span class="ph-label">IMG 02 · <span data-i18n="img.2s">Night shift</span></span>
-      </div>
-      <div class="ph ph-3" role="img" data-i18n-attr="aria-label:img.3" aria-label="Placeholder: person typing in a dim room">
-        <span class="ph-label">IMG 03 · <span data-i18n="img.3s">Code under pressure</span></span>
-      </div>
+      </nav>
+      <nav class="foot-col" aria-label="Platform">
+        <p class="foot-title" data-i18n="f.platform">Platform</p>
+        <ul>
+          <li><a href="gauntlet.html#labs" data-i18n="f.labs">Labs</a></li>
+          <li><a href="gauntlet.html#paths" data-i18n="f.paths">Learning Paths</a></li>
+          <li><a href="resources.html" data-i18n="f.resources">Resources</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Legal">
+        <p class="foot-title" data-i18n="f.legal">Legal</p>
+        <ul>
+          <li><a href="privacy.html" data-i18n="f.privacy">Privacy Policy</a></li>
+          <li><a href="terms.html" data-i18n="f.terms">Terms of Service</a></li>
+          <li><a href="cookies.html" data-i18n="f.cookies">Cookie Policy</a></li>
+          <li><a href="security.html" data-i18n="f.whitepaper">Security Whitepaper</a></li>
+          <li><a href="disclosure.html" data-i18n="f.disclosure">Vulnerability Disclosure</a></li>
+        </ul>
+      </nav>
     </div>
-
-    <hr class="divider container">
-
-    <!-- ============ AUDIENCE ============ -->
-    <section class="split container" aria-labelledby="audience-title">
-      <h2 class="h2 h2-accent" id="audience-title">
-        <span class="line text-lavender" data-i18n="aud.l1">Juniors to Seniors.</span>
-        <span class="line text-blue" data-i18n="aud.l2">Solo or Squad.</span>
-      </h2>
-      <div class="split-copy">
-        <p data-i18n="aud.p1">Junior? Break a pipeline without breaking the company.</p>
-        <p data-i18n="aud.p2">Senior? Defend your architecture from someone who deployed on Friday without reading the rollback plan.</p>
-        <p>
-          <span data-i18n="aud.p3">Global top-tier talent, veterans sharpening rusty blades, and yes, those of you “upskilling” on company time. Everyone’s here.</span>
-          <strong class="accent" data-i18n="aud.p3b">We won’t tell your boss if you don’t.</strong>
-        </p>
-      </div>
-    </section>
-
-    <hr class="divider container">
-
-    <!-- ============ PRICING (placeholder) ============ -->
-    <section class="pricing container" id="pricing" aria-labelledby="pricing-title">
-      <header class="pricing-head">
-        <h2 class="h2" id="pricing-title" data-i18n="price.title">Choose Your Plan</h2>
-        <p class="muted" data-i18n="price.sub">Pricing drops soon. The labs won’t get any easier.</p>
-        <p class="demo-note" data-i18n="price.demo">Portfolio demo: plans and pricing are not live.</p>
-      </header>
-
-      <div class="pricing-grid">
-        <article class="plan">
-          <h3 class="plan-name" data-i18n="plan1.name">Recruit</h3>
-          <p class="plan-for" data-i18n="plan1.for">For juniors done with tutorials.</p>
-          <p class="plan-price"><span class="tbd">[PRICE TBD]</span></p>
-          <ul class="plan-features">
-            <li class="tbd">[Feature]</li>
-            <li class="tbd">[Feature]</li>
-            <li class="tbd">[Feature]</li>
-          </ul>
-          <button class="btn btn-ghost" type="button" disabled aria-disabled="true" data-i18n="price.notify">Notify me</button>
-        </article>
-
-        <article class="plan plan-featured">
-          <h3 class="plan-name" data-i18n="plan2.name">Operator</h3>
-          <p class="plan-badge" data-i18n="plan2.badge">Recommended</p>
-          <p class="plan-for" data-i18n="plan2.for">For pros who need the real thing.</p>
-          <p class="plan-price"><span class="tbd">[PRICE TBD]</span></p>
-          <ul class="plan-features">
-            <li class="tbd">[Feature]</li>
-            <li class="tbd">[Feature]</li>
-            <li class="tbd">[Feature]</li>
-          </ul>
-          <button class="btn btn-primary" type="button" disabled aria-disabled="true" data-i18n="price.notify">Notify me</button>
-        </article>
-
-        <article class="plan">
-          <h3 class="plan-name" data-i18n="plan3.name">Squad</h3>
-          <p class="plan-for" data-i18n="plan3.for">For teams and companies (B2B).</p>
-          <p class="plan-price"><span class="tbd">[PRICE TBD]</span></p>
-          <ul class="plan-features">
-            <li class="tbd">[Feature]</li>
-            <li class="tbd">[Feature]</li>
-            <li class="tbd">[Feature]</li>
-          </ul>
-          <button class="btn btn-ghost" type="button" disabled aria-disabled="true" data-i18n="price.talk">Talk to us</button>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============ FINAL CTA ============ -->
-    <section class="final-cta container" aria-labelledby="final-title">
-      <p class="final-text" id="final-title" data-i18n="final.text">Done scrolling?</p>
-      <a class="btn btn-primary" href="signup.html" data-i18n="cta.hack">Time to Ship</a>
-    </section>
-  </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <div class="container">
-      <hr class="divider">
-      <div class="footer-cols">
-        <nav aria-labelledby="f-company">
-          <h2 class="footer-title" id="f-company" data-i18n="f.company">Company</h2>
-          <ul>
-            <li><a href="about.html" data-i18n="f.about">About</a></li>
-            <li><a href="briefing.html" data-i18n="f.blog">Blog</a></li>
-            <li><a href="contact.html" data-i18n="f.contact">Contact</a></li>
-          </ul>
-        </nav>
-        <nav aria-labelledby="f-platform">
-          <h2 class="footer-title" id="f-platform" data-i18n="f.platform">Platform</h2>
-          <ul>
-            <li><a href="gauntlet.html#labs" data-i18n="f.labs">Labs</a></li>
-            <li><a href="gauntlet.html#paths" data-i18n="f.paths">Learning Paths</a></li>
-            <li><a href="resources.html" data-i18n="f.resources">Resources</a></li>
-          </ul>
-        </nav>
-        <nav aria-labelledby="f-legal">
-          <h2 class="footer-title" id="f-legal" data-i18n="f.legal">Legal</h2>
-          <ul>
-            <li><a href="privacy.html" data-i18n="f.privacy">Privacy Policy</a></li>
-            <li><a href="terms.html" data-i18n="f.terms">Terms of Service</a></li>
-            <li><a href="cookies.html" data-i18n="f.cookies">Cookie Policy</a></li>
-            <li><a href="security.html" data-i18n="f.whitepaper">Security Whitepaper</a></li>
-            <li><a href="disclosure.html" data-i18n="f.disclosure">Vulnerability Disclosure</a></li>
-          </ul>
-        </nav>
-      </div>
-      <p class="copyright">© <span data-year>2026</span> Bifrost DevOps. <span data-i18n="f.rights">All rights reserved.</span></p>
-      <p class="credit-line"><span data-i18n="f.credit1">Site built by Karen Gil</span> · <a href="https://nheradev.com" target="_blank" rel="noopener">nheradev.com</a> · <span data-i18n="f.credit2">Part of my portfolio</span></p>
-      <p class="credit-line demo" data-i18n="f.demo">Portfolio demo page. No data is collected or sent.</p>
+    <div class="foot-base">
+      <p>© 2026 Bifrost DevOps. <span data-i18n="f.rights">All rights reserved.</span></p>
+      <p>
+        <span data-i18n="f.credit1">Site built by Karen Gil</span> ·
+        <a href="https://nheradev.com" rel="noopener">nheradev.com</a> ·
+        <span data-i18n="f.credit2">Part of my portfolio</span>
+      </p>
     </div>
-  </footer>
+  </div>
+</footer>
+
+<div class="demo-band">
+  <div class="shell">
+    <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true">
+      <path d="M7.5 1.6 14 13.2H1z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M7.5 6v3.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="7.5" cy="11.2" r=".8" fill="currentColor"/>
+    </svg>
+    <span data-i18n="f.demo">Portfolio demo page. No data is collected or sent.</span>
+  </div>
+</div>
+
+<script src="js/index.js" defer></script>
 </body>
 </html>

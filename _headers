@@ -1,7 +1,28 @@
-# Security headers for Cloudflare Pages
+# Security and cache headers for Cloudflare Pages.
+# CSP is deliberately strict: no inline styles and no inline scripts anywhere in
+# this site, so every page links css/*.css and js/*.js instead.
+
 /*
+  Content-Security-Policy: default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Cross-Origin-Opener-Policy: same-origin
+
+# CSS and JS change with every deploy and there is no build step to add a content
+# hash to their names. Revalidating them keeps a deploy from serving the previous
+# design out of the browser cache; the ETag makes the revalidation a 304.
+/css/*
+  Cache-Control: no-cache
+
+/js/*
+  Cache-Control: no-cache
+
+# Fonts do not change under a name, so they can stay immutable.
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/.well-known/security.txt
+  Content-Type: text/plain; charset=utf-8

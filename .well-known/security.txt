@@ -1,7 +1,6 @@
-# Blindma1den Hack&Code — security contact (RFC 9116)
-# TODO before deploy: replace YOUR-DOMAIN, and renew "Expires" before it passes.
-Contact: mailto:security@YOUR-DOMAIN
-Expires: 2027-10-07T00:00:00.000Z
-Policy: https://YOUR-DOMAIN/disclosure.html
+# Bifrost DevOps — security contact (RFC 9116)
+Contact: https://bifrost-devops.pages.dev/disclosure.html
+Expires: 2027-05-30T00:00:00Z
+Policy: https://bifrost-devops.pages.dev/disclosure.html
 Preferred-Languages: en, es
-Canonical: https://YOUR-DOMAIN/.well-known/security.txt
+Canonical: https://bifrost-devops.pages.dev/.well-known/security.txt
