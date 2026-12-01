@@ -1,174 +1,215 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="rs.meta.title">Resources - Bifrost DevOps</title>
-  <meta name="description" data-i18n-attr="content:rs.meta.description" content="The DevOps and DevSecOps references we use every day: Twelve-Factor, SRE books, CNCF projects and public postmortems.">
-  <meta name="theme-color" content="#0b2447">
-  <meta property="og:title" content="Resources - Bifrost DevOps">
-  <meta property="og:description" content="Where to look when nobody tells you.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/space-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/i18n.js" defer></script>
-  <script src="js/main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources - Bifrost DevOps</title>
+<meta name="description" content="The references Bifrost DevOps uses every day: industry foundations, postmortems, cloud docs and our own cheat sheets.">
+<meta name="theme-color" content="#edf2fb">
+<link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/resources.css">
 </head>
-<body>
-  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+<body id="top">
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
-  <!-- ============ HEADER ============ -->
+<div class="top" id="top-panel">
+
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html">
-        <img src="assets/img/logo.svg" width="160" height="37" alt="Bifrost DevOps - Home" data-i18n-attr="alt:nav.home">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="Bifrost DevOps — home">
+        <strong>Bifrost</strong>
+        <svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true">
+          <path d="M8.5 1.4v14.2M1.4 8.5h14.2M3.5 3.5l10 10M13.5 3.5l-10 10" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
       </a>
 
-                <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Language">
-            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
-            <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
-          </div>
+      <div class="menu" id="primary-menu">
+        <nav class="nav" aria-label="Primary">
+          <a href="intelligence.html">Intelligence</a>
+          <a href="gauntlet.html">The Gauntlet</a>
+          <a href="ctf.html">CTF</a>
+          <a href="briefing.html">Briefing</a>
+          <a href="operations.html">Operations</a>
+        </nav>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
-              data-i18n-attr="aria-label:nav.open" aria-label="Open menu">
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Main">
-        <ul class="nav-list">
-          <li><a href="intelligence.html" data-i18n="nav.intelligence">Intelligence</a></li>
-          <li><a href="gauntlet.html" data-i18n="nav.gauntlet">The Gauntlet</a></li>
-          <li><a href="ctf.html" data-i18n="nav.ctf">CTF</a></li>
-          <li><a href="briefing.html" data-i18n="nav.briefing">Briefing</a></li>
-          <li><a href="operations.html" data-i18n="nav.operations">Operations</a></li>
-        </ul>
-        <div class="nav-actions">
-          <div class="nav-login-row"><a class="nav-login" href="login.html" data-i18n="nav.login">Log in</a><a class="btn btn-primary" href="signup.html" data-i18n="cta.initialize">Start</a></div>
+        <div class="header-actions">
+          <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Cambiar idioma">ES</button>
+          <a class="text-link bare" href="login.html" data-i18n="nav.login">Log in</a>
+          <a class="btn" href="signup.html" data-i18n="cta.initialize">Start</a>
         </div>
-      </nav>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 5.5h16M2 10h16M2 14.5h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
     </div>
   </header>
 
-  <main id="main">
-    <section class="page-hero container" aria-labelledby="rs-title">
-      <h1 class="page-title" id="rs-title">
-        <span class="line" data-i18n="rs.h1a">Where to look</span>
-        <span class="line gradient-text" data-i18n="rs.h1b">when nobody tells you.</span>
-      </h1>
-      <p class="page-lead" data-i18n="rs.lead">Half of this job is knowing where to search. These are the references we use every day, and the ones our labs expect you to find on your own.</p>
-    </section>
+  <section class="opening shell" aria-labelledby="rs-title">
+    <h1 id="rs-title">
+      <span>Where to look</span>
+      <span>when nobody tells you.</span>
+    </h1>
+    <p class="lead" data-i18n="rs.lead">Half of this job is knowing where to search. These are the references we use every day, and the ones our labs expect you to find on your own.</p>
+  </section>
 
-    <hr class="divider container">
+  <a class="scroll-cue" href="#foundations" aria-label="Scroll to content">
+    <svg width="22" height="13" viewBox="0 0 22 13" aria-hidden="true">
+      <path d="M1.5 1.5 11 11l10-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</div>
 
-    <section class="section container" aria-labelledby="rs-owasp-title">
-      <div class="section-head">
-        <h2 class="h2" id="rs-owasp-title" data-i18n="rs.owasp.title">Industry foundations</h2>
-        <p class="section-sub" data-i18n="rs.owasp.sub">Free, community-built and used across the industry.</p>
+<main id="main">
+
+  <!-- industry foundations -->
+  <section class="section section--first shell" id="foundations" aria-labelledby="foundations-title">
+    <div class="split">
+      <div class="split-head">
+        <h2 id="foundations-title" data-i18n="rs.owasp.title">Industry foundations</h2>
+        <p class="after reveal" data-i18n="rs.owasp.sub">Free, community-built and used across the industry.</p>
       </div>
-      <ul class="res-grid">
-        <li class="res-card">
-          <h3><a href="https://12factor.net/" rel="noopener">The Twelve-Factor App<span class="ext" aria-hidden="true">↗</span></a></h3>
-          <p data-i18n="rs.o1">The twelve rules for building apps that survive production. The starting point for everyone.</p>
-        </li>
-        <li class="res-card">
-          <h3><a href="https://sre.google/books/" rel="noopener">Google SRE Books<span class="ext" aria-hidden="true">↗</span></a></h3>
-          <p data-i18n="rs.o2">Free and complete: monitoring, SLOs, on-call and how to not burn out your team.</p>
-        </li>
-        <li class="res-card">
-          <h3><a href="https://www.cncf.io/projects/" rel="noopener">CNCF Projects<span class="ext" aria-hidden="true">↗</span></a></h3>
-          <p data-i18n="rs.o3">The cloud native ecosystem: Kubernetes, Prometheus and everything your stack probably already uses.</p>
-        </li>
-        <li class="res-card">
-          <h3><a href="https://opencontainers.org/" rel="noopener">Open Containers Initiative<span class="ext" aria-hidden="true">↗</span></a></h3>
-          <p data-i18n="rs.o4">The open standard for container images and runtimes. What “runs anywhere” actually means.</p>
-        </li>
-        <li class="res-card">
-          <h3><a href="https://labs.play-with-docker.com/" rel="noopener">Play with Docker<span class="ext" aria-hidden="true">↗</span></a></h3>
-          <p data-i18n="rs.o5">A scratch playground for containers. Good for warming up before our labs.</p>
-        </li>
-      </ul>
-    </section>
-
-    <hr class="divider container">
-
-    <section class="section container" aria-labelledby="rs-ref-title">
-      <div class="section-head">
-        <h2 class="h2" id="rs-ref-title" data-i18n="rs.ref.title">References you’ll keep open</h2>
+      <div class="split-body">
+        <ul class="ref-list">
+          <li class="ref reveal">
+            <h3>The Twelve-Factor App</h3>
+            <p>The twelve rules for building apps that survive production. The starting point for everyone.</p>
+          </li>
+          <li class="ref reveal">
+            <h3>Google SRE Books</h3>
+            <p>Free and complete: monitoring, SLOs, on-call and how to not burn out your team.</p>
+          </li>
+          <li class="ref reveal">
+            <h3>CNCF Projects</h3>
+            <p>The cloud native ecosystem: Kubernetes, Prometheus and everything your stack probably already uses.</p>
+          </li>
+          <li class="ref reveal">
+            <h3>Open Containers Initiative</h3>
+            <p>The open standard for container images and runtimes. What “runs anywhere” actually means.</p>
+          </li>
+          <li class="ref reveal">
+            <h3>Play with Docker</h3>
+            <p>A scratch playground for containers. Good for warming up before our labs.</p>
+          </li>
+        </ul>
       </div>
-      <ul class="res-grid">
-        <li class="res-card">
-          <h3><a href="https://github.com/danluu/post-mortems/" rel="noopener">Public Postmortems<span class="ext" aria-hidden="true">↗</span></a></h3>
-          <p data-i18n="rs.r1">A huge collection of outages and incidents, documented by the people who lived them.</p>
-        </li>
-        <li class="res-card">
-          <h3><a href="https://www.atlassian.com/incident-management/postmortem" rel="noopener">Atlassian Postmortem Guides<span class="ext" aria-hidden="true">↗</span></a></h3>
-          <p data-i18n="rs.r2">Templates and guides for writing postmortems. Reading how others failed is the cheapest way to learn.</p>
-        </li>
-        <li class="res-card">
-          <h3><a href="https://cloud.google.com/docs/" rel="noopener">Cloud Docs<span class="ext" aria-hidden="true">↗</span></a></h3>
-          <p data-i18n="rs.r3">Your cloud provider’s official docs. Long, sometimes confusing, but the source of truth.</p>
-        </li>
-        <li class="res-card">
-          <h3><a href="https://endoflife.date/" rel="noopener">End of Life Calendar<span class="ext" aria-hidden="true">↗</span></a></h3>
-          <p data-i18n="rs.r4">Changelogs and release notes for your tools. What breaks a deploy is rarely a mystery: it is written down.</p>
-        </li>
-      </ul>
-    </section>
-
-    <hr class="divider container">
-
-    <section class="section container" aria-labelledby="rs-own-title">
-      <div class="section-head">
-        <h2 class="h2" id="rs-own-title" data-i18n="rs.own.title">Our cheat sheets</h2>
-      </div>
-      <div class="empty-state">
-        <p class="empty-title" data-i18n="rs.own.empty">Coming soon.</p>
-        <p data-i18n="rs.own.p">Short guides written from our labs: triage checklists, pivoting notes and more. Subscribe to the briefing to know when they’re out.</p>
-        <p><a class="btn btn-ghost" href="briefing.html#nl-title" data-i18n="rs.own.cta">Subscribe to the briefing</a></p>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <div class="container">
-      <hr class="divider">
-      <div class="footer-cols">
-        <nav aria-labelledby="f-company">
-          <h2 class="footer-title" id="f-company" data-i18n="f.company">Company</h2>
-          <ul>
-            <li><a href="about.html" data-i18n="f.about">About</a></li>
-            <li><a href="briefing.html" data-i18n="f.blog">Blog</a></li>
-            <li><a href="contact.html" data-i18n="f.contact">Contact</a></li>
-          </ul>
-        </nav>
-        <nav aria-labelledby="f-platform">
-          <h2 class="footer-title" id="f-platform" data-i18n="f.platform">Platform</h2>
-          <ul>
-            <li><a href="gauntlet.html#labs" data-i18n="f.labs">Labs</a></li>
-            <li><a href="gauntlet.html#paths" data-i18n="f.paths">Learning Paths</a></li>
-            <li><a href="resources.html" data-i18n="f.resources">Resources</a></li>
-          </ul>
-        </nav>
-        <nav aria-labelledby="f-legal">
-          <h2 class="footer-title" id="f-legal" data-i18n="f.legal">Legal</h2>
-          <ul>
-            <li><a href="privacy.html" data-i18n="f.privacy">Privacy Policy</a></li>
-            <li><a href="terms.html" data-i18n="f.terms">Terms of Service</a></li>
-            <li><a href="cookies.html" data-i18n="f.cookies">Cookie Policy</a></li>
-            <li><a href="security.html" data-i18n="f.whitepaper">Security Whitepaper</a></li>
-            <li><a href="disclosure.html" data-i18n="f.disclosure">Vulnerability Disclosure</a></li>
-          </ul>
-        </nav>
-      </div>
-      <p class="copyright">© <span data-year>2026</span> Bifrost DevOps. <span data-i18n="f.rights">All rights reserved.</span></p>
-      <p class="credit-line"><span data-i18n="f.credit1">Site built by Karen Gil</span> · <a href="https://nheradev.com" target="_blank" rel="noopener">nheradev.com</a> · <span data-i18n="f.credit2">Part of my portfolio</span></p>
-      <p class="credit-line demo" data-i18n="f.demo">Portfolio demo page. No data is collected or sent.</p>
     </div>
-  </footer>
+  </section>
+
+  <!-- references you'll keep open -->
+  <section class="section shell" id="references" aria-labelledby="references-title">
+    <div class="split split--flip">
+      <div class="split-head">
+        <h2 id="references-title" data-i18n="rs.ref.title">References you’ll keep open</h2>
+      </div>
+      <div class="split-body">
+        <ul class="ref-list">
+          <li class="ref reveal">
+            <h3>Public Postmortems</h3>
+            <p>A huge collection of outages and incidents, documented by the people who lived them.</p>
+          </li>
+          <li class="ref reveal">
+            <h3>Atlassian Postmortem Guides</h3>
+            <p>Templates and guides for writing postmortems. Reading how others failed is the cheapest way to learn.</p>
+          </li>
+          <li class="ref reveal">
+            <h3>Cloud Docs</h3>
+            <p>Your cloud provider’s official docs. Long, sometimes confusing, but the source of truth.</p>
+          </li>
+          <li class="ref reveal">
+            <h3>End of Life Calendar</h3>
+            <p>Changelogs and release notes for your tools. What breaks a deploy is rarely a mystery: it is written down.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- our cheat sheets -->
+  <section class="section shell" id="cheatsheets" aria-labelledby="own-title">
+    <div class="own-card reveal">
+      <div class="own-head">
+        <h2 id="own-title" data-i18n="rs.own.title">Our cheat sheets</h2>
+        <p class="soon" data-i18n="rs.own.empty">Coming soon.</p>
+      </div>
+      <div class="own-body">
+        <p data-i18n="rs.own.p">Short guides written from our labs: triage checklists, pivoting notes and more. Subscribe to the briefing to know when they’re out.</p>
+        <a class="btn btn--ghost" href="briefing.html">Subscribe to the briefing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- closing -->
+  <section class="closing" id="final" aria-labelledby="final-title">
+    <div class="shell">
+      <h2 id="final-title" class="reveal" data-i18n="final.text">Done scrolling?</h2>
+      <div class="actions reveal">
+        <a class="btn" href="gauntlet.html">The Gauntlet</a>
+        <a class="btn btn--ghost" href="ctf.html">CTF</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <nav class="foot-col" aria-label="Company">
+        <p class="foot-title" data-i18n="f.company">Company</p>
+        <ul>
+          <li><a href="about.html" data-i18n="f.about">About</a></li>
+          <li><a href="briefing.html" data-i18n="f.blog">Blog</a></li>
+          <li><a href="contact.html" data-i18n="f.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Platform">
+        <p class="foot-title" data-i18n="f.platform">Platform</p>
+        <ul>
+          <li><a href="gauntlet.html#labs" data-i18n="f.labs">Labs</a></li>
+          <li><a href="gauntlet.html#paths" data-i18n="f.paths">Learning Paths</a></li>
+          <li><a href="resources.html" aria-current="page" data-i18n="f.resources">Resources</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Legal">
+        <p class="foot-title" data-i18n="f.legal">Legal</p>
+        <ul>
+          <li><a href="privacy.html" data-i18n="f.privacy">Privacy Policy</a></li>
+          <li><a href="terms.html" data-i18n="f.terms">Terms of Service</a></li>
+          <li><a href="cookies.html" data-i18n="f.cookies">Cookie Policy</a></li>
+          <li><a href="security.html" data-i18n="f.whitepaper">Security Whitepaper</a></li>
+          <li><a href="disclosure.html" data-i18n="f.disclosure">Vulnerability Disclosure</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <p>© 2026 Bifrost DevOps. <span data-i18n="f.rights">All rights reserved.</span></p>
+      <p>
+        <span data-i18n="f.credit1">Site built by Karen Gil</span> ·
+        <span><a href="https://nheradev.com" rel="noopener">nheradev.com</a></span> ·
+        <span data-i18n="f.credit2">Part of my portfolio</span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<div class="demo-band">
+  <div class="shell">
+    <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true">
+      <path d="M7.5 1.6 14 13.2H1z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M7.5 6v3.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="7.5" cy="11.2" r=".8" fill="currentColor"/>
+    </svg>
+    <span data-i18n="f.demo">Portfolio demo page. No data is collected or sent.</span>
+  </div>
+</div>
+
+<script src="js/resources.js" defer></script>
 </body>
 </html>

@@ -1,25 +1,92 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>404 - Bifrost DevOps</title>
-  <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0b2447">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/space-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/styles.css">
-  <script src="/js/i18n.js" defer></script>
-  <script src="/js/main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 - Bifrost DevOps</title>
+<meta name="description" content="Page not found. This is a portfolio demo; no data is collected or sent.">
+<meta name="theme-color" content="#edf2fb">
+<link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 </head>
-<body>
-  <main class="container not-found" id="main">
-    <a class="logo" href="/"><img src="/assets/img/logo.svg" width="160" height="37" alt="Bifrost DevOps - Home" data-i18n-attr="alt:nav.home"></a>
-    <code>$ curl -I this-page → HTTP/1.1 404 Not Found</code>
-    <h1 class="h2" data-i18n="404.title">404. This page did not deploy.</h1>
-    <p data-i18n="404.text">Or it never shipped. Either way, there is no secret here.</p>
-    <p><a class="btn btn-primary" href="/" data-i18n="404.back">Back to base</a></p>
-  </main>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="top" id="top-panel">
+<div class="top" id="top-panel">
+
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="Bifrost DevOps — home">
+        <strong>Bifrost</strong>
+        <svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true">
+          <path d="M8.5 1.4v14.2M1.4 8.5h14.2M3.5 3.5l10 10M13.5 3.5l-10 10" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
+      </a>
+
+      <div class="menu" id="primary-menu">
+        <nav class="nav" aria-label="Primary">
+          <a href="intelligence.html">Intelligence</a>
+          <a href="gauntlet.html">The Gauntlet</a>
+          <a href="ctf.html">CTF</a>
+          <a href="briefing.html">Briefing</a>
+          <a href="operations.html">Operations</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Cambiar idioma">ES</button>
+          <a class="text-link bare" href="login.html" data-i18n="nav.login">Log in</a>
+          <a class="btn" href="signup.html" data-i18n="cta.initialize">Start</a>
+        </div>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 5.5h16M2 10h16M2 14.5h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="opening shell" aria-labelledby="hero-title">
+    <h1 id="hero-title">
+      <span data-i18n="hero.l1">Friday Deploys</span>
+      <span data-i18n="hero.l2">Should Not Be Scary.</span>
+      <span data-i18n="hero.l3">Ours Are. Mostly.</span>
+    </h1>
+  </section>
+
+  <a class="scroll-cue" href="#intro" aria-label="Scroll to content">
+    <svg width="22" height="13" viewBox="0 0 22 13" aria-hidden="true">
+      <path d="M1.5 1.5 11 11l10-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</div>
+
+<main id="main">
+  <section class="opening shell" aria-labelledby="nf-title">
+    <h1 id="nf-title">
+      <span data-i18n="404.title">404. This page did not deploy.</span>
+      <span data-i18n="404.text">Or it never shipped. Either way, there is no secret here.</span>
+    </h1>
+    <p class="nf-actions"><a class="btn" href="index.html" data-i18n="404.back">Back to base</a></p>
+  </section>
+</main>
+</div>
+<div class="demo-band">
+  <div class="shell">
+    <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true">
+      <path d="M7.5 1.6 14 13.2H1z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M7.5 6v3.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="7.5" cy="11.2" r=".8" fill="currentColor"/>
+    </svg>
+    <span data-i18n="f.demo">Portfolio demo page. No data is collected or sent.</span>
+  </div>
+</div>
+
+<script src="js/404.js" defer></script>
 </body>
 </html>

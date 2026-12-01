@@ -1,72 +1,77 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="trm.meta.title">Terms of Service - Bifrost DevOps</title>
-  <meta name="description" data-i18n-attr="content:trm.meta.description" content="The rules for using the platform. The most important one: what you learn here, you only use where you have permission.">
-  <meta name="theme-color" content="#0b2447">
-  <meta property="og:title" content="Terms of Service - Bifrost DevOps">
-  <meta property="og:description" content="The rules for using the platform. The most important one: what you learn here, you only use where you have permission.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/space-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/i18n.js" defer></script>
-  <script src="js/main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service - Bifrost DevOps</title>
+<meta name="description" content="The rules for using the platform. The most important one: what you learn here, you only use where you have permission.">
+<meta name="theme-color" content="#edf2fb">
+<link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/terms.css">
 </head>
-<body>
-  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+<body id="top">
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
-  <!-- ============ HEADER ============ -->
+<div class="top" id="top-panel">
+
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html">
-        <img src="assets/img/logo.svg" width="160" height="37" alt="Bifrost DevOps - Home" data-i18n-attr="alt:nav.home">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="Bifrost DevOps — home">
+        <strong>Bifrost</strong>
+        <svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true">
+          <path d="M8.5 1.4v14.2M1.4 8.5h14.2M3.5 3.5l10 10M13.5 3.5l-10 10" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
       </a>
 
-                <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Language">
-            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
-            <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
-          </div>
+      <div class="menu" id="primary-menu">
+        <nav class="nav" aria-label="Primary">
+          <a href="intelligence.html">Intelligence</a>
+          <a href="gauntlet.html">The Gauntlet</a>
+          <a href="ctf.html">CTF</a>
+          <a href="briefing.html">Briefing</a>
+          <a href="operations.html">Operations</a>
+        </nav>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
-              data-i18n-attr="aria-label:nav.open" aria-label="Open menu">
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Main">
-        <ul class="nav-list">
-          <li><a href="intelligence.html" data-i18n="nav.intelligence">Intelligence</a></li>
-          <li><a href="gauntlet.html" data-i18n="nav.gauntlet">The Gauntlet</a></li>
-          <li><a href="ctf.html" data-i18n="nav.ctf">CTF</a></li>
-          <li><a href="briefing.html" data-i18n="nav.briefing">Briefing</a></li>
-          <li><a href="operations.html" data-i18n="nav.operations">Operations</a></li>
-        </ul>
-        <div class="nav-actions">
-          <div class="nav-login-row"><a class="nav-login" href="login.html" data-i18n="nav.login">Log in</a><a class="btn btn-primary" href="signup.html" data-i18n="cta.initialize">Start</a></div>
+        <div class="header-actions">
+          <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Cambiar idioma">ES</button>
+          <a class="text-link bare" href="login.html" data-i18n="nav.login">Log in</a>
+          <a class="btn" href="signup.html" data-i18n="cta.initialize">Start</a>
         </div>
-      </nav>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 5.5h16M2 10h16M2 14.5h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
     </div>
   </header>
 
-  <main id="main">
-    <section class="page-hero container" aria-labelledby="trm-title">
-      <h1 class="page-title" id="trm-title" data-i18n="trm.h1">Terms of service</h1>
-      <p class="page-lead" data-i18n="trm.lead">The rules for using the platform. The most important one: what you learn here, you only use where you have permission.</p>
-      <p class="post-meta"><span data-i18n="doc.updated">Last updated:</span> <span class="tbd">[DATE]</span></p>
-    </section>
+  <section class="opening shell" aria-labelledby="doc-title">
+    <h1 id="doc-title" data-i18n="trm.h1">Terms of service</h1>
+    <p class="lead" data-i18n="trm.lead">The rules for using the platform. The most important one: what you learn here, you only use where you have permission.</p>
+  </section>
 
-    <hr class="divider container">
+  <a class="scroll-cue" href="#sections" aria-label="Scroll to content">
+    <svg width="22" height="13" viewBox="0 0 22 13" aria-hidden="true">
+      <path d="M1.5 1.5 11 11l10-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</div>
 
-    <div class="container doc">
-      <p class="draft-banner" role="note"><strong data-i18n="doc.draft.label">Draft</strong> <span data-i18n="doc.draft.legal">This is a draft pending legal review. It is not yet a binding document.</span></p>
-      <nav class="toc" aria-labelledby="trm-toc">
-        <h2 class="toc-title" id="trm-toc" data-i18n="doc.toc">On this page</h2>
-        <ol>
+<main id="main">
+
+  <section class="doc shell" id="sections" aria-labelledby="toc-title">
+    <div class="doc-layout">
+
+      <nav class="doc-index" aria-labelledby="toc-title">
+        <h2 class="toc-title" id="toc-title" data-i18n="doc.toc">On this page</h2>
+        <ul class="doc-toc">
           <li><a href="#acceptance" data-i18n="trm.acceptance.h">Acceptance</a></li>
           <li><a href="#accounts" data-i18n="trm.accounts.h">Accounts</a></li>
           <li><a href="#use" data-i18n="trm.use.h">Acceptable use</a></li>
@@ -75,90 +80,125 @@
           <li><a href="#termination" data-i18n="trm.termination.h">Suspension and termination</a></li>
           <li><a href="#liability" data-i18n="trm.liability.h">Liability</a></li>
           <li><a href="#law" data-i18n="trm.law.h">Governing law</a></li>
-        </ol>
+        </ul>
       </nav>
-      <div class="prose">
-        <section aria-labelledby="acceptance">
-          <h2 id="acceptance" data-i18n="trm.acceptance.h">Acceptance</h2>
-          <p class="tbd" data-i18n="trm.acceptance.0">[Who these terms apply to and when]</p>
-        </section>
-        <section aria-labelledby="accounts">
-          <h2 id="accounts" data-i18n="trm.accounts.h">Accounts</h2>
-          <ul>
-            <li data-i18n="trm.accounts.0.0">One person, one account.</li>
-            <li data-i18n="trm.accounts.0.1">You’re responsible for keeping your credentials safe.</li>
-          </ul>
-        </section>
-        <section aria-labelledby="use">
-          <h2 id="use" data-i18n="trm.use.h">Acceptable use</h2>
-          <ul>
-            <li data-i18n="trm.use.0.0">Only attack the targets inside labs and CTFs.</li>
-            <li data-i18n="trm.use.0.1">Never use what you learn here against systems you don’t have written permission to test.</li>
-            <li data-i18n="trm.use.0.2">Don’t attack the platform infrastructure. If you find a vulnerability, follow the disclosure policy.</li>
-            <li data-i18n="trm.use.0.3">Don’t extract malware samples from the labs.</li>
-            <li data-i18n="trm.use.0.4">Don’t share solutions to active CTF challenges.</li>
-          </ul>
-        </section>
-        <section aria-labelledby="content">
-          <h2 id="content" data-i18n="trm.content.h">Content you publish</h2>
-          <p class="tbd" data-i18n="trm.content.0">[License for write-ups and community content]</p>
-        </section>
-        <section aria-labelledby="plans">
-          <h2 id="plans" data-i18n="trm.plans.h">Plans and payments</h2>
-          <p class="tbd" data-i18n="trm.plans.0">[Billing, renewals and refunds]</p>
-        </section>
-        <section aria-labelledby="termination">
-          <h2 id="termination" data-i18n="trm.termination.h">Suspension and termination</h2>
-          <p class="tbd" data-i18n="trm.termination.0">[When we can suspend an account and how you can close yours]</p>
-        </section>
-        <section aria-labelledby="liability">
-          <h2 id="liability" data-i18n="trm.liability.h">Liability</h2>
-          <p class="tbd" data-i18n="trm.liability.0">[Disclaimers and limitation of liability]</p>
-        </section>
-        <section aria-labelledby="law">
-          <h2 id="law" data-i18n="trm.law.h">Governing law</h2>
-          <p class="tbd" data-i18n="trm.law.0">[Jurisdiction]</p>
-        </section>
-      </div>
-    </div>
-  </main>
 
-  <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <div class="container">
-      <hr class="divider">
-      <div class="footer-cols">
-        <nav aria-labelledby="f-company">
-          <h2 class="footer-title" id="f-company" data-i18n="f.company">Company</h2>
-          <ul>
-            <li><a href="about.html" data-i18n="f.about">About</a></li>
-            <li><a href="briefing.html" data-i18n="f.blog">Blog</a></li>
-            <li><a href="contact.html" data-i18n="f.contact">Contact</a></li>
-          </ul>
-        </nav>
-        <nav aria-labelledby="f-platform">
-          <h2 class="footer-title" id="f-platform" data-i18n="f.platform">Platform</h2>
-          <ul>
-            <li><a href="gauntlet.html#labs" data-i18n="f.labs">Labs</a></li>
-            <li><a href="gauntlet.html#paths" data-i18n="f.paths">Learning Paths</a></li>
-            <li><a href="resources.html" data-i18n="f.resources">Resources</a></li>
-          </ul>
-        </nav>
-        <nav aria-labelledby="f-legal">
-          <h2 class="footer-title" id="f-legal" data-i18n="f.legal">Legal</h2>
-          <ul>
-            <li><a href="privacy.html" data-i18n="f.privacy">Privacy Policy</a></li>
-            <li><a href="terms.html" data-i18n="f.terms">Terms of Service</a></li>
-            <li><a href="cookies.html" data-i18n="f.cookies">Cookie Policy</a></li>
-            <li><a href="security.html" data-i18n="f.whitepaper">Security Whitepaper</a></li>
-            <li><a href="disclosure.html" data-i18n="f.disclosure">Vulnerability Disclosure</a></li>
-          </ul>
-        </nav>
+      <div class="doc-body">
+
+        <div class="doc-meta reveal">
+          <p class="meta-line"><span data-i18n="doc.updated">Last updated:</span> [DATE]</p>
+          <p class="draft-note"><strong data-i18n="doc.draft.label">Draft</strong> <span data-i18n="doc.draft.legal">This is a draft pending legal review. It is not yet a binding document.</span></p>
+        </div>
+
+        <article class="doc-content">
+
+          <section class="doc-sec" id="acceptance" aria-labelledby="acceptance-title">
+            <h2 class="reveal" id="acceptance-title" data-i18n="trm.acceptance.h">Acceptance</h2>
+            <p class="reveal" data-i18n="trm.acceptance.0">[Who these terms apply to and when]</p>
+          </section>
+
+          <section class="doc-sec" id="accounts" aria-labelledby="accounts-title">
+            <h2 class="reveal" id="accounts-title" data-i18n="trm.accounts.h">Accounts</h2>
+            <ul class="doc-list">
+              <li class="reveal" data-i18n="trm.accounts.0.0">One person, one account.</li>
+              <li class="reveal" data-i18n="trm.accounts.0.1">You’re responsible for keeping your credentials safe.</li>
+            </ul>
+          </section>
+
+          <section class="doc-sec" id="use" aria-labelledby="use-title">
+            <h2 class="reveal" id="use-title" data-i18n="trm.use.h">Acceptable use</h2>
+            <ul class="doc-list">
+              <li class="reveal" data-i18n="trm.use.0.0">Only attack the targets inside labs and CTFs.</li>
+              <li class="reveal" data-i18n="trm.use.0.1">Never use what you learn here against systems you don’t have written permission to test.</li>
+              <li class="reveal" data-i18n="trm.use.0.2">Don’t attack the platform infrastructure. If you find a vulnerability, follow the disclosure policy.</li>
+              <li class="reveal" data-i18n="trm.use.0.3">Don’t extract malware samples from the labs.</li>
+              <li class="reveal" data-i18n="trm.use.0.4">Don’t share solutions to active CTF challenges.</li>
+            </ul>
+          </section>
+
+          <section class="doc-sec" id="content" aria-labelledby="content-title">
+            <h2 class="reveal" id="content-title" data-i18n="trm.content.h">Content you publish</h2>
+            <p class="reveal" data-i18n="trm.content.0">[License for write-ups and community content]</p>
+          </section>
+
+          <section class="doc-sec" id="plans" aria-labelledby="plans-title">
+            <h2 class="reveal" id="plans-title" data-i18n="trm.plans.h">Plans and payments</h2>
+            <p class="reveal" data-i18n="trm.plans.0">[Billing, renewals and refunds]</p>
+          </section>
+
+          <section class="doc-sec" id="termination" aria-labelledby="termination-title">
+            <h2 class="reveal" id="termination-title" data-i18n="trm.termination.h">Suspension and termination</h2>
+            <p class="reveal" data-i18n="trm.termination.0">[When we can suspend an account and how you can close yours]</p>
+          </section>
+
+          <section class="doc-sec" id="liability" aria-labelledby="liability-title">
+            <h2 class="reveal" id="liability-title" data-i18n="trm.liability.h">Liability</h2>
+            <p class="reveal" data-i18n="trm.liability.0">[Disclaimers and limitation of liability]</p>
+          </section>
+
+          <section class="doc-sec" id="law" aria-labelledby="law-title">
+            <h2 class="reveal" id="law-title" data-i18n="trm.law.h">Governing law</h2>
+            <p class="reveal" data-i18n="trm.law.0">[Jurisdiction]</p>
+          </section>
+
+        </article>
       </div>
-      <p class="copyright">© <span data-year>2026</span> Bifrost DevOps. <span data-i18n="f.rights">All rights reserved.</span></p>
-      <p class="credit-line"><span data-i18n="f.credit1">Site built by Karen Gil</span> · <a href="https://nheradev.com" target="_blank" rel="noopener">nheradev.com</a> · <span data-i18n="f.credit2">Part of my portfolio</span></p>
-      <p class="credit-line demo" data-i18n="f.demo">Portfolio demo page. No data is collected or sent.</p>
     </div>
-  </footer>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <nav class="foot-col" aria-label="Company">
+        <p class="foot-title" data-i18n="f.company">Company</p>
+        <ul>
+          <li><a href="about.html" data-i18n="f.about">About</a></li>
+          <li><a href="briefing.html" data-i18n="f.blog">Blog</a></li>
+          <li><a href="contact.html" data-i18n="f.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Platform">
+        <p class="foot-title" data-i18n="f.platform">Platform</p>
+        <ul>
+          <li><a href="gauntlet.html#labs" data-i18n="f.labs">Labs</a></li>
+          <li><a href="gauntlet.html#paths" data-i18n="f.paths">Learning Paths</a></li>
+          <li><a href="resources.html" data-i18n="f.resources">Resources</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Legal">
+        <p class="foot-title" data-i18n="f.legal">Legal</p>
+        <ul>
+          <li><a href="privacy.html" data-i18n="f.privacy">Privacy Policy</a></li>
+          <li><a href="terms.html" aria-current="page" data-i18n="f.terms">Terms of Service</a></li>
+          <li><a href="cookies.html" data-i18n="f.cookies">Cookie Policy</a></li>
+          <li><a href="security.html" data-i18n="f.whitepaper">Security Whitepaper</a></li>
+          <li><a href="disclosure.html" data-i18n="f.disclosure">Vulnerability Disclosure</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <p>© 2026 Bifrost DevOps. <span data-i18n="f.rights">All rights reserved.</span></p>
+      <p>
+        <span data-i18n="f.credit1">Site built by Karen Gil</span> ·
+        <span><a href="https://nheradev.com" rel="noopener">nheradev.com</a></span> ·
+        <span data-i18n="f.credit2">Part of my portfolio</span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<div class="demo-band">
+  <div class="shell">
+    <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true">
+      <path d="M7.5 1.6 14 13.2H1z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M7.5 6v3.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="7.5" cy="11.2" r=".8" fill="currentColor"/>
+    </svg>
+    <span data-i18n="f.demo">Portfolio demo page. No data is collected or sent.</span>
+  </div>
+</div>
+
+<script src="js/terms.js" defer></script>
 </body>
 </html>

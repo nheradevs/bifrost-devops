@@ -1,251 +1,378 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="gt.meta.title">The Gauntlet - Bifrost DevOps</title>
-  <meta name="description" data-i18n-attr="content:gt.meta.description" content="Ten DevOps pillars and three learning paths, from junior to senior. Red, blue, purple and GRC labs with no shortcuts.">
-  <meta name="theme-color" content="#0b2447">
-  <meta property="og:title" content="The Gauntlet - Bifrost DevOps">
-  <meta property="og:description" content="Ten pillars. Zero shortcuts.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/space-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/i18n.js" defer></script>
-  <script src="js/main.js" defer></script>
-  <script src="js/filter.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Gauntlet - Bifrost DevOps</title>
+<meta name="description" content="Pick a pillar, follow a path, or mix both. Every lab assumes you'll get stuck, and that you'll find your way out.">
+<meta name="theme-color" content="#edf2fb">
+<link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/gauntlet.css">
 </head>
-<body>
-  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+<body id="top">
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
-  <!-- ============ HEADER ============ -->
+<div class="top" id="top-panel">
+
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html">
-        <img src="assets/img/logo.svg" width="160" height="37" alt="Bifrost DevOps - Home" data-i18n-attr="alt:nav.home">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="Bifrost DevOps — home">
+        <strong>Bifrost</strong>
+        <svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true">
+          <path d="M8.5 1.4v14.2M1.4 8.5h14.2M3.5 3.5l10 10M13.5 3.5l-10 10" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
       </a>
 
-                <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Language">
-            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
-            <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
-          </div>
+      <div class="menu" id="primary-menu">
+        <nav class="nav" aria-label="Primary">
+          <a href="intelligence.html">Intelligence</a>
+          <a href="gauntlet.html" aria-current="true">The Gauntlet</a>
+          <a href="ctf.html">CTF</a>
+          <a href="briefing.html">Briefing</a>
+          <a href="operations.html">Operations</a>
+        </nav>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
-              data-i18n-attr="aria-label:nav.open" aria-label="Open menu">
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Main">
-        <ul class="nav-list">
-          <li><a href="intelligence.html" data-i18n="nav.intelligence">Intelligence</a></li>
-          <li><a href="gauntlet.html" aria-current="page" data-i18n="nav.gauntlet">The Gauntlet</a></li>
-          <li><a href="ctf.html" data-i18n="nav.ctf">CTF</a></li>
-          <li><a href="briefing.html" data-i18n="nav.briefing">Briefing</a></li>
-          <li><a href="operations.html" data-i18n="nav.operations">Operations</a></li>
-        </ul>
-        <div class="nav-actions">
-          <div class="nav-login-row"><a class="nav-login" href="login.html" data-i18n="nav.login">Log in</a><a class="btn btn-primary" href="signup.html" data-i18n="cta.initialize">Start</a></div>
+        <div class="header-actions">
+          <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Cambiar idioma">ES</button>
+          <a class="text-link bare" href="login.html" data-i18n="nav.login">Log in</a>
+          <a class="btn" href="signup.html" data-i18n="cta.initialize">Start</a>
         </div>
-      </nav>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 5.5h16M2 10h16M2 14.5h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
     </div>
   </header>
 
-  <main id="main">
-    <!-- ============ PAGE HERO ============ -->
-    <section class="page-hero container" aria-labelledby="gauntlet-title">
-      <h1 class="page-title" id="gauntlet-title">
-        <span class="line" data-i18n="gt.h1a">Ten pillars.</span>
-        <span class="line gradient-text" data-i18n="gt.h1b">Zero shortcuts.</span>
-      </h1>
-      <p class="page-lead" data-i18n="gt.lead">Pick a pillar, follow a path, or mix both. Every lab assumes you’ll get stuck, and that you’ll find your way out.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#labs" data-i18n="gt.jump.labs">Browse pillars</a>
-        <a class="btn btn-ghost" href="#paths" data-i18n="gt.jump.paths">See learning paths</a>
-      </div>
-    </section>
+  <section class="opening shell" aria-labelledby="hero-title">
+    <h1 id="hero-title">
+      <span>Ten pillars.</span>
+      <span>Zero shortcuts.</span>
+    </h1>
+    <p class="lead" data-i18n="gt.lead">Pick a pillar, follow a path, or mix both. Every lab assumes you'll get stuck, and that you'll find your way out.</p>
+    <p class="jumps">
+      <a class="text-link" href="#labs" data-i18n="gt.jump.labs">Browse pillars</a>
+      <a class="text-link" href="#paths" data-i18n="gt.jump.paths">See learning paths</a>
+    </p>
+  </section>
 
-    <hr class="divider container">
+  <a class="scroll-cue" href="#labs" aria-label="Scroll to the pillars">
+    <svg width="22" height="13" viewBox="0 0 22 13" aria-hidden="true">
+      <path d="M1.5 1.5 11 11l10-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</div>
 
-    <!-- ============ TRACKS CATALOG ============ -->
-    <section class="section container" id="labs" aria-labelledby="labs-title">
-      <div class="section-head">
-        <h2 class="h2" id="labs-title" data-i18n="gt.labs.title">Pillars</h2>
-        <p class="section-sub" data-i18n="gt.labs.sub">Filter by side. Or do not, and try them all.</p>
-      </div>
+<main id="main">
 
-      <!-- Shown only when JS runs (filter.js removes `hidden`) -->
-      <div class="filters" role="group" data-i18n-attr="aria-label:gt.filter.label" aria-label="Filter pillars by side" hidden>
-        <button type="button" class="chip" data-filter="all" aria-pressed="true" data-i18n="gt.filter.all">All</button>
-        <button type="button" class="chip" data-filter="red" aria-pressed="false">Build</button>
-        <button type="button" class="chip" data-filter="blue" aria-pressed="false">Operate</button>
-        <button type="button" class="chip" data-filter="purple" aria-pressed="false">Both</button>
-        <button type="button" class="chip" data-filter="grc" aria-pressed="false">Cost</button>
-      </div>
-      <p class="sr-only" aria-live="polite" data-filter-status></p>
-
-      <ul class="track-grid">
-        <li class="track-card" data-filter-item data-tags="red">
-          <h3 data-i18n="t1.h">CI/CD Without Theater</h3>
-          <p data-i18n="t1.p">Pipelines that run where they should: fast, reliable and boring. No ten-approval chains nobody reads.</p>
-          <ul class="tags"><li class="tag tag-red">Build</li></ul>
-          <p class="track-meta tbd">[N] labs</p>
-        </li>
-        <li class="track-card" data-filter-item data-tags="red">
-          <h3 data-i18n="t2.h">Infrastructure as Code</h3>
-          <p data-i18n="t2.p">If your infrastructure is not versioned, it does not exist. Terraform with real review and plans that do not surprise anyone.</p>
-          <ul class="tags"><li class="tag tag-red">Build</li></ul>
-          <p class="track-meta tbd">[N] labs</p>
-        </li>
-        <li class="track-card" data-filter-item data-tags="red">
-          <h3 data-i18n="t3.h">Kubernetes Under Fire</h3>
-          <p data-i18n="t3.p">Manifests you still understand in December. Probes, limits and rollbacks that do not require a ritual.</p>
-          <ul class="tags"><li class="tag tag-red">Build</li></ul>
-          <p class="track-meta tbd">[N] labs</p>
-        </li>
-        <li class="track-card" data-filter-item data-tags="red blue">
-          <h3 data-i18n="t4.h">Observability That Answers</h3>
-          <p data-i18n="t4.p">Metrics, logs and traces that reply before your client does. Alerts that do not scream about everything.</p>
-          <ul class="tags"><li class="tag tag-red">Build</li><li class="tag tag-blue">Operate</li></ul>
-          <p class="track-meta tbd">[N] labs</p>
-        </li>
-        <li class="track-card" data-filter-item data-tags="red blue">
-          <h3 data-i18n="t5.h">Friday Deploy Drills</h3>
-          <p data-i18n="t5.p">Feature flags, gradual rollouts and rollback plans that are not a wish. Deploying on Friday stops being a bet.</p>
-          <ul class="tags"><li class="tag tag-red">Build</li><li class="tag tag-blue">Operate</li></ul>
-          <p class="track-meta tbd">[N] labs</p>
-        </li>
-        <li class="track-card" data-filter-item data-tags="blue">
-          <h3 data-i18n="t6.h">Incident Forensics</h3>
-          <p data-i18n="t6.p">Rebuild what happened from incomplete logs and a confusing Slack thread. No invented villains.</p>
-          <ul class="tags"><li class="tag tag-blue">Operate</li></ul>
-          <p class="track-meta tbd">[N] labs</p>
-        </li>
-        <li class="track-card" data-filter-item data-tags="blue">
-          <h3 data-i18n="t7.h">Backups That Restore</h3>
-          <p data-i18n="t7.p">A backup without a restore test is a wish. Automate actually checking it, not just dreaming about it.</p>
-          <ul class="tags"><li class="tag tag-blue">Operate</li></ul>
-          <p class="track-meta tbd">[N] labs</p>
-        </li>
-        <li class="track-card" data-filter-item data-tags="red">
-          <h3 data-i18n="t8.h">Honest Automation</h3>
-          <p data-i18n="t8.p">Automate what truly repeats. Document the rest and keep living. Scripts nobody understands are debt too.</p>
-          <ul class="tags"><li class="tag tag-red">Build</li></ul>
-          <p class="track-meta tbd">[N] labs</p>
-        </li>
-        <li class="track-card" data-filter-item data-tags="grc">
-          <h3 data-i18n="t9.h">Cost and Capacity</h3>
-          <p data-i18n="t9.p">The cloud is not free and autoscaling is not a budget strategy. Read the bill before finance does.</p>
-          <ul class="tags"><li class="tag tag-grc">Cost</li></ul>
-          <p class="track-meta tbd">[N] labs</p>
-        </li>
-        <li class="track-card" data-filter-item data-tags="purple">
-          <h3 data-i18n="t10.h">Controlled Game Days</h3>
-          <p data-i18n="t10.p">We break things on purpose, with permission and an exit plan. Controlled friction builds muscle.</p>
-          <ul class="tags"><li class="tag tag-purple">Both</li></ul>
-          <p class="track-meta tbd">[N] labs</p>
-        </li>
-      </ul>
-    </section>
-
-    <hr class="divider container">
-
-    <!-- ============ LEARNING PATHS ============ -->
-    <section class="section container" id="paths" aria-labelledby="paths-title">
-      <div class="section-head">
-        <h2 class="h2" id="paths-title" data-i18n="gt.paths.title">Learning paths</h2>
-        <p class="section-sub" data-i18n="gt.paths.sub">Three levels. Pick by what you can already do, not by your job title.</p>
-      </div>
-
-      <ol class="paths">
-        <li class="path">
-          <p class="path-level"><span class="step-num" aria-hidden="true">01</span> Junior</p>
-          <h3 data-i18n="gt.l1.h">Survive the first shift</h3>
-          <p data-i18n="gt.l1.p">You know the theory. Now learn to stay calm while an alert keeps firing.</p>
-          <ul class="path-topics">
-            <li data-i18n="gt.l1.t1">Networking and protocols</li>
-            <li data-i18n="gt.l1.t2">Git beyond commit and push</li>
-            <li data-i18n="gt.l1.t3">Containers without magic</li>
-            <li data-i18n="gt.l1.t4">Alert triage</li>
-          </ul>
-          <p class="track-meta tbd">[N] labs · [N] h</p>
-        </li>
-        <li class="path">
-          <p class="path-level"><span class="step-num" aria-hidden="true">02</span> Mid</p>
-          <h3 data-i18n="gt.l2.h">Own the incident</h3>
-          <p data-i18n="gt.l2.p">You can solve labs. Now solve them with noise, pressure and missing context.</p>
-          <ul class="path-topics">
-            <li data-i18n="gt.l2.t1">Real CI/CD pipelines</li>
-            <li data-i18n="gt.l2.t2">Infrastructure as code with review</li>
-            <li data-i18n="gt.l2.t3">Kubernetes in production</li>
-            <li data-i18n="gt.l2.t4">Incident forensics</li>
-          </ul>
-          <p class="track-meta tbd">[N] labs · [N] h</p>
-        </li>
-        <li class="path">
-          <p class="path-level"><span class="step-num" aria-hidden="true">03</span> Senior</p>
-          <h3 data-i18n="gt.l3.h">Lead the response</h3>
-          <p data-i18n="gt.l3.p">You’ve done this before. Now do it faster, quieter, and explain it to whoever signs the checks.</p>
-          <ul class="path-topics">
-            <li data-i18n="gt.l3.t1">Observability and SLOs</li>
-            <li data-i18n="gt.l3.t2">Internal platform automation</li>
-            <li data-i18n="gt.l3.t3">Game days and controlled chaos</li>
-            <li data-i18n="gt.l3.t4">Executive reporting and cloud costs</li>
-          </ul>
-          <p class="track-meta tbd">[N] labs · [N] h</p>
-        </li>
-      </ol>
-    </section>
-
-    <!-- ============ FINAL CTA ============ -->
-    <section class="final-cta container" aria-labelledby="gt-final">
-      <p class="final-text" id="gt-final" data-i18n="gt.final">Ready to get stuck?</p>
-      <div class="final-actions">
-        <a class="btn btn-primary" href="signup.html" data-i18n="cta.initialize">Start</a>
-        <a class="btn btn-ghost" href="intelligence.html" data-i18n="gt.final.how">How missions work</a>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <div class="container">
-      <hr class="divider">
-      <div class="footer-cols">
-        <nav aria-labelledby="f-company">
-          <h2 class="footer-title" id="f-company" data-i18n="f.company">Company</h2>
-          <ul>
-            <li><a href="about.html" data-i18n="f.about">About</a></li>
-            <li><a href="briefing.html" data-i18n="f.blog">Blog</a></li>
-            <li><a href="contact.html" data-i18n="f.contact">Contact</a></li>
-          </ul>
-        </nav>
-        <nav aria-labelledby="f-platform">
-          <h2 class="footer-title" id="f-platform" data-i18n="f.platform">Platform</h2>
-          <ul>
-            <li><a href="gauntlet.html#labs" data-i18n="f.labs">Labs</a></li>
-            <li><a href="gauntlet.html#paths" data-i18n="f.paths">Learning Paths</a></li>
-            <li><a href="resources.html" data-i18n="f.resources">Resources</a></li>
-          </ul>
-        </nav>
-        <nav aria-labelledby="f-legal">
-          <h2 class="footer-title" id="f-legal" data-i18n="f.legal">Legal</h2>
-          <ul>
-            <li><a href="privacy.html" data-i18n="f.privacy">Privacy Policy</a></li>
-            <li><a href="terms.html" data-i18n="f.terms">Terms of Service</a></li>
-            <li><a href="cookies.html" data-i18n="f.cookies">Cookie Policy</a></li>
-            <li><a href="security.html" data-i18n="f.whitepaper">Security Whitepaper</a></li>
-            <li><a href="disclosure.html" data-i18n="f.disclosure">Vulnerability Disclosure</a></li>
-          </ul>
-        </nav>
-      </div>
-      <p class="copyright">© <span data-year>2026</span> Bifrost DevOps. <span data-i18n="f.rights">All rights reserved.</span></p>
-      <p class="credit-line"><span data-i18n="f.credit1">Site built by Karen Gil</span> · <a href="https://nheradev.com" target="_blank" rel="noopener">nheradev.com</a> · <span data-i18n="f.credit2">Part of my portfolio</span></p>
-      <p class="credit-line demo" data-i18n="f.demo">Portfolio demo page. No data is collected or sent.</p>
+  <!-- pillars -->
+  <section class="section shell" id="labs" aria-labelledby="labs-title">
+    <div class="section-head reveal">
+      <h2 id="labs-title" data-i18n="gt.labs.title">Pillars</h2>
+      <p class="after" data-i18n="gt.labs.sub">Filter by side. Or do not, and try them all.</p>
     </div>
-  </footer>
+
+    <div class="filters reveal" role="group" aria-label="Filter pillars by side">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true" data-i18n="gt.filter.all">All</button>
+      <button class="chip" type="button" data-filter="build" aria-pressed="false">Build</button>
+      <button class="chip" type="button" data-filter="operate" aria-pressed="false">Operate</button>
+      <button class="chip" type="button" data-filter="both" aria-pressed="false">Both</button>
+      <button class="chip" type="button" data-filter="cost" aria-pressed="false">Cost</button>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal" data-side="build">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: a pipeline with three stages">
+            <g fill="none" stroke="#468faf" stroke-width="1.6" stroke-linecap="round">
+              <path d="M14 50h20M54 50h18M94 50h18M134 50h12"/>
+              <rect x="34" y="34" width="20" height="32" rx="5"/><rect x="72" y="34" width="22" height="32" rx="5"/><rect x="112" y="34" width="22" height="32" rx="5"/>
+            </g>
+            <circle cx="44" cy="50" r="3.4" fill="#468faf"/><circle cx="83" cy="50" r="3.4" fill="#ff6b35"/><circle cx="123" cy="50" r="3.4" fill="#468faf"/>
+          </svg>
+        </div>
+        <h3 data-i18n="t1.h">CI/CD Without Theater</h3>
+        <p data-i18n="t1.p">Pipelines that run where they should: fast, reliable and boring. No ten-approval chains nobody reads.</p>
+        <p class="tag">Build</p>
+      </article>
+
+      <article class="card reveal" data-side="build">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: stacked configuration blocks under version control">
+            <g fill="none" stroke="#468faf" stroke-width="1.6">
+              <rect x="28" y="22" width="104" height="20" rx="5"/>
+              <rect x="28" y="48" width="104" height="20" rx="5"/>
+              <rect x="28" y="74" width="70" height="16" rx="5"/>
+            </g>
+            <g fill="#16425b" opacity=".5"><rect x="38" y="29" width="34" height="6" rx="3"/><rect x="38" y="55" width="48" height="6" rx="3"/></g>
+            <circle cx="120" cy="82" r="5" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <h3 data-i18n="t2.h">Infrastructure as Code</h3>
+        <p data-i18n="t2.p">If your infrastructure is not versioned, it does not exist. Terraform with real review and plans that do not surprise anyone.</p>
+        <p class="tag">Build</p>
+      </article>
+
+      <article class="card reveal" data-side="build">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: a cluster of nodes with one failing">
+            <g fill="none" stroke="#468faf" stroke-width="1.6">
+              <circle cx="80" cy="50" r="14"/>
+              <circle cx="34" cy="30" r="9"/><circle cx="34" cy="70" r="9"/>
+              <circle cx="126" cy="30" r="9"/><circle cx="126" cy="70" r="9"/>
+              <path d="M43 36l24 9M43 64l24-9M117 36l-24 9M117 64l-24-9"/>
+            </g>
+            <circle cx="126" cy="70" r="9" fill="#ff6b35" opacity=".9"/>
+          </svg>
+        </div>
+        <h3 data-i18n="t3.h">Kubernetes Under Fire</h3>
+        <p data-i18n="t3.p">Manifests you still understand in December. Probes, limits and rollbacks that do not require a ritual.</p>
+        <p class="tag">Build</p>
+      </article>
+
+      <article class="card reveal" data-side="build">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: a metrics chart with an alert threshold">
+            <g fill="none" stroke="#468faf" stroke-width="1.6" stroke-linecap="round">
+              <path d="M20 78h120M20 78V24"/>
+              <path d="M28 62l18-14 16 8 18-22 16 14 20-18"/>
+              <path d="M20 44h120" stroke-dasharray="4 5" opacity=".7"/>
+            </g>
+            <circle cx="116" cy="28" r="4.5" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <h3 data-i18n="t4.h">Observability That Answers</h3>
+        <p data-i18n="t4.p">Metrics, logs and traces that reply before your client does. Alerts that do not scream about everything.</p>
+        <p class="tag">Build</p>
+      </article>
+
+      <article class="card reveal" data-side="build">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: a gradual rollout split into three phases">
+            <g fill="none" stroke="#468faf" stroke-width="1.6">
+              <rect x="24" y="38" width="30" height="26" rx="5"/>
+              <rect x="64" y="38" width="30" height="26" rx="5"/>
+              <rect x="104" y="38" width="30" height="26" rx="5"/>
+              <path d="M54 51h10M94 51h10"/>
+            </g>
+            <g fill="#16425b" opacity=".45"><rect x="30" y="46" width="18" height="10" rx="3"/></g>
+            <g fill="#468faf" opacity=".7"><rect x="70" y="46" width="18" height="10" rx="3"/></g>
+            <g fill="#ff6b35"><rect x="110" y="46" width="18" height="10" rx="3"/></g>
+          </svg>
+        </div>
+        <h3 data-i18n="t5.h">Friday Deploy Drills</h3>
+        <p data-i18n="t5.p">Feature flags, gradual rollouts and rollback plans that are not a wish. Deploying on Friday stops being a bet.</p>
+        <p class="tag">Build</p>
+      </article>
+
+      <article class="card reveal" data-side="operate">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: log lines being traced back to a cause">
+            <g fill="#16425b" opacity=".38">
+              <rect x="24" y="28" width="58" height="6" rx="3"/><rect x="24" y="42" width="80" height="6" rx="3"/>
+              <rect x="24" y="56" width="44" height="6" rx="3"/><rect x="24" y="70" width="66" height="6" rx="3"/>
+            </g>
+            <g fill="none" stroke="#ff6b35" stroke-width="1.8">
+              <circle cx="118" cy="52" r="16"/><path d="M130 64l10 10"/>
+            </g>
+          </svg>
+        </div>
+        <h3 data-i18n="t6.h">Incident Forensics</h3>
+        <p data-i18n="t6.p">Rebuild what happened from incomplete logs and a confusing Slack thread. No invented villains.</p>
+        <p class="tag">Operate</p>
+      </article>
+
+      <article class="card reveal" data-side="operate">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: a stored backup being restored">
+            <g fill="none" stroke="#468faf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M28 28v40a18 7 0 0 0 36 0V28"/>
+              <ellipse cx="46" cy="28" rx="18" ry="7"/>
+              <path d="M80 42h24a13 13 0 0 1 0 26H92"/>
+              <path d="M100 60l-8 8 8 8"/>
+            </g>
+            <circle cx="46" cy="52" r="3.2" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <h3>Backups That Restore</h3>
+        <p>A backup without a restore test is a wish. Automate actually checking it, not just dreaming about it.</p>
+        <p class="tag">Operate</p>
+      </article>
+
+      <article class="card reveal" data-side="build">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: one step of a routine looping back to the first">
+            <g fill="none" stroke="#468faf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="26" y="30" width="24" height="24" rx="5"/>
+              <rect x="68" y="30" width="24" height="24" rx="5"/>
+              <rect x="110" y="30" width="24" height="24" rx="5"/>
+              <path d="M118 54v6a5 5 0 0 1-5 5H49a5 5 0 0 1-5-5v-6"/>
+              <path d="M38 60l6-6 6 6"/>
+            </g>
+            <circle cx="80" cy="42" r="3.4" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <h3>Honest Automation</h3>
+        <p>Automate what truly repeats. Document the rest and keep living. Scripts nobody understands are debt too.</p>
+        <p class="tag">Build</p>
+      </article>
+
+      <article class="card reveal" data-side="cost">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: bars rising past a budget line">
+            <g fill="none" stroke="#468faf" stroke-width="1.6" stroke-linecap="round">
+              <path d="M26 78h108M26 78V24"/>
+              <rect x="42" y="56" width="18" height="22" rx="3"/>
+              <rect x="70" y="44" width="18" height="34" rx="3"/>
+              <rect x="98" y="32" width="18" height="46" rx="3"/>
+              <path d="M26 40h108" stroke-dasharray="4 5" opacity=".7"/>
+            </g>
+            <circle cx="107" cy="40" r="4.4" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <h3>Cost and Capacity</h3>
+        <p>The cloud is not free and autoscaling is not a budget strategy. Read the bill before finance does.</p>
+        <p class="tag">Cost</p>
+      </article>
+
+      <article class="card reveal" data-side="both">
+        <div class="media">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Reference illustration: a calendar with one day marked">
+            <g fill="none" stroke="#468faf" stroke-width="1.6" stroke-linecap="round">
+              <rect x="36" y="28" width="88" height="56" rx="8"/>
+              <path d="M36 44h88"/>
+              <path d="M56 20v12M104 20v12"/>
+            </g>
+            <g fill="#16425b" opacity=".38">
+              <rect x="50" y="52" width="12" height="9" rx="2"/><rect x="74" y="52" width="12" height="9" rx="2"/>
+              <rect x="98" y="52" width="12" height="9" rx="2"/><rect x="50" y="68" width="12" height="9" rx="2"/>
+              <rect x="74" y="68" width="12" height="9" rx="2"/>
+            </g>
+            <rect x="98" y="68" width="12" height="9" rx="2" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <h3>Controlled Game Days</h3>
+        <p>We break things on purpose, with permission and an exit plan. Controlled friction builds muscle.</p>
+        <p class="tag">Both</p>
+      </article>
+    </div>
+
+  </section>
+
+  <!-- learning paths -->
+  <section class="section shell" id="paths" aria-labelledby="paths-title">
+    <div class="section-head reveal">
+      <h2 id="paths-title" data-i18n="gt.paths.title">Learning paths</h2>
+      <p class="after" data-i18n="gt.paths.sub">Three levels. Pick by what you can already do, not by your job title.</p>
+    </div>
+
+    <div class="paths">
+      <article class="path reveal">
+        <h3><span class="lvl-i">01</span>Junior</h3>
+        <p class="lvl-for">Survive the first shift</p>
+        <ul class="topics">
+          <li>Networking and protocols</li>
+          <li data-i18n="gt.l1.t2">Git beyond commit and push</li>
+          <li data-i18n="gt.l1.t3">Containers without magic</li>
+          <li data-i18n="gt.l1.t4">Alert triage</li>
+        </ul>
+      </article>
+
+      <article class="path reveal">
+        <h3><span class="lvl-i">02</span>Mid</h3>
+        <p class="lvl-for">Own the incident</p>
+        <ul class="topics">
+          <li>Real CI/CD pipelines</li>
+          <li data-i18n="gt.l2.t2">Infrastructure as code with review</li>
+          <li data-i18n="gt.l2.t3">Kubernetes in production</li>
+          <li data-i18n="gt.l2.t4">Incident forensics</li>
+        </ul>
+      </article>
+
+      <article class="path reveal">
+        <h3><span class="lvl-i">03</span>Senior</h3>
+        <p class="lvl-for">Lead the response</p>
+        <ul class="topics">
+          <li>Observability and SLOs</li>
+          <li data-i18n="gt.l3.t2">Internal platform automation</li>
+          <li data-i18n="gt.l3.t3">Game days and controlled chaos</li>
+          <li data-i18n="gt.l3.t4">Executive reporting and cloud costs</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- closing -->
+  <section class="closing" id="final" aria-labelledby="final-title">
+    <div class="shell">
+      <h2 id="final-title" class="reveal" data-i18n="gt.final">Ready to get stuck?</h2>
+      <div class="actions reveal">
+        <a class="btn btn--ghost" href="intelligence.html" data-i18n="gt.final.how">How missions work</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <nav class="foot-col" aria-label="Company">
+        <p class="foot-title" data-i18n="f.company">Company</p>
+        <ul>
+          <li><a href="about.html" data-i18n="f.about">About</a></li>
+          <li><a href="briefing.html" data-i18n="f.blog">Blog</a></li>
+          <li><a href="contact.html" data-i18n="f.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Platform">
+        <p class="foot-title" data-i18n="f.platform">Platform</p>
+        <ul>
+          <li><a href="gauntlet.html#labs" data-i18n="f.labs">Labs</a></li>
+          <li><a href="gauntlet.html#paths" data-i18n="f.paths">Learning Paths</a></li>
+          <li><a href="resources.html" data-i18n="f.resources">Resources</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Legal">
+        <p class="foot-title" data-i18n="f.legal">Legal</p>
+        <ul>
+          <li><a href="privacy.html" data-i18n="f.privacy">Privacy Policy</a></li>
+          <li><a href="terms.html" data-i18n="f.terms">Terms of Service</a></li>
+          <li><a href="cookies.html" data-i18n="f.cookies">Cookie Policy</a></li>
+          <li><a href="security.html" data-i18n="f.whitepaper">Security Whitepaper</a></li>
+          <li><a href="disclosure.html" data-i18n="f.disclosure">Vulnerability Disclosure</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <p>© 2026 Bifrost DevOps. <span data-i18n="f.rights">All rights reserved.</span></p>
+      <p>
+        <span data-i18n="f.credit1">Site built by Karen Gil</span> ·
+        <span><a href="https://nheradev.com" rel="noopener">nheradev.com</a></span> ·
+        <span data-i18n="f.credit2">Part of my portfolio</span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<div class="demo-band">
+  <div class="shell">
+    <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true">
+      <path d="M7.5 1.6 14 13.2H1z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M7.5 6v3.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="7.5" cy="11.2" r=".8" fill="currentColor"/>
+    </svg>
+    <span data-i18n="f.demo">Portfolio demo page. No data is collected or sent.</span>
+  </div>
+</div>
+
+<script src="js/gauntlet.js" defer></script>
 </body>
 </html>
