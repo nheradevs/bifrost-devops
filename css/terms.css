@@ -44,7 +44,6 @@
 .doc-toc {
   margin-top: 16px;
   padding-top: 16px;
-  border-top: 1px solid var(--line-2);
   display: grid;
   gap: 11px;
 }
@@ -85,7 +84,6 @@
 }
 .doc-sec {
   padding-top: clamp(18px, 2.4vw, 26px);
-  border-top: 1px solid var(--line);
   scroll-margin-top: 24px;
 }
 .doc-sec + .doc-sec { margin-top: clamp(30px, 4vw, 46px); }
@@ -157,8 +155,6 @@
   }
   .top.is-open .menu { display: flex; }
   .nav { margin: 0; flex-direction: column; align-items: stretch; gap: 0; }
-  .nav a { padding: 14px 0; font-size: 16px; border-bottom: 1px solid rgba(22, 66, 91, .12); }
-  .nav a:last-child { border-bottom-color: transparent; }
   .header-actions { margin-top: 12px; gap: 16px; }
   .header-actions .btn { margin-left: auto; }
 

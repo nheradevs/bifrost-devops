@@ -223,7 +223,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   display: inline-flex;
 }
 .scroll-cue svg { display: block; }
-.section { padding-block: clamp(64px, 9vw, 128px); }
+.section { padding-block: clamp(56px, 7vw, 100px); }
 .section-head { max-width: none; }
 .section-head h2 { font-size: clamp(28px, 4.4vw, 52px);  max-width: 20ch;}
 .section-head .after {
@@ -395,7 +395,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .foot-base {
   margin-top: 42px;
   padding-top: 20px;
-  border-top: 1px solid var(--line);
   display: flex;
   flex-wrap: wrap;
   gap: 10px 26px;
@@ -407,7 +406,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .demo-band {
   background: var(--deep);
   color: var(--pale);
-  margin: 0 var(--gutter) var(--gutter);
+  margin: 0 var(--gutter) clamp(24px, 4vw, 56px);
   border-radius: var(--r-panel);
   padding-block: 20px;
 }
@@ -420,6 +419,36 @@ ul { margin: 0; padding: 0; list-style: none; }
   font-size: 14.5px;
 }
 .demo-band svg { flex: none; }
+/* --- numbered pieces: the numeral sits on the page accent, not on a line --- */
+.step-no,
+.no,
+.lvl-i {
+  display: inline-grid;
+  place-items: center;
+  font-family: var(--display);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.045em;
+  font-variant-numeric: tabular-nums;
+  color: var(--deep);
+  background: var(--pale);
+  flex: none;
+}
+.step-no,
+.no {
+  width: clamp(52px, 5.2vw, 66px);
+  height: clamp(52px, 5.2vw, 66px);
+  font-size: clamp(24px, 2.4vw, 31px);
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 1.5px rgba(22, 66, 91, .1);
+}
+.lvl-i {
+  width: 32px;
+  height: 32px;
+  font-size: 14px;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1.5px rgba(22, 66, 91, .1);
+}
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .55s var(--ease), transform .55s var(--ease); }
 .reveal.in { opacity: 1; transform: none; }
 @media (max-width: 1040px) {
@@ -442,8 +471,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   }
   .top.is-open .menu { display: flex; }
   .nav { margin: 0; flex-direction: column; align-items: stretch; gap: 0; }
-  .nav a { padding: 14px 0; font-size: 16px; border-bottom: 1px solid rgba(22, 66, 91, .12); }
-  .nav a:last-child { border-bottom-color: transparent; }
   .header-actions { margin-top: 12px; gap: 16px; }
   .header-actions .btn { margin-left: auto; }
 
