@@ -1,4 +1,7 @@
 /* Bifrost DevOps - gauntlet: overrides and page-specific components. */
+
+/* Page accent: overrides the shared --pale from site.css. */
+:root { --pale: #fae1dd; }
 .opening .lead {
   margin-top: clamp(20px, 2.4vw, 28px);
   max-width: 52ch;
@@ -59,17 +62,13 @@
 }
 .path h3 {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 11px;
   font-size: 21px;
   letter-spacing: -.024em;
 }
 .path .lvl-i {
-  font-family: var(--display);
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0;
-  color: var(--mid-ink);
+  letter-spacing: -.03em;
 }
 .path .lvl-for {
   margin-top: 9px;
@@ -82,9 +81,7 @@
   line-height: 1.5;
   color: var(--ink-soft);
   padding: 11px 0;
-  border-top: 1px solid var(--line);
 }
-.topics li:first-child { border-top: 0; padding-top: 0; }
 @media (max-width: 1040px) {
   .burger { display: inline-flex; }
   .menu {
@@ -105,8 +102,6 @@
   }
   .top.is-open .menu { display: flex; }
   .nav { margin: 0; flex-direction: column; align-items: stretch; gap: 0; }
-  .nav a { padding: 14px 0; font-size: 16px; border-bottom: 1px solid rgba(22, 66, 91, .12); }
-  .nav a:last-child { border-bottom-color: transparent; }
   .header-actions { margin-top: 12px; gap: 16px; }
   .header-actions .btn { margin-left: auto; }
 

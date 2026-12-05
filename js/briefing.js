@@ -61,7 +61,15 @@ var BM_I18N = {
   "use strict";
 
   var root = document.documentElement;
-  var lang = "en";
+  /* The visitor's language choice must survive navigation, so read it before
+     anything renders. Private mode or blocked storage falls back to English. */
+  var lang = (function () {
+    try {
+      return window.localStorage.getItem("bm-lang") === "es" ? "es" : "en";
+    } catch (e) {
+      return "en";
+    }
+  })();
   var toggle = document.getElementById("lang-toggle");
   var panel = document.getElementById("top-panel");
   var burger = document.getElementById("burger");
@@ -120,7 +128,14 @@ var BM_I18N = {
     setMenu(menuOpen());
   }
 
-  if (toggle) toggle.addEventListener("click", function () { apply(lang === "en" ? "es" : "en"); });
+  if (toggle) toggle.addEventListener("click", function () {
+    var next = lang === "en" ? "es" : "en";
+    try { window.localStorage.setItem("bm-lang", next); } catch (e) { /* storage blocked: choice lasts this page only */ }
+    apply(next);
+  });
+
+  /* the stored choice also applies to the page that just loaded */
+  if (lang === "es") apply("es");
 
   /* --- the form is a demo: nothing leaves the page --- */
   var form = document.getElementById("newsletter-form");
