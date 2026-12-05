@@ -3,22 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>404 - Bifrost DevOps</title>
+<title>Page not found - Bifrost DevOps</title>
 <meta name="description" content="Page not found. This is a portfolio demo; no data is collected or sent.">
 <meta name="theme-color" content="#edf2fb">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css">
-</head>
 <body id="top">
-<a class="skip-link" href="#main">Skip to content</a>
-<div class="top" id="top-panel">
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
 <div class="top" id="top-panel">
 
   <header class="site-header">
     <div class="shell">
-      <a class="brand" href="/" aria-label="Bifrost DevOps — home">
+      <a class="brand" href="/index" aria-label="Bifrost DevOps — home">
         <strong>Bifrost</strong>
       </a>
 
@@ -49,15 +48,12 @@
     </div>
   </header>
 
-  <section class="opening shell" aria-labelledby="hero-title">
-    <h1 id="hero-title">
-      <span data-i18n="hero.l1">Friday Deploys</span>
-      <span data-i18n="hero.l2">Should Not Be Scary.</span>
-      <span data-i18n="hero.l3">Ours Are. Mostly.</span>
-    </h1>
+  <section class="opening shell" aria-labelledby="doc-title">
+    <h1 id="doc-title" data-i18n="prv.h1">Privacy policy</h1>
+    <p class="lead" data-i18n="prv.lead">What data we collect, why, and what you can do about it. Written to be read, not to be skipped.</p>
   </section>
 
-  <a class="scroll-cue" href="#intro" aria-label="Scroll to content">
+  <a class="scroll-cue" href="#sections" aria-label="Scroll to content">
     <svg width="22" height="13" viewBox="0 0 22 13" aria-hidden="true">
       <path d="M1.5 1.5 11 11l10-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
@@ -65,15 +61,57 @@
 </div>
 
 <main id="main">
-  <section class="opening shell" aria-labelledby="nf-title">
-    <h1 id="nf-title">
-      <span data-i18n="404.title">404. This page did not deploy.</span>
-      <span data-i18n="404.text">Or it never shipped. Either way, there is no secret here.</span>
-    </h1>
+  <section class="section shell nf-page" aria-labelledby="nf-title">
+    <div class="section-head">
+      <p class="nf-code" aria-hidden="true">404</p>
+      <h1 id="nf-title" data-i18n="404.title">This page did not deploy.</h1>
+      <p class="after" data-i18n="404.text">Or it never shipped. Either way, there is no secret here.</p>
+    </div>
     <p class="nf-actions"><a class="btn" href="/" data-i18n="404.back">Back to base</a></p>
   </section>
 </main>
-</div>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <nav class="foot-col" aria-label="Company">
+        <p class="foot-title" data-i18n="f.company">Company</p>
+        <ul>
+          <li><a href="/about" data-i18n="f.about">About</a></li>
+          <li><a href="/briefing" data-i18n="f.blog">Blog</a></li>
+          <li><a href="/contact" data-i18n="f.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Platform">
+        <p class="foot-title" data-i18n="f.platform">Platform</p>
+        <ul>
+          <li><a href="/gauntlet#labs" data-i18n="f.labs">Labs</a></li>
+          <li><a href="/gauntlet#paths" data-i18n="f.paths">Learning Paths</a></li>
+          <li><a href="/resources" data-i18n="f.resources">Resources</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Legal">
+        <p class="foot-title" data-i18n="f.legal">Legal</p>
+        <ul>
+          <li><a href="/privacy" aria-current="page" data-i18n="f.privacy">Privacy Policy</a></li>
+          <li><a href="/terms" data-i18n="f.terms">Terms of Service</a></li>
+          <li><a href="/cookies" data-i18n="f.cookies">Cookie Policy</a></li>
+          <li><a href="/security" data-i18n="f.whitepaper">Security Whitepaper</a></li>
+          <li><a href="/disclosure" data-i18n="f.disclosure">Vulnerability Disclosure</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <p>© 2026 Bifrost DevOps. <span data-i18n="f.rights">All rights reserved.</span></p>
+      <p>
+        <span data-i18n="f.credit1">Site built by Karen Gil</span> ·
+        <span><a href="https://nheradev.com" target="_blank" rel="noopener noreferrer">nheradev.com</a></span> ·
+        <span data-i18n="f.credit2">Part of my portfolio</span>
+      </p>
+    </div>
+  </div>
+</footer>
+
 <div class="demo-band">
   <div class="shell">
     <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true">
