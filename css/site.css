@@ -491,3 +491,21 @@ ul { margin: 0; padding: 0; list-style: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .btn, .nav a, .lang-toggle { transition: none; }
 }
+
+/* --- 404 page --- */
+.nf-code {
+  font-family: var(--display);
+  font-size: clamp(56px, 9vw, 120px);
+  font-weight: 700;
+  line-height: .9;
+  letter-spacing: -.05em;
+  color: var(--mid);
+}
+.nf-page h1 {
+  font-family: var(--display);
+  font-size: clamp(30px, 4.6vw, 52px);
+  line-height: 1.06;
+  letter-spacing: -.03em;
+  margin-top: clamp(12px, 1.6vw, 18px);
+}
+.nf-actions { margin-top: clamp(24px, 3vw, 34px); }

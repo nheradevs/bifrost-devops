@@ -1,60 +1,20 @@
-/* English is the markup source (SEO and no-JS safe); Spanish lives here,
-   keyed by data-i18n — the same split the live site uses. Section names in
-   the menu are brand names and stay in English. */
+/* 404 page dictionary, built from the shared page set plus its own strings.
+   English is the markup source (SEO and no-JS safe); Spanish lives here,
+   keyed by data-i18n — the same split the live site uses. The index entries
+   reuse the section-heading keys, so the list says the same thing as the
+   headings below it in either language. The "Last updated" line, the draft
+   notice and the © line have no key in the live dictionary and stay English. */
 var BM_I18N = {
   es: {
-    "404.title": "404. Esta página cayó.",
-    "404.text": "O nunca se desplegó. En cualquier caso, aquí no hay ningún secreto.",
+    "404.title": "Esta p\u00e1gina no se despleg\u00f3.",
+    "404.text": "O nunca se public\u00f3. En cualquier caso, aqu\u00ed no hay ning\u00fan secreto.",
     "404.back": "Volver al inicio",
-    "a11y.skip": "Saltar al contenido",
-    "nav.login": "Iniciar sesi\u00f3n",
+    "a11y.skip": "Ir al contenido",
     "nav.open": "Abrir menú",
     "nav.close": "Cerrar menú",
+    "nav.login": "Iniciar sesión",
     "cta.initialize": "Empezar",
-    "hero.l1": "Despliega en viernes.",
-    "hero.l2": "Duerme tranquilo.",
-    "hero.l3": "Casi siempre.",
-    "hero.p1": "El pager de las 2 a. m. no es mala suerte: es tu deploy de las 6 PM pidiendo visitas.",
-    "hero.p1b": "¿Vas a reaccionar o prefieres otra taza de \"debí haber probado en staging\"?",
-    "hero.p2": "¿La mayoría de las plataformas? Cajas de arena con botón de pistas. Aquí entras a un entorno que se comporta como producción.",
-    "hero.p3": "¿Otro certificado para la pared? No. ¿Saber recuperar producción un viernes? Eso sí.",
-    "tracks.title": "Elige tu veneno",
-    "tracks.question": "¿Por dónde empiezas?",
-    "tracks.all": "Ver los diez tracks",
-    "t1.h": "CI/CD sin teatro",
-    "t1.p": "Pipelines que corren donde deben: ni el clásico \"en mi máquina funciona\" ni diez aprobaciones que nadie lee.",
-    "t2.h": "Infra como código",
-    "t2.p": "Si tu infraestructura no está versionada, no existe: es folklore de Slack. Terraform y compañía con revisión real y planes que no sorprenden a nadie.",
-    "t3.h": "Kubernetes bajo fuego",
-    "t3.p": "Manifiestos que entiendes en diciembre, no solo el día que los copiaste. Sondeos, límites y rollbacks que no requieren un ritual.",
-    "t4.h": "Observabilidad que contesta",
-    "t4.p": "Métricas, logs y trazas que responden antes que tu cliente, con alertas que no gritan por todo.",
-    "t5.h": "Despliegues de viernes",
-    "t5.p": "Feature flags, rollouts graduales y planes de rollback que no son un buen deseo. Desplegar en viernes deja de ser una apuesta.",
-    "t6.h": "Forense de incidentes",
-    "t6.p": "Reconstruye qué pasó con logs incompletos y una conversación confusa en Slack. Encuentra la causa, no un villano inventado.",
-    "aud.l1": "De junior a SRE.",
-    "aud.l2": "Solo o en escuadrón.",
-    "aud.p1": "¿Junior? Rompe un pipeline sin romper la empresa.",
-    "aud.p2": "¿Senior? Defiende tu arquitectura de alguien que desplegó un viernes sin leer el plan de rollback.",
-    "aud.p3": "Veteranos afilando herramientas oxidadas, curiosos con ganas y sí, los que se \"actualizan\" en horario de la empresa.",
-    "aud.p3b": "No le diremos a tu jefe si tú tampoco.",
-    "price.title": "Elige tu ritual",
-    "price.sub": "Los precios se anuncian pronto. Los labs no se van a arreglar solos.",
-    "price.soon": "—",
-    "price.per": "por mes",
-    "price.demo": "Portafolio de demostración: los planes y precios no están activos.",
-    "price.notify": "Avisarme",
-    "price.talk": "Contáctanos",
-    "plan1.name": "Aprendiz",
-    "plan1.for": "Para juniors hartos de tutoriales infinitos.",
-    "plan2.name": "Ingeniero",
-    "plan2.badge": "Recomendado",
-    "plan2.for": "Para quienes necesitan producción, no slides.",
-    "plan3.name": "Escuadrón",
-    "plan3.for": "Para equipos y empresas (B2B).",
-    "final.text": "¿Terminaste de leer?",
-    "cta.hack": "A romper cosas (con permiso)",
+    "doc.toc": "En esta página",
     "f.company": "Empresa",
     "f.about": "Nosotros",
     "f.blog": "Blog",
@@ -67,17 +27,16 @@ var BM_I18N = {
     "f.privacy": "Política de privacidad",
     "f.terms": "Términos del servicio",
     "f.cookies": "Política de cookies",
-    "nav.security": "Seguridad",
     "f.whitepaper": "Whitepaper de seguridad",
     "f.disclosure": "Divulgación de vulnerabilidades",
     "f.rights": "Todos los derechos reservados.",
     "f.credit1": "Sitio hecho por Karen Gil",
     "f.credit2": "Parte de mi portafolio",
     "f.demo": "Página de demostración para portafolio. Ningún dato es recogido ni enviado.",
-    "page_title": "Bifrost DevOps — Real-environment DevOps training",
-    "meta_desc": "Train on pipelines that fail, clusters with opinions and real pressure. From junior to SRE, solo or squad. Portfolio demo: plans and pricing are not live.",
-    "es_page_title": "Bifrost | Entrenamiento DevOps con entornos reales",
-    "es_meta_desc": "Entrena con pipelines que fallan, clusters con opiniones y presión real. De junior a SRE, solo o en escuadrón."
+    "page_title": "Page not found - Bifrost DevOps",
+    "meta_desc": "Page not found. This is a portfolio demo; no data is collected or sent.",
+    "es_page_title": "Página no encontrada - Bifrost DevOps",
+    "es_meta_desc": "Página no encontrada. Esta es una demo de portafolio; no se recoge ni se envía ningún dato."
   }
 };
 
@@ -126,9 +85,6 @@ var BM_I18N = {
       else if (!dict) el.textContent = el.getAttribute("data-en");
     }
 
-    var pics = document.querySelectorAll("[data-alt-" + next + "]");
-    for (var p = 0; p < pics.length; p++) pics[p].setAttribute("alt", pics[p].getAttribute("data-alt-" + next));
-
     var es = BM_I18N.es;
     document.title = next === "es" ? es.es_page_title : es.page_title;
     var desc = document.querySelector('meta[name="description"]');
@@ -171,6 +127,45 @@ var BM_I18N = {
     else if (wide.addListener) wide.addListener(closeOnDesktop);
   }
 
+  /* --- the index follows the reading position --- */
+  var toc = document.querySelector(".doc-toc");
+  var tocLinks = toc ? toc.querySelectorAll("a") : null;
+  var sections = [];
+  if (tocLinks) {
+    for (var t = 0; t < tocLinks.length; t++) {
+      var target = document.getElementById(tocLinks[t].getAttribute("href").slice(1));
+      if (target) sections.push({ link: tocLinks[t], el: target });
+    }
+  }
+
+  function markToc() {
+    if (!sections.length) return;
+    var line = 140;
+    var active = null;
+    for (var s = 0; s < sections.length; s++) {
+      if (sections[s].el.getBoundingClientRect().top <= line) active = sections[s].link;
+    }
+    for (var m = 0; m < sections.length; m++) {
+      if (sections[m].link === active) sections[m].link.setAttribute("aria-current", "true");
+      else sections[m].link.removeAttribute("aria-current");
+    }
+  }
+
+  if (sections.length) {
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      (window.requestAnimationFrame || function (f) { f(); })(function () {
+        markToc();
+        ticking = false;
+      });
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    markToc();
+  }
+
   /* --- text appears as you scroll; nothing else moves --- */
   var items = document.querySelectorAll(".reveal");
   if (reduce || !("IntersectionObserver" in window)) {
@@ -190,5 +185,3 @@ var BM_I18N = {
     for (var k = 0; k < items.length; k++) io.observe(items[k]);
   }
 })();
-
-/* 404 page strings, taken from the live dictionary. */
