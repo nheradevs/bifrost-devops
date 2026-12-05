@@ -3,6 +3,9 @@
    the menu are brand names and stay in English. */
 var BM_I18N = {
   es: {
+    "404.title": "404. Esta página cayó.",
+    "404.text": "O nunca se desplegó. En cualquier caso, aquí no hay ningún secreto.",
+    "404.back": "Volver al inicio",
     "a11y.skip": "Saltar al contenido",
     "nav.login": "Iniciar sesi\u00f3n",
     "nav.open": "Abrir menú",
@@ -189,10 +192,3 @@ var BM_I18N = {
 })();
 
 /* 404 page strings, taken from the live dictionary. */
-BM_I18N.es["404.title"]="404. Esta página cayó.";
-BM_I18N.es["404.text"]="O nunca se desplegó. En cualquier caso, aquí no hay ningún secreto.";
-BM_I18N.es["404.back"]="Volver al inicio";
-BM_I18N.es["cta.initialize"]="Empezar";
-BM_I18N.es["f.demo"]="Página de demostración para portafolio. Ningún dato es recogido ni enviado.";
-BM_I18N.es["nav.open"]="Abrir menú";
-BM_I18N.es["nav.close"]="Cerrar menú";
