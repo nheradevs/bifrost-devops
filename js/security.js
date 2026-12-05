@@ -5,6 +5,11 @@
    acronym in both languages. */
 var BM_I18N = {
   es: {
+    "t.scroll-to-content": "Desplazarse al contenido",
+    "t.company": "Empresa",
+    "t.platform": "Plataforma",
+    "t.privacy-policy": "Política de privacidad",
+    "t.draft": "Borrador",
     "a11y.skip": "Ir al contenido",
     "nav.open": "Abrir menú",
     "nav.close": "Cerrar menú",
@@ -79,6 +84,10 @@ var BM_I18N = {
 
   /* keep the English source text so switching back never needs a second table */
   var nodes = document.querySelectorAll("[data-i18n]");
+  var ariaBootNodes = document.querySelectorAll("[data-i18n-aria-label]");
+  for (var ariaBootN = 0; ariaBootN < ariaBootNodes.length; ariaBootN++) {
+    ariaBootNodes[ariaBootN].setAttribute("data-aria-en", ariaBootNodes[ariaBootN].getAttribute("aria-label") || "");
+  }
   for (var i = 0; i < nodes.length; i++) nodes[i].setAttribute("data-en", nodes[i].textContent);
 
   function menuOpen() { return !!panel && panel.classList.contains("is-open"); }
@@ -101,6 +110,14 @@ var BM_I18N = {
       var k = el.getAttribute("data-i18n");
       if (dict && Object.prototype.hasOwnProperty.call(dict, k)) el.textContent = dict[k];
       else if (!dict) el.textContent = el.getAttribute("data-en");
+    }
+
+    var ariaNodes = document.querySelectorAll("[data-i18n-aria-label]");
+    for (var ariaN = 0; ariaN < ariaNodes.length; ariaN++) {
+      var ariaKey = ariaNodes[ariaN].getAttribute("data-i18n-aria-label");
+      var ariaVal = dict && Object.prototype.hasOwnProperty.call(dict, ariaKey) ? dict[ariaKey] : null;
+      if (ariaVal) ariaNodes[ariaN].setAttribute("aria-label", ariaVal);
+      else if (!dict && ariaNodes[ariaN].getAttribute("data-aria-en")) ariaNodes[ariaN].setAttribute("aria-label", ariaNodes[ariaN].getAttribute("data-aria-en"));
     }
 
     var es = BM_I18N.es;

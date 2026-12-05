@@ -5,6 +5,25 @@
    live dictionary, so they stay as written in both languages. */
 var BM_I18N = {
   es: {
+    "t.scroll-to-content": "Desplazarse al contenido",
+    "t.company": "Empresa",
+    "t.platform": "Plataforma",
+    "t.privacy-policy": "Política de privacidad",
+    "t.we-got-tired-of-the-bubble": "Nos cansamos de la burbuja.",
+    "t.so-we-built-the-opposite": "Así que construimos lo contrario.",
+    "t.design-a-lab": "Diseña un laboratorio",
+    "t.write-code": "Escribe código",
+    "t.translate": "Traduce",
+    "t.publish-write-ups": "Publica análisis",
+    "t.report-bugs": "Reporta errores",
+    "t.spread-the-word": "Corre la voz",
+    "t.turn-an-incident-you-lived-anonymized-into-a": "Convierte un incidente que viviste (anonimizado) en un escenario para que otros entrenen.",
+    "t.the-platform-is-open-source-issues-labeled-f": "La plataforma es de código abierto. Los issues marcados para quienes contribuyen por primera vez son un buen punto de partida.",
+    "t.the-site-is-in-english-and-spanish-help-us-r": "El sitio está en inglés y español. Ayúdanos a llegar a más gente en su propio idioma.",
+    "t.explain-how-you-solved-a-lab-or-a-game-day-t": "Explica cómo resolviste un laboratorio o un game day. Los mejores se publican en Briefing.",
+    "t.platform-bugs-go-to-github-security-vulnerab": "Los errores de la plataforma van a GitHub. Las vulnerabilidades de seguridad pasan por la política de divulgación.",
+    "t.tell-the-people-who-are-bored-of-clean-labs-": "Cuéntaselo a quien se aburrió de los laboratorios limpios. Te lo agradecerá después. Probablemente.",
+    "t.view-the-repository": "Ver el repositorio",
     "a11y.skip": "Ir al contenido",
     "nav.open": "Abrir menú",
     "nav.close": "Cerrar menú",
@@ -65,6 +84,10 @@ var BM_I18N = {
 
   /* keep the English source text so switching back never needs a second table */
   var nodes = document.querySelectorAll("[data-i18n]");
+  var ariaBootNodes = document.querySelectorAll("[data-i18n-aria-label]");
+  for (var ariaBootN = 0; ariaBootN < ariaBootNodes.length; ariaBootN++) {
+    ariaBootNodes[ariaBootN].setAttribute("data-aria-en", ariaBootNodes[ariaBootN].getAttribute("aria-label") || "");
+  }
   for (var i = 0; i < nodes.length; i++) nodes[i].setAttribute("data-en", nodes[i].textContent);
 
   function menuOpen() { return !!panel && panel.classList.contains("is-open"); }
@@ -91,6 +114,14 @@ var BM_I18N = {
 
     /* the illustrations are inline SVG, so their description lives in
        aria-label rather than in an alt attribute */
+    var ariaNodes = document.querySelectorAll("[data-i18n-aria-label]");
+    for (var ariaN = 0; ariaN < ariaNodes.length; ariaN++) {
+      var ariaKey = ariaNodes[ariaN].getAttribute("data-i18n-aria-label");
+      var ariaVal = dict && Object.prototype.hasOwnProperty.call(dict, ariaKey) ? dict[ariaKey] : null;
+      if (ariaVal) ariaNodes[ariaN].setAttribute("aria-label", ariaVal);
+      else if (!dict && ariaNodes[ariaN].getAttribute("data-aria-en")) ariaNodes[ariaN].setAttribute("aria-label", ariaNodes[ariaN].getAttribute("data-aria-en"));
+    }
+
     var pics = document.querySelectorAll("[data-alt-" + next + "]");
     for (var p = 0; p < pics.length; p++) {
       var pic = pics[p];
