@@ -509,3 +509,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin-top: clamp(12px, 1.6vw, 18px);
 }
 .nf-actions { margin-top: clamp(24px, 3vw, 34px); }
+
+/* 404 has no hero, so the top panel must not reserve the hero height */
+.nf .top { min-height: auto; background: transparent; }

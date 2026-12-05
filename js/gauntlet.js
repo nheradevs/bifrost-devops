@@ -3,6 +3,42 @@
    the menu are brand names and stay in English. */
 var BM_I18N = {
   es: {
+    "t.company": "Empresa",
+    "t.platform": "Plataforma",
+    "t.privacy-policy": "Política de privacidad",
+    "t.reference-illustration-a-pipeline-with-three": "Ilustración de referencia: un pipeline con tres etapas",
+    "t.reference-illustration-stacked-configuration": "Ilustración de referencia: bloques de configuración apilados bajo control de versiones",
+    "t.reference-illustration-a-cluster-of-nodes-wi": "Ilustración de referencia: un clúster de nodos con uno fallando",
+    "t.reference-illustration-a-metrics-chart-with-": "Ilustración de referencia: una gráfica de métricas con un umbral de alerta",
+    "t.reference-illustration-a-gradual-rollout-spl": "Ilustración de referencia: un despliegue gradual dividido en tres fases",
+    "t.reference-illustration-log-lines-being-trace": "Ilustración de referencia: líneas de log rastreadas hasta una causa",
+    "t.reference-illustration-a-stored-backup-being": "Ilustración de referencia: una copia de seguridad almacenada siendo restaurada",
+    "t.reference-illustration-one-step-of-a-routine": "Ilustración de referencia: un paso de una rutina volviendo al primero",
+    "t.reference-illustration-bars-rising-past-a-bu": "Ilustración de referencia: barras que superan una línea de presupuesto",
+    "t.reference-illustration-a-calendar-with-one-d": "Ilustración de referencia: un calendario con un día marcado",
+    "t.scroll-to-the-pillars": "Desplazarse a los pilares",
+    "t.ten-pillars": "Diez pilares.",
+    "t.zero-shortcuts": "Cero atajos.",
+    "t.filter-pillars-by-side": "Filtrar pilares por lado",
+    "t.build": "Construir",
+    "t.operate": "Operar",
+    "t.both": "Ambos",
+    "t.cost": "Costo",
+    "t.backups-that-restore": "Respaldos que restauran",
+    "t.honest-automation": "Automatización honesta",
+    "t.cost-and-capacity": "Costo y capacidad",
+    "t.controlled-game-days": "Game days controlados",
+    "t.mid": "Medio",
+    "t.a-backup-without-a-restore-test-is-a-wish-au": "Un respaldo sin prueba de restauración es un deseo. Automatiza comprobarlo de verdad, no solo soñarlo.",
+    "t.automate-what-truly-repeats-document-the-res": "Automatiza lo que de verdad se repite. Documenta el resto y sigue viviendo. Los scripts que nadie entiende también son deuda.",
+    "t.the-cloud-is-not-free-and-autoscaling-is-not": "La nube no es gratis y el autoescalado no es una estrategia de presupuesto. Lee la factura antes que finanzas.",
+    "t.we-break-things-on-purpose-with-permission-a": "Rompemos cosas a propósito, con permiso y un plan de salida. La fricción controlada construye músculo.",
+    "t.survive-the-first-shift": "Sobrevive al primer turno",
+    "t.own-the-incident": "Hazte cargo del incidente",
+    "t.lead-the-response": "Lidera la respuesta",
+    "t.networking-and-protocols": "Redes y protocolos",
+    "t.real-ci-cd-pipelines": "Pipelines de CI/CD reales",
+    "t.observability-and-slos": "Observabilidad y SLOs",
     "a11y.skip": "Ir al contenido",
     "nav.open": "Abrir menú",
     "nav.close": "Cerrar menú",
@@ -85,6 +121,10 @@ var BM_I18N = {
 
   /* keep the English source text so switching back never needs a second table */
   var nodes = document.querySelectorAll("[data-i18n]");
+  var ariaBootNodes = document.querySelectorAll("[data-i18n-aria-label]");
+  for (var ariaBootN = 0; ariaBootN < ariaBootNodes.length; ariaBootN++) {
+    ariaBootNodes[ariaBootN].setAttribute("data-aria-en", ariaBootNodes[ariaBootN].getAttribute("aria-label") || "");
+  }
   for (var i = 0; i < nodes.length; i++) nodes[i].setAttribute("data-en", nodes[i].textContent);
 
   function menuOpen() { return !!panel && panel.classList.contains("is-open"); }
@@ -107,6 +147,14 @@ var BM_I18N = {
       var k = el.getAttribute("data-i18n");
       if (dict && Object.prototype.hasOwnProperty.call(dict, k)) el.textContent = dict[k];
       else if (!dict) el.textContent = el.getAttribute("data-en");
+    }
+
+    var ariaNodes = document.querySelectorAll("[data-i18n-aria-label]");
+    for (var ariaN = 0; ariaN < ariaNodes.length; ariaN++) {
+      var ariaKey = ariaNodes[ariaN].getAttribute("data-i18n-aria-label");
+      var ariaVal = dict && Object.prototype.hasOwnProperty.call(dict, ariaKey) ? dict[ariaKey] : null;
+      if (ariaVal) ariaNodes[ariaN].setAttribute("aria-label", ariaVal);
+      else if (!dict && ariaNodes[ariaN].getAttribute("data-aria-en")) ariaNodes[ariaN].setAttribute("aria-label", ariaNodes[ariaN].getAttribute("data-aria-en"));
     }
 
     var es = BM_I18N.es;

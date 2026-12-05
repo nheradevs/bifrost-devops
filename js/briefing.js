@@ -5,6 +5,19 @@
    they do on the live page. */
 var BM_I18N = {
   es: {
+    "t.scroll-to-content": "Desplazarse al contenido",
+    "t.company": "Empresa",
+    "t.platform": "Plataforma",
+    "t.privacy-policy": "Política de privacidad",
+    "t.reference-illustration-an-incident-timeline-": "Ilustración de referencia: una línea de tiempo del incidente con el momento en que se rompió marcado",
+    "t.reference-illustration-an-alert-waveform-set": "Ilustración de referencia: la onda de una alerta volviendo a la normalidad",
+    "t.reference-illustration-log-lines-with-the-fa": "Ilustración de referencia: líneas de log con la que falló destacada",
+    "t.reference-illustration-a-cluster-of-nodes-co": "Ilustración de referencia: un clúster de nodos volviendo uno por uno",
+    "t.reference-illustration-a-segmented-barrier-k": "Ilustración de referencia: una barrera segmentada que separa dos lados",
+    "t.reference-illustration-three-contributors-li": "Ilustración de referencia: tres colaboradores enlazados a una nota compartida",
+    "t.reference-illustration-one-cause-branching-i": "Ilustración de referencia: una causa que se ramifica en tres consecuencias",
+    "t.write-up": "Análisis",
+    "t.don-t-fill-this-out-if-you-re-human": "No completes esto si eres humano:",
     "a11y.skip": "Ir al contenido",
     "nav.open": "Abrir menú",
     "nav.close": "Cerrar menú",
@@ -78,6 +91,10 @@ var BM_I18N = {
 
   /* keep the English source text so switching back never needs a second table */
   var nodes = document.querySelectorAll("[data-i18n]");
+  var ariaBootNodes = document.querySelectorAll("[data-i18n-aria-label]");
+  for (var ariaBootN = 0; ariaBootN < ariaBootNodes.length; ariaBootN++) {
+    ariaBootNodes[ariaBootN].setAttribute("data-aria-en", ariaBootNodes[ariaBootN].getAttribute("aria-label") || "");
+  }
   for (var i = 0; i < nodes.length; i++) nodes[i].setAttribute("data-en", nodes[i].textContent);
 
   /* the only attribute that carries a translatable string here is the
@@ -112,6 +129,14 @@ var BM_I18N = {
       var key = ph[q].getAttribute("data-i18n-placeholder");
       if (dict && Object.prototype.hasOwnProperty.call(dict, key)) ph[q].setAttribute("placeholder", dict[key]);
       else if (!dict) ph[q].setAttribute("placeholder", ph[q].getAttribute("data-en-placeholder"));
+    }
+
+    var ariaNodes = document.querySelectorAll("[data-i18n-aria-label]");
+    for (var ariaN = 0; ariaN < ariaNodes.length; ariaN++) {
+      var ariaKey = ariaNodes[ariaN].getAttribute("data-i18n-aria-label");
+      var ariaVal = dict && Object.prototype.hasOwnProperty.call(dict, ariaKey) ? dict[ariaKey] : null;
+      if (ariaVal) ariaNodes[ariaN].setAttribute("aria-label", ariaVal);
+      else if (!dict && ariaNodes[ariaN].getAttribute("data-aria-en")) ariaNodes[ariaN].setAttribute("aria-label", ariaNodes[ariaN].getAttribute("data-aria-en"));
     }
 
     var es = BM_I18N.es;

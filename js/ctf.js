@@ -3,6 +3,26 @@
    the menu are brand names and stay in English. */
 var BM_I18N = {
   es: {
+    "t.scroll-to-content": "Desplazarse al contenido",
+    "t.company": "Empresa",
+    "t.platform": "Plataforma",
+    "t.privacy-policy": "Política de privacidad",
+    "t.vulnerability-disclosure-policy": "Política de divulgación de vulnerabilidades",
+    "t.the-scoreboard-does-not-read-your-cv-only-yo": "El marcador no lee tu CV. Solo tu tiempo de resolución.",
+    "t.full-rules-coming-soon": "[Reglas completas: próximamente]",
+    "t.a-board-of-challenges-by-category-and-diffic": "Un tablero de retos por categoría y dificultad. Elige tus batallas, administra tu tiempo y no te encariñes con el reto de 500 puntos.",
+    "t.every-team-gets-the-same-degraded-environmen": "Cada equipo recibe los mismos entornos degradados. Estabiliza el tuyo, degrada el suyo. Ambos al mismo tiempo.",
+    "t.take-an-environment-and-keep-it-within-the-s": "Toma un entorno y mantenlo dentro del SLO. Los demás intentan sacarte, y conocen los mismos trucos.",
+    "t.our-own-format-a-live-platform-incident-with": "Nuestro propio formato: un incidente en vivo de la plataforma con logs, ruido y una fecha límite. Puntos por lo que encuentres y por lo que recuperes.",
+    "t.yes-private-events-for-teams-are-part-of": "Sí. Los eventos privados para equipos son parte de",
+    "t.create-your-account": "Crea tu cuenta",
+    "t.register-solo-or-as-a-squad": "Regístrate solo o en escuadrón",
+    "t.play-the-window": "Juega la ventana",
+    "t.write-it-up": "Escríbelo",
+    "t.same-account-as-the-labs-one-profile-one-his": "La misma cuenta que en los laboratorios. Un perfil, una historia.",
+    "t.squads-of-up-to-n-people-pick-your-teammates": "Escuadrones de hasta [N] personas. Elige bien a tus compañeros. Vas a estar con ellos durante horas.",
+    "t.the-clock-starts-for-everyone-at-once-soluti": "El reloj arranca para todos a la vez. Las soluciones enviadas después del cierre no cuentan, por elegantes que sean.",
+    "t.the-best-postmortems-get-published-in-briefi": "Los mejores postmortems se publican en Briefing. Explicar lo que hiciste es la mitad de la habilidad.",
     "a11y.skip": "Ir al contenido",
     "nav.open": "Abrir menú",
     "nav.close": "Cerrar menú",
@@ -90,6 +110,10 @@ var BM_I18N = {
 
   /* keep the English source text so switching back never needs a second table */
   var nodes = document.querySelectorAll("[data-i18n]");
+  var ariaBootNodes = document.querySelectorAll("[data-i18n-aria-label]");
+  for (var ariaBootN = 0; ariaBootN < ariaBootNodes.length; ariaBootN++) {
+    ariaBootNodes[ariaBootN].setAttribute("data-aria-en", ariaBootNodes[ariaBootN].getAttribute("aria-label") || "");
+  }
   for (var i = 0; i < nodes.length; i++) nodes[i].setAttribute("data-en", nodes[i].textContent);
 
   function menuOpen() { return !!panel && panel.classList.contains("is-open"); }
@@ -112,6 +136,14 @@ var BM_I18N = {
       var k = el.getAttribute("data-i18n");
       if (dict && Object.prototype.hasOwnProperty.call(dict, k)) el.textContent = dict[k];
       else if (!dict) el.textContent = el.getAttribute("data-en");
+    }
+
+    var ariaNodes = document.querySelectorAll("[data-i18n-aria-label]");
+    for (var ariaN = 0; ariaN < ariaNodes.length; ariaN++) {
+      var ariaKey = ariaNodes[ariaN].getAttribute("data-i18n-aria-label");
+      var ariaVal = dict && Object.prototype.hasOwnProperty.call(dict, ariaKey) ? dict[ariaKey] : null;
+      if (ariaVal) ariaNodes[ariaN].setAttribute("aria-label", ariaVal);
+      else if (!dict && ariaNodes[ariaN].getAttribute("data-aria-en")) ariaNodes[ariaN].setAttribute("aria-label", ariaNodes[ariaN].getAttribute("data-aria-en"));
     }
 
     var es = BM_I18N.es;

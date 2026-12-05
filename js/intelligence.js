@@ -5,6 +5,31 @@
    the live dictionary either, so they stay as written. */
 var BM_I18N = {
   es: {
+    "t.scroll-to-content": "Desplazarse al contenido",
+    "t.company": "Empresa",
+    "t.platform": "Plataforma",
+    "t.privacy-policy": "Política de privacidad",
+    "t.production-does-not-come-with-instructions": "Producción no viene con instrucciones.",
+    "t.neither-do-our-labs": "Nuestros laboratorios tampoco.",
+    "t.investigation": "Investigación",
+    "t.response": "Respuesta",
+    "t.debrief": "Análisis posterior",
+    "t.infrastructure-that-misbehaves-on-purpose": "Infraestructura que se porta mal a propósito",
+    "t.noise-on-purpose": "Ruido a propósito",
+    "t.time-pressure": "Presión de tiempo",
+    "t.research-is-part-of-the-job": "Investigar es parte del trabajo",
+    "t.both-sides-of-the-fight": "Ambos lados de la pelea",
+    "t.mistakes-have-consequences": "Los errores tienen consecuencias",
+    "t.you-get-what-a-real-engineer-gets-an-alert-a": "Recibes lo que recibe un ingeniero real: una alerta, un ticket vago y, si tienes suerte, un correo nervioso de gerencia.",
+    "t.logs-metrics-and-inherited-configs-some-of-i": "Logs, métricas y configuraciones heredadas. Algo importa, la mayoría no. Averiguar qué es el trabajo.",
+    "t.contain-fix-and-document-or-automate-scale-a": "Contén, arregla y documenta. O automatiza, escala y previene, según el caso. El reloj sigue corriendo de todas formas.",
+    "t.a-breakdown-of-what-you-did-what-you-missed-": "Un desglose de lo que hiciste, lo que se te pasó y cómo lo habría abordado un senior. Aquí es donde el aprendizaje se queda.",
+    "t.the-environments-fail-in-chains-like-product": "Los entornos fallan en cadena como en producción, y nunca tocan tu máquina ni internet.",
+    "t.irrelevant-alerts-logs-that-say-nothing-and-": "Alertas irrelevantes, logs que no dicen nada y pistas falsas. Porque así se ve una cola de guardias real.",
+    "t.incidents-escalate-while-you-work-you-learn-": "Los incidentes escalan mientras trabajas. Aprendes a priorizar, no solo a resolver.",
+    "t.we-do-not-hand-you-the-answer-we-teach-you-w": "No te damos la respuesta. Te enseñamos dónde mirar: documentación, issues de código abierto y el código fuente real.",
+    "t.build-and-operate-understanding-how-things-b": "Construir y operar. Entender cómo se rompen las cosas te hace mejor constructor, y viceversa.",
+    "t.break-production-in-a-lab-and-you-ll-see-the": "Rompe producción en un laboratorio y verás el impacto. Mejor aquí que un lunes en el trabajo.",
     "a11y.skip": "Ir al contenido",
     "nav.open": "Abrir menú",
     "nav.close": "Cerrar menú",
@@ -75,6 +100,10 @@ var BM_I18N = {
 
   /* keep the English source text so switching back never needs a second table */
   var nodes = document.querySelectorAll("[data-i18n]");
+  var ariaBootNodes = document.querySelectorAll("[data-i18n-aria-label]");
+  for (var ariaBootN = 0; ariaBootN < ariaBootNodes.length; ariaBootN++) {
+    ariaBootNodes[ariaBootN].setAttribute("data-aria-en", ariaBootNodes[ariaBootN].getAttribute("aria-label") || "");
+  }
   for (var i = 0; i < nodes.length; i++) nodes[i].setAttribute("data-en", nodes[i].textContent);
 
   function menuOpen() { return !!panel && panel.classList.contains("is-open"); }
@@ -97,6 +126,14 @@ var BM_I18N = {
       var k = el.getAttribute("data-i18n");
       if (dict && Object.prototype.hasOwnProperty.call(dict, k)) el.textContent = dict[k];
       else if (!dict) el.textContent = el.getAttribute("data-en");
+    }
+
+    var ariaNodes = document.querySelectorAll("[data-i18n-aria-label]");
+    for (var ariaN = 0; ariaN < ariaNodes.length; ariaN++) {
+      var ariaKey = ariaNodes[ariaN].getAttribute("data-i18n-aria-label");
+      var ariaVal = dict && Object.prototype.hasOwnProperty.call(dict, ariaKey) ? dict[ariaKey] : null;
+      if (ariaVal) ariaNodes[ariaN].setAttribute("aria-label", ariaVal);
+      else if (!dict && ariaNodes[ariaN].getAttribute("data-aria-en")) ariaNodes[ariaN].setAttribute("aria-label", ariaNodes[ariaN].getAttribute("data-aria-en"));
     }
 
     var es = BM_I18N.es;
