@@ -103,17 +103,11 @@
   padding: clamp(20px, 3.2vw, 36px);
 }
 .form-note {
-  display: flex;
-  align-items: flex-start;
-  gap: 11px;
-  background: var(--pale);
-  border-radius: 14px;
-  padding: 13px 16px;
+  margin: 0;
   font-size: 15px;
   line-height: 1.45;
-  color: rgba(22, 66, 91, .8);
+  color: #0e273c;
 }
-.form-note svg { flex: none; margin-top: 3px; color: var(--mid-ink); }
 .form-grid {
   margin-top: 24px;
   display: grid;

@@ -415,10 +415,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding-inline: clamp(20px, 3.4vw, 46px);
   display: flex;
   align-items: center;
-  gap: 12px;
+  justify-content: center;
+  text-align: center;
   font-size: 14.5px;
 }
-.demo-band svg { flex: none; }
 /* --- numbered pieces: the numeral sits on the page accent, not on a line --- */
 .step-no,
 .no,
