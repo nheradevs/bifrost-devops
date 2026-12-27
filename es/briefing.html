@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing - Bifrost DevOps</title>
+<meta name="description" content="Postmortems de DevOps, análisis de incidentes de plataforma y novedades de Bifrost. Sin clickbait.">
+<link rel="canonical" href="https://bifrost-devops.pages.dev/es/briefing">
+<link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/briefing">
+<link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/briefing">
+<link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/briefing">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bifrost DevOps">
+<meta property="og:title" content="Briefing - Bifrost DevOps">
+<meta property="og:description" content="Postmortems de DevOps, análisis de incidentes de plataforma y novedades de Bifrost. Sin clickbait.">
+<meta property="og:url" content="https://bifrost-devops.pages.dev/es/briefing">
+<meta property="og:image" content="https://bifrost-devops.pages.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Briefing - Bifrost DevOps">
+<meta name="twitter:description" content="Postmortems de DevOps, análisis de incidentes de plataforma y novedades de Bifrost. Sin clickbait.">
+<meta name="twitter:image" content="https://bifrost-devops.pages.dev/assets/og.png">
+<meta name="theme-color" content="#edf2fb">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/briefing.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Ir al contenido</a>
+
+<div class="top" id="top-panel">
+
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="/es/" aria-label="Bifrost DevOps — inicio">
+        <strong>Bifrost</strong>
+      </a>
+
+      <div class="menu" id="primary-menu">
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="/es/intelligence">Intelligence</a>
+          <a href="/es/gauntlet">The Gauntlet</a>
+          <a href="/es/ctf">CTF</a>
+          <a href="/es/briefing" aria-current="true">Briefing</a>
+          <a href="/es/operations">Operations</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="lang-toggle" href="/briefing" hreflang="en" lang="en" aria-label="View in English">EN</a>
+          <a class="text-link bare" href="/es/login">Iniciar sesión</a>
+          <a class="btn" href="/es/signup">Empezar</a>
+        </div>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Abrir menú">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 5.5h16M2 10h16M2 14.5h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="opening shell" aria-labelledby="br-title">
+    <h1 id="br-title">
+      <span>Qué pasó, cómo pasó</span>
+      <span>y qué hacer al respecto.</span>
+    </h1>
+    <p class="lead">Postmortems, análisis de incidentes y novedades de la plataforma. Sin clickbait y sin listas de "las 10 herramientas que debes conocer en 2026".</p>
+  </section>
+
+  <a class="scroll-cue" href="#featured" aria-label="Desplazarse al contenido">
+    <svg width="22" height="13" viewBox="0 0 22 13" aria-hidden="true">
+      <path d="M1.5 1.5 11 11l10-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</div>
+
+<main id="main">
+
+  <!-- featured post -->
+  <section class="section shell" id="featured" aria-labelledby="featured-title">
+    <div class="section-head reveal">
+      <h2 id="featured-title">Destacado</h2>
+    </div>
+
+    <article class="feature-card reveal">
+      <div class="cover">
+        <svg viewBox="0 0 320 200" role="img" aria-label="Ilustración de referencia: una línea de tiempo del incidente con el momento en que se rompió marcado">
+          <g fill="none" stroke="#468faf" stroke-width="2.4" stroke-linecap="round">
+            <path d="M20 152h282"/>
+            <path d="M60 152v-9M100 152v-9M140 152v-9M180 152v-9M220 152v-9M260 152v-9" opacity=".5"/>
+            <path d="M24 118l36 20 28-72 26 96 30-34 26 16 34-30 30 12 22-6" stroke-linejoin="round"/>
+          </g>
+          <path d="M88 66v86" stroke="#ff6b35" stroke-width="1.6" stroke-dasharray="4 7" opacity=".8"/>
+          <circle cx="88" cy="66" r="7" fill="#ff6b35"/>
+          <circle cx="24" cy="118" r="4" fill="#16425b" opacity=".45"/>
+          <circle cx="256" cy="120" r="4" fill="#16425b" opacity=".45"/>
+        </svg>
+      </div>
+      <div class="feature-body">
+        <p class="cat">Análisis de incidentes</p>
+        <h3>[POST TITLE]</h3>
+        <p class="excerpt">[Short excerpt: two or three lines on what the reader will learn.]</p>
+        <p class="meta"><span>[DATE]</span> · <span>[N]</span> <span>min de lectura</span></p>
+      </div>
+    </article>
+  </section>
+
+  <!-- latest posts -->
+  <section class="section shell" id="latest" aria-labelledby="posts-title">
+    <div class="section-head reveal">
+      <h2 id="posts-title">Lo más reciente</h2>
+    </div>
+
+    <ul class="cards">
+      <li class="card reveal">
+        <div class="thumb">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Ilustración de referencia: la onda de una alerta volviendo a la normalidad">
+            <g fill="none" stroke="#468faf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 52h38l10-26 12 52 12-34 10 18h44"/>
+            </g>
+            <circle cx="66" cy="26" r="4.5" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <p class="cat"><span>Análisis</span></p>
+        <h3>[POST TITLE]</h3>
+        <p class="excerpt">[Short excerpt]</p>
+        <p class="meta"><span>[DATE]</span> · <span>[N]</span> <span>min de lectura</span></p>
+      </li>
+
+      <li class="card reveal">
+        <div class="thumb">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Ilustración de referencia: líneas de log con la que falló destacada">
+            <g fill="#16425b" opacity=".38">
+              <rect x="26" y="24" width="76" height="7" rx="3.5"/>
+              <rect x="26" y="40" width="56" height="7" rx="3.5"/>
+              <rect x="26" y="72" width="68" height="7" rx="3.5"/>
+            </g>
+            <rect x="26" y="56" width="94" height="7" rx="3.5" fill="#468faf"/>
+            <circle cx="132" cy="59.5" r="7" fill="none" stroke="#ff6b35" stroke-width="2.2"/>
+          </svg>
+        </div>
+        <p class="cat">Análisis de incidentes</p>
+        <h3>[POST TITLE]</h3>
+        <p class="excerpt">[Short excerpt]</p>
+        <p class="meta"><span>[DATE]</span> · <span>[N]</span> <span>min de lectura</span></p>
+      </li>
+
+      <li class="card reveal">
+        <div class="thumb">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Ilustración de referencia: un clúster de nodos volviendo uno por uno">
+            <g fill="none" stroke="#468faf" stroke-width="2">
+              <circle cx="80" cy="50" r="15"/>
+              <circle cx="32" cy="32" r="9"/>
+              <circle cx="32" cy="70" r="9"/>
+              <circle cx="128" cy="32" r="9"/>
+              <circle cx="128" cy="70" r="9"/>
+              <path d="M41 38l24 9M41 63l24-8M119 38l-24 9M119 63l-24-8"/>
+            </g>
+            <circle cx="128" cy="70" r="9" fill="#468faf" opacity=".8"/>
+            <circle cx="80" cy="50" r="5" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <p class="cat">Laboratorios nuevos</p>
+        <h3>[POST TITLE]</h3>
+        <p class="excerpt">[Short excerpt]</p>
+        <p class="meta"><span>[DATE]</span> · <span>[N]</span> <span>min de lectura</span></p>
+      </li>
+
+      <li class="card reveal">
+        <div class="thumb">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Ilustración de referencia: una barrera segmentada que separa dos lados">
+            <g fill="none" stroke="#468faf" stroke-width="2">
+              <rect x="22" y="24" width="48" height="52" rx="8"/>
+              <rect x="90" y="24" width="48" height="52" rx="8"/>
+              <path d="M80 18v64" stroke-dasharray="6 6"/>
+            </g>
+            <g fill="#16425b" opacity=".4">
+              <rect x="32" y="36" width="28" height="6" rx="3"/>
+              <rect x="100" y="36" width="28" height="6" rx="3"/>
+            </g>
+            <circle cx="80" cy="50" r="5" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <p class="cat"><span>Análisis</span></p>
+        <h3>[POST TITLE]</h3>
+        <p class="excerpt">[Short excerpt]</p>
+        <p class="meta"><span>[DATE]</span> · <span>[N]</span> <span>min de lectura</span></p>
+      </li>
+
+      <li class="card reveal">
+        <div class="thumb">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Ilustración de referencia: tres colaboradores enlazados a una nota compartida">
+            <g fill="none" stroke="#468faf" stroke-width="2">
+              <circle cx="80" cy="70" r="12"/>
+              <circle cx="34" cy="34" r="9"/>
+              <circle cx="126" cy="34" r="9"/>
+              <path d="M42 41l28 20M118 41l-28 20"/>
+            </g>
+            <circle cx="34" cy="34" r="9" fill="#468faf" opacity=".55"/>
+            <circle cx="126" cy="34" r="9" fill="#468faf" opacity=".55"/>
+            <circle cx="80" cy="70" r="4.5" fill="#ff6b35"/>
+          </svg>
+        </div>
+        <p class="cat">Comunidad</p>
+        <h3>[POST TITLE]</h3>
+        <p class="excerpt">[Short excerpt]</p>
+        <p class="meta"><span>[DATE]</span> · <span>[N]</span> <span>min de lectura</span></p>
+      </li>
+
+      <li class="card reveal">
+        <div class="thumb">
+          <svg viewBox="0 0 160 100" role="img" aria-label="Ilustración de referencia: una causa que se ramifica en tres consecuencias">
+            <g fill="none" stroke="#468faf" stroke-width="2" stroke-linecap="round">
+              <path d="M30 50h20M50 50l30-26M50 50h30M50 50l30 26"/>
+              <circle cx="30" cy="50" r="7"/>
+              <circle cx="110" cy="24" r="8"/><circle cx="118" cy="50" r="8"/><circle cx="110" cy="76" r="8"/>
+            </g>
+            <circle cx="118" cy="50" r="8" fill="#ff6b35" opacity=".9"/>
+          </svg>
+        </div>
+        <p class="cat">Análisis de incidentes</p>
+        <h3>[POST TITLE]</h3>
+        <p class="excerpt">[Short excerpt]</p>
+        <p class="meta"><span>[DATE]</span> · <span>[N]</span> <span>min de lectura</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- write for the briefing -->
+  <section class="section shell" id="write" aria-labelledby="write-title">
+    <div class="write">
+      <h2 id="write-title" class="reveal">
+        <span>¿Resolviste algo difícil?</span>
+        <span>Cuéntalo.</span>
+      </h2>
+      <div class="write-copy reveal">
+        <p>Publicamos postmortems de la comunidad sobre labs y game days. Si sabes explicarlo con claridad, otras personas pueden aprender de ello, y los reclutadores pueden leerlo.</p>
+        <p>Revisamos que cada envío sea correcto. No publicamos soluciones de eventos activos ni nada que ataque sistemas reales sin permiso.</p>
+        <p><a class="btn btn--ghost" href="/es/contact">Enviar un postmortem</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- newsletter; blocked on purpose because this is a portfolio demo -->
+  <section class="newsletter" id="newsletter" aria-labelledby="nl-title">
+    <div class="shell">
+      <div class="reveal">
+        <h2 id="nl-title">El briefing semanal</h2>
+        <p class="after">Labs nuevos, los mejores postmortems y un incidente que vale la pena entender. Una vez por semana, sin spam.</p>
+      </div>
+
+      <form class="nl-form reveal" id="newsletter-form" novalidate>
+        <p class="nl-note" role="note">
+          <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true">
+            <path d="M7.5 1.6 14 13.2H1z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M7.5 6v3.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="7.5" cy="11.2" r=".8" fill="currentColor"/>
+          </svg>
+          <span>Sitio de demostración: este formulario no envía datos.</span>
+        </p>
+
+        <p class="sr-only">
+          <label for="n-bot"><span>No completes esto si eres humano:</span></label>
+          <input id="n-bot" name="bot-field" type="text" tabindex="-1" autocomplete="off" disabled aria-disabled="true">
+        </p>
+
+        <label for="n-email">Correo electrónico</label>
+        <div class="nl-row">
+          <input class="input" id="n-email" name="email" type="email" autocomplete="email" placeholder="tu@empresa.com" disabled aria-disabled="true">
+          <button class="btn" type="submit" disabled aria-disabled="true">Suscribirme</button>
+        </div>
+        <p class="field-help">
+          <span>Solo usamos tu correo para enviarte el briefing. Lee nuestra</span>
+          <a href="/es/privacy">política de privacidad</a>.
+        </p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <nav class="foot-col" aria-label="Empresa">
+        <p class="foot-title">Empresa</p>
+        <ul>
+          <li><a href="/es/about">Nosotros</a></li>
+          <li><a href="/es/briefing" aria-current="page">Blog</a></li>
+          <li><a href="/es/contact">Contacto</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Plataforma">
+        <p class="foot-title">Plataforma</p>
+        <ul>
+          <li><a href="/es/gauntlet#labs">Laboratorios</a></li>
+          <li><a href="/es/gauntlet#paths">Rutas de aprendizaje</a></li>
+          <li><a href="/es/resources">Recursos</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Legal">
+        <p class="foot-title">Legal</p>
+        <ul>
+          <li><a href="/es/privacy">Política de privacidad</a></li>
+          <li><a href="/es/terms">Términos del servicio</a></li>
+          <li><a href="/es/cookies">Política de cookies</a></li>
+          <li><a href="/es/security">Whitepaper de seguridad</a></li>
+          <li><a href="/es/disclosure">Divulgación de vulnerabilidades</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <p>© 2027 Bifrost DevOps. <span>Todos los derechos reservados.</span></p>
+      <p>
+        <span>Sitio hecho por Karen Gil</span> ·
+        <a href="https://nheradev.com" target="_blank" rel="noopener noreferrer">nheradev.com</a> ·
+        <span>Parte de mi portafolio</span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<div class="demo-band">
+  <div class="shell">
+    <span>Página de demostración para portafolio. Ningún dato es recogido ni enviado.</span>
+  </div>
+</div>
+
+<script src="/js/briefing.js" defer></script>
+</body>
+</html>

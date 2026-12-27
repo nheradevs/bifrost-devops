@@ -9,18 +9,26 @@ envía datos.
 
 ## Idiomas
 
-Inglés y español, con selector EN/ES en la cabecera.
+Inglés y español, cada uno en su propia URL, con enlace EN/ES en la cabecera.
 
-- El **inglés vive en el HTML** (`data-i18n` con el texto ya escrito), así el
-  sitio funciona sin JavaScript y los buscadores indexan contenido real.
-- El **español vive en `js/<página>.js`**, dentro de `BM_I18N.es`, indexado por la
-  misma clave.
+- El **inglés vive en la raíz** (`/`, `/about`, `/gauntlet`…): es el HTML fuente,
+así el sitio funciona sin JavaScript y los buscadores indexan contenido real.
+- El **español vive en `/es/`** (`/es/`, `/es/about`, `/es/gauntlet`…): son
+páginas estáticas generadas desde el HTML inglés con `tools/build-es.mjs`, que
+saca los textos de `tools/es-copy.json` y los títulos y descripciones de
+`tools/page-meta.json`. La salida está commiteada, así que el sitio se sigue
+sirviendo como HTML plano y el despliegue no ejecuta ningún build.
+- Cada par lleva `canonical` propio y `hreflang` recíproco (`en`, `es`,
+`x-default`), más Open Graph y Twitter Card con `assets/og.png`.
+- El selector de idioma es un enlace normal (`<a>`), no un botón: no usa
+`localStorage` ni JavaScript; el idioma de cada página está en `<html lang>` y
+así lo lee `js/<página>.js` cuando necesita el texto de los `aria-label` del menú.
 - Los nombres de sección del menú (Intelligence, The Gauntlet, CTF, Briefing,
-  Operations) son nombres de producto y no se traducen.
+Operations) son nombres de producto y no se traducen.
 - El español es neutro latinoamericano, tratamiento de *tú*, sin voseo ni
-  vosotros.
-- Donde el texto español no existe, la página muestra el inglés, igual que el
-  original.
+vosotros.
+- Si cambias texto inglés, cambia también su clave en `tools/es-copy.json` y
+vuelve a generar con `node tools/build-es.mjs`.
 
 ## Estructura
 
@@ -40,7 +48,12 @@ privacy.html terms.html cookies.html security.html disclosure.html
 
 css/site.css          tokens y componentes compartidos
 css/<página>.css      overrides y componentes propios de cada página
-js/<página>.js        diccionario ES y comportamiento de esa página
+js/<página>.js        comportamiento de esa página (menú, reveal, formularios)
+es/<página>.html      copia estática en español, generada (no se edita a mano)
+tools/build-es.mjs    generador de /es/ a partir del HTML inglés
+tools/es-copy.json    textos en español indexados por data-i18n
+tools/page-meta.json  títulos y descripciones de las páginas /es/
+assets/og.png         imagen social 1200×630 para Open Graph y Twitter
 assets/fonts/         woff2 autohospedados con su licencia OFL
 _headers              CSP, HSTS y políticas de caché para Cloudflare Pages
 robots.txt sitemap.xml .well-known/security.txt
@@ -93,6 +106,18 @@ están pensadas para servirse por HTTP.
 python3 -m http.server 8000
 # http://localhost:8000
 ```
+
+Ojo: las URLs canónicas no llevan `.html` (`/about`, `/es/about`), que es lo que
+Cloudflare Pages resuelve solo. `python3 -m http.server` no hace ese mapeo, así
+que en local entra por `/about.html` y `/es/about.html`, o usa `npx serve`.
+
+Para regenerar el árbol español después de tocar el inglés o el diccionario:
+
+```bash
+node tools/build-es.mjs
+```
+
+El resultado en `es/` se commitea; no se edita a mano.
 
 ## Despliegue (Cloudflare Pages)
 

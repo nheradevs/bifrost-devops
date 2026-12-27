@@ -1,0 +1,70 @@
+{
+  "404": {
+    "title": "Página no encontrada - Bifrost DevOps",
+    "desc": "Página no encontrada. Esta es una demo de portafolio; no se recoge ni se envía ningún dato."
+  },
+  "about": {
+    "title": "Nosotros - Bifrost DevOps",
+    "desc": "Por qué existe Bifrost DevOps, quién lo construye y cómo contribuir: laboratorios, código, traducciones y guías."
+  },
+  "briefing": {
+    "title": "Briefing - Bifrost DevOps",
+    "desc": "Postmortems de DevOps, análisis de incidentes de plataforma y novedades de Bifrost. Sin clickbait."
+  },
+  "contact": {
+    "title": "Contacto - Bifrost DevOps",
+    "desc": "Contacta a Bifrost: preguntas, novedades de precios, postmortems y prensa. Las empresas y los reportes de seguridad tienen sus propios canales."
+  },
+  "cookies": {
+    "title": "Política de cookies - Bifrost DevOps",
+    "desc": "Versión corta: este sitio no usa cookies de seguimiento ni de publicidad y no guarda nada en tu navegador."
+  },
+  "ctf": {
+    "title": "CTF - Bifrost DevOps",
+    "desc": "Competencias con tiempo límite basadas en incidentes reales de plataforma. Juega solo o con tu equipo, contra gente que también decidió no dormir."
+  },
+  "disclosure": {
+    "title": "Divulgación de vulnerabilidades - Bifrost DevOps",
+    "desc": "Enseñamos ingeniería, así que más nos vale practicar la seguridad. Esta política explica cómo reportar una vulnerabilidad y qué puedes esperar de nosotros."
+  },
+  "gauntlet": {
+    "title": "El Gauntlet - Bifrost DevOps",
+    "desc": "Elige un pilar, sigue una ruta o combina ambos. Cada lab da por hecho que te vas a atascar, y que vas a encontrar la salida."
+  },
+  "index": {
+    "title": "Bifrost DevOps — Entrenamiento DevOps con entornos reales",
+    "desc": "Entrena con pipelines que fallan, clusters con opiniones y presión real. De junior a SRE, solo o en escuadrón. Demostración de portafolio: los planes y precios no están activos."
+  },
+  "intelligence": {
+    "title": "Intelligence - Bifrost DevOps",
+    "desc": "Así funciona la plataforma, por qué es incómoda a propósito y qué te llevas cuando terminas."
+  },
+  "login": {
+    "title": "Acceso - Bifrost DevOps",
+    "desc": "Inicia sesión en Bifrost DevOps y retoma tus laboratorios. Demostración de portafolio: los formularios están bloqueados y no se recoge ni se envía ningún dato."
+  },
+  "operations": {
+    "title": "Operations - Bifrost DevOps",
+    "desc": "Entrenamiento DevOps para equipos: rutas por rol, eventos privados, game days y reportes de avance. Entornos reales, no capacitación de trámite."
+  },
+  "privacy": {
+    "title": "Política de privacidad - Bifrost DevOps",
+    "desc": "Qué datos recopilamos, para qué y qué puedes hacer al respecto. Escrita para leerse, no para saltarse."
+  },
+  "resources": {
+    "title": "Recursos - Bifrost DevOps",
+    "desc": "Las referencias que usamos todos los días: fundamentos de la industria, postmortems, documentación y nuestras guías rápidas."
+  },
+  "security": {
+    "title": "Whitepaper de seguridad - Bifrost DevOps",
+    "desc": "Este documento explica cómo protegemos la plataforma, tus datos y los de todos, mientras ejecutamos entornos que fallan a propósito en nuestros laboratorios."
+  },
+  "signup": {
+    "title": "Unirme - Bifrost DevOps",
+    "desc": "Únete a Bifrost DevOps y empieza tu primer turno. Demostración de portafolio: los formularios están bloqueados y no se recoge ni se envía ningún dato."
+  },
+  "terms": {
+    "title": "Términos del servicio - Bifrost DevOps",
+    "desc": "Las reglas para usar la plataforma. La más importante: lo que aprendes aquí solo lo usas donde tienes permiso."
+  }
+}

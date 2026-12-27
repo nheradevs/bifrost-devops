@@ -182,6 +182,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   border: 0;
   background: none;
   color: rgba(22, 66, 91, .8);
+  text-decoration: none;
   cursor: pointer;
 }
 .lang-toggle:hover { color: var(--deep); }

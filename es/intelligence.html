@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intelligence - Bifrost DevOps</title>
+<meta name="description" content="Así funciona la plataforma, por qué es incómoda a propósito y qué te llevas cuando terminas.">
+<link rel="canonical" href="https://bifrost-devops.pages.dev/es/intelligence">
+<link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/intelligence">
+<link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/intelligence">
+<link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/intelligence">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bifrost DevOps">
+<meta property="og:title" content="Intelligence - Bifrost DevOps">
+<meta property="og:description" content="Así funciona la plataforma, por qué es incómoda a propósito y qué te llevas cuando terminas.">
+<meta property="og:url" content="https://bifrost-devops.pages.dev/es/intelligence">
+<meta property="og:image" content="https://bifrost-devops.pages.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Intelligence - Bifrost DevOps">
+<meta name="twitter:description" content="Así funciona la plataforma, por qué es incómoda a propósito y qué te llevas cuando terminas.">
+<meta name="twitter:image" content="https://bifrost-devops.pages.dev/assets/og.png">
+<meta name="theme-color" content="#edf2fb">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/intelligence.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Ir al contenido</a>
+
+<div class="top" id="top-panel">
+
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="/es/" aria-label="Bifrost DevOps — inicio">
+        <strong>Bifrost</strong>
+      </a>
+
+      <div class="menu" id="primary-menu">
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="/es/intelligence" aria-current="true">Intelligence</a>
+          <a href="/es/gauntlet">The Gauntlet</a>
+          <a href="/es/ctf">CTF</a>
+          <a href="/es/briefing">Briefing</a>
+          <a href="/es/operations">Operations</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="lang-toggle" href="/intelligence" hreflang="en" lang="en" aria-label="View in English">EN</a>
+          <a class="text-link bare" href="/es/login">Iniciar sesión</a>
+          <a class="btn" href="/es/signup">Empezar</a>
+        </div>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Abrir menú">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 5.5h16M2 10h16M2 14.5h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="opening shell" aria-labelledby="hero-title">
+    <h1 id="hero-title">
+      <span><span>Producción no viene con instrucciones.</span></span>
+      <span><span>Nuestros laboratorios tampoco.</span></span>
+    </h1>
+    <p class="lead">Así funciona la plataforma, por qué es incómoda a propósito y qué te llevas cuando terminas.</p>
+  </section>
+
+  <a class="scroll-cue" href="#compare" aria-label="Desplazarse al contenido">
+    <svg width="22" height="13" viewBox="0 0 22 13" aria-hidden="true">
+      <path d="M1.5 1.5 11 11l10-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</div>
+
+<main id="main">
+
+  <!-- the problem with the bubble -->
+  <section class="section section--first shell" id="compare" aria-labelledby="cmp-title">
+    <div class="split">
+      <div class="split-head">
+        <h2 id="cmp-title">El problema de la burbuja</h2>
+      </div>
+      <div class="split-body">
+        <p class="reveal">La mayoría de las plataformas están hechas para que te sientas bien. Producción no recibió ese aviso.</p>
+      </div>
+    </div>
+
+    <div class="cmp">
+      <div class="cmp-head" aria-hidden="true">
+        <span>Plataformas típicas</span>
+        <span>Bifrost</span>
+      </div>
+
+      <div class="cmp-row reveal">
+        <p class="them">
+          <span class="cell-label">Plataformas típicas</span>
+          <span>Un entorno limpio con un solo camino previsto.</span>
+        </p>
+        <p class="us">
+          <span class="cell-label cell-label--us">Bifrost</span>
+          <span>Entornos con deuda técnica, configuraciones heredadas y cosas que nadie recuerda haber tocado.</span>
+        </p>
+      </div>
+
+      <div class="cmp-row reveal">
+        <p class="them">
+          <span class="cell-label">Plataformas típicas</span>
+          <span>Un botón de pistas y una guía paso a paso.</span>
+        </p>
+        <p class="us">
+          <span class="cell-label cell-label--us">Bifrost</span>
+          <span>Logs incompletos, un ticket ambiguo y documentación desactualizada. Como en un turno real.</span>
+        </p>
+      </div>
+
+      <div class="cmp-row reveal">
+        <p class="them">
+          <span class="cell-label">Plataformas típicas</span>
+          <span>Ninguna. Tómate una semana si quieres.</span>
+        </p>
+        <p class="us">
+          <span class="cell-label cell-label--us">Bifrost</span>
+          <span>Incidentes con tiempo límite, donde el impacto crece mientras piensas.</span>
+        </p>
+      </div>
+
+      <div class="cmp-row reveal">
+        <p class="them">
+          <span class="cell-label">Plataformas típicas</span>
+          <span>Demos que se portan bien frente al proyector.</span>
+        </p>
+        <p class="us">
+          <span class="cell-label cell-label--us">Bifrost</span>
+          <span>Infraestructura que se comporta como producción: cosas que fallan en cadena y sin razón aparente.</span>
+        </p>
+      </div>
+
+      <div class="cmp-row reveal">
+        <p class="them">
+          <span class="cell-label">Plataformas típicas</span>
+          <span>Una insignia para tu perfil.</span>
+        </p>
+        <p class="us">
+          <span class="cell-label cell-label--us">Bifrost</span>
+          <span>Habilidades que puedes defender en una entrevista y en un incidente.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- how a mission works -->
+  <section class="section shell" id="mission" aria-labelledby="steps-title">
+    <div class="split">
+      <div class="split-head">
+        <h2 id="steps-title">Cómo funciona una misión</h2>
+        <p class="after reveal">Cada lab sigue el mismo ciclo que un incidente real de plataforma. La única diferencia es que aquí equivocarse sale barato.</p>
+      </div>
+      <div class="split-body">
+        <ul class="steps">
+          <li class="step reveal">
+            <span class="no">01</span>
+            <div>
+              <h3>Briefing</h3>
+              <p><span>Recibes lo que recibe un ingeniero real: una alerta, un ticket vago y, si tienes suerte, un correo nervioso de gerencia.</span></p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="no">02</span>
+            <div>
+              <h3><span>Investigación</span></h3>
+              <p><span>Logs, métricas y configuraciones heredadas. Algo importa, la mayoría no. Averiguar qué es el trabajo.</span></p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="no">03</span>
+            <div>
+              <h3><span>Respuesta</span></h3>
+              <p><span>Contén, arregla y documenta. O automatiza, escala y previene, según el caso. El reloj sigue corriendo de todas formas.</span></p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="no">04</span>
+            <div>
+              <h3><span>Análisis posterior</span></h3>
+              <p><span>Un desglose de lo que hiciste, lo que se te pasó y cómo lo habría abordado un senior. Aquí es donde el aprendizaje se queda.</span></p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- what makes it real -->
+  <section class="section shell" id="real" aria-labelledby="real-title">
+    <div class="split split--flip">
+      <div class="split-head">
+        <h2 id="real-title">Qué lo hace real</h2>
+      </div>
+      <div class="split-body">
+        <div class="facts">
+          <article class="fact reveal">
+            <h3><span>Infraestructura que se porta mal a propósito</span></h3>
+            <p><span>Los entornos fallan en cadena como en producción, y nunca tocan tu máquina ni internet.</span></p>
+          </article>
+          <article class="fact reveal">
+            <h3><span>Ruido a propósito</span></h3>
+            <p><span>Alertas irrelevantes, logs que no dicen nada y pistas falsas. Porque así se ve una cola de guardias real.</span></p>
+          </article>
+          <article class="fact reveal">
+            <h3><span>Presión de tiempo</span></h3>
+            <p><span>Los incidentes escalan mientras trabajas. Aprendes a priorizar, no solo a resolver.</span></p>
+          </article>
+          <article class="fact reveal">
+            <h3><span>Investigar es parte del trabajo</span></h3>
+            <p><span>No te damos la respuesta. Te enseñamos dónde mirar: documentación, issues de código abierto y el código fuente real.</span></p>
+          </article>
+          <article class="fact reveal">
+            <h3><span>Ambos lados de la pelea</span></h3>
+            <p><span>Construir y operar. Entender cómo se rompen las cosas te hace mejor constructor, y viceversa.</span></p>
+          </article>
+          <article class="fact reveal">
+            <h3><span>Los errores tienen consecuencias</span></h3>
+            <p><span>Rompe producción en un laboratorio y verás el impacto. Mejor aquí que un lunes en el trabajo.</span></p>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- closing -->
+  <section class="closing" id="final" aria-labelledby="final-title">
+    <div class="shell">
+      <h2 id="final-title">¿Ya tienes suficiente información?</h2>
+      <div class="actions">
+        <a class="btn" href="/es/gauntlet">Explorar The Gauntlet</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <nav class="foot-col" aria-label="Empresa">
+        <p class="foot-title">Empresa</p>
+        <ul>
+          <li><a href="/es/about">Nosotros</a></li>
+          <li><a href="/es/briefing">Blog</a></li>
+          <li><a href="/es/contact">Contacto</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Plataforma">
+        <p class="foot-title">Plataforma</p>
+        <ul>
+          <li><a href="/es/gauntlet#labs">Laboratorios</a></li>
+          <li><a href="/es/gauntlet#paths">Rutas de aprendizaje</a></li>
+          <li><a href="/es/resources">Recursos</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Legal">
+        <p class="foot-title">Legal</p>
+        <ul>
+          <li><a href="/es/privacy">Política de privacidad</a></li>
+          <li><a href="/es/terms">Términos del servicio</a></li>
+          <li><a href="/es/cookies">Política de cookies</a></li>
+          <li><a href="/es/security">Whitepaper de seguridad</a></li>
+          <li><a href="/es/disclosure">Divulgación de vulnerabilidades</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <p>© 2027 Bifrost DevOps. <span>Todos los derechos reservados.</span></p>
+      <p>
+        <span>Sitio hecho por Karen Gil</span> ·
+        <span><a href="https://nheradev.com" target="_blank" rel="noopener noreferrer">nheradev.com</a></span> ·
+        <span>Parte de mi portafolio</span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<div class="demo-band">
+  <div class="shell">
+    <span>Página de demostración para portafolio. Ningún dato es recogido ni enviado.</span>
+  </div>
+</div>
+
+<script src="/js/intelligence.js" defer></script>
+</body>
+</html>

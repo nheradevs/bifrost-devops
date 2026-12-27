@@ -1,98 +1,17 @@
-/* English is the markup source (SEO and no-JS safe); Spanish lives here,
-   keyed by data-i18n — the same split the live site uses. The index entries
-   carry the same keys as the section headings, so the contents list says the
-   same thing as the headings below it in either language. */
-var BM_I18N = {
-  es: {
-    "t.scroll-to-content": "Desplazarse al contenido",
-    "t.company": "Empresa",
-    "t.platform": "Plataforma",
-    "t.privacy-policy": "Política de privacidad",
-    "t.draft": "Borrador",
-    "t.this-is-a-draft-pending-legal-review-it-is-n": "Este es un borrador pendiente de revisión legal. Todavía no es un documento vinculante.",
-    "a11y.skip": "Ir al contenido",
-    "nav.open": "Abrir menú",
-    "nav.close": "Cerrar menú",
-    "nav.login": "Iniciar sesión",
-    "cta.initialize": "Empezar",
-    "doc.toc": "En esta página",
-    "doc.updated": "Última actualización:",
-    "doc.draft.label": "Borrador",
-    "trm.h1": "Términos del servicio",
-    "trm.lead": "Las reglas para usar la plataforma. La más importante: lo que aprendes aquí solo lo usas donde tienes permiso.",
-    "doc.draft.legal": "Este es un borrador pendiente de revisión legal. Todavía no es un documento vinculante.",
-    "trm.acceptance.h": "Aceptación",
-    "trm.acceptance.0": "[A quién aplican estos términos y desde cuándo]",
-    "trm.accounts.h": "Cuentas",
-    "trm.accounts.0.0": "Una persona, una cuenta.",
-    "trm.accounts.0.1": "Eres responsable de mantener tus credenciales seguras.",
-    "trm.use.h": "Uso aceptable",
-    "trm.use.0.0": "Rompe solo los objetivos dentro de los laboratorios y eventos.",
-    "trm.use.0.1": "Nunca uses lo que aprendes aquí contra sistemas que no tengas permiso por escrito para probar.",
-    "trm.use.0.2": "No ataques la infraestructura de la plataforma. Si encuentras una vulnerabilidad, sigue la política de divulgación.",
-    "trm.use.0.3": "No extraigas los escenarios de los laboratorios.",
-    "trm.use.0.4": "No compartas soluciones de eventos activos.",
-    "trm.content.h": "Contenido que publicas",
-    "trm.content.0": "[Licencia de los postmortems y del contenido de la comunidad]",
-    "trm.plans.h": "Planes y pagos",
-    "trm.plans.0": "[Facturación, renovaciones y reembolsos]",
-    "trm.termination.h": "Suspensión y cancelación",
-    "trm.termination.0": "[Cuándo podemos suspender una cuenta y cómo puedes cerrar la tuya]",
-    "trm.liability.h": "Responsabilidad",
-    "trm.liability.0": "[Exenciones y limitación de responsabilidad]",
-    "trm.law.h": "Legislación aplicable",
-    "trm.law.0": "[Jurisdicción]",
-    "f.company": "Empresa",
-    "f.about": "Nosotros",
-    "f.blog": "Blog",
-    "f.contact": "Contacto",
-    "f.platform": "Plataforma",
-    "f.labs": "Laboratorios",
-    "f.paths": "Rutas de aprendizaje",
-    "f.resources": "Recursos",
-    "f.legal": "Legal",
-    "f.privacy": "Política de privacidad",
-    "f.terms": "Términos del servicio",
-    "f.cookies": "Política de cookies",
-    "f.whitepaper": "Whitepaper de seguridad",
-    "f.disclosure": "Divulgación de vulnerabilidades",
-    "f.rights": "Todos los derechos reservados.",
-    "f.credit1": "Sitio hecho por Karen Gil",
-    "f.credit2": "Parte de mi portafolio",
-    "f.demo": "Página de demostración para portafolio. Ningún dato es recogido ni enviado.",
-    "page_title": "Terms of Service - Bifrost DevOps",
-    "meta_desc": "The rules for using the platform. The most important one: what you learn here, you only use where you have permission.",
-    "es_page_title": "Términos del servicio | Bifrost",
-    "es_meta_desc": "Las reglas para usar la plataforma. La más importante: lo que aprendes aquí solo lo usas donde tienes permiso."
-  }
-};
+/* Spanish pages are static too (generated under /es/ by tools/build-es.mjs), so
+   the language comes from <html lang> and this script only handles page
+   behaviour: the mobile menu, the reveal animation and what this page needs. */
 
 (function () {
   "use strict";
 
   var root = document.documentElement;
-  /* The visitor's language choice must survive navigation, so read it before
-     anything renders. Private mode or blocked storage falls back to English. */
-  var lang = (function () {
-    try {
-      return window.localStorage.getItem("bm-lang") === "es" ? "es" : "en";
-    } catch (e) {
-      return "en";
-    }
-  })();
-  var toggle = document.getElementById("lang-toggle");
+  /* Each language is its own static page, so the language is in <html lang>. */
+  var lang = root.lang === "es" ? "es" : "en";
   var panel = document.getElementById("top-panel");
   var burger = document.getElementById("burger");
   var header = document.querySelector(".site-header");
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  /* keep the English source text so switching back never needs a second table */
-  var nodes = document.querySelectorAll("[data-i18n]");
-  var ariaBootNodes = document.querySelectorAll("[data-i18n-aria-label]");
-  for (var ariaBootN = 0; ariaBootN < ariaBootNodes.length; ariaBootN++) {
-    ariaBootNodes[ariaBootN].setAttribute("data-aria-en", ariaBootNodes[ariaBootN].getAttribute("aria-label") || "");
-  }
-  for (var i = 0; i < nodes.length; i++) nodes[i].setAttribute("data-en", nodes[i].textContent);
 
   function menuOpen() { return !!panel && panel.classList.contains("is-open"); }
 
@@ -100,52 +19,10 @@ var BM_I18N = {
     if (!panel || !burger) return;
     panel.classList.toggle("is-open", open);
     burger.setAttribute("aria-expanded", open ? "true" : "false");
-    var d = BM_I18N.es;
     burger.setAttribute("aria-label", open
-      ? (lang === "es" ? d["nav.close"] : "Close menu")
-      : (lang === "es" ? d["nav.open"] : "Open menu"));
+      ? (lang === "es" ? "Cerrar menú" : "Close menu")
+      : (lang === "es" ? "Abrir menú" : "Open menu"));
   }
-
-  function apply(next) {
-    var dict = next === "es" ? BM_I18N.es : null;
-    var list = document.querySelectorAll("[data-i18n]");
-    for (var n = 0; n < list.length; n++) {
-      var el = list[n];
-      var k = el.getAttribute("data-i18n");
-      if (dict && Object.prototype.hasOwnProperty.call(dict, k)) el.textContent = dict[k];
-      else if (!dict) el.textContent = el.getAttribute("data-en");
-    }
-
-    var ariaNodes = document.querySelectorAll("[data-i18n-aria-label]");
-    for (var ariaN = 0; ariaN < ariaNodes.length; ariaN++) {
-      var ariaKey = ariaNodes[ariaN].getAttribute("data-i18n-aria-label");
-      var ariaVal = dict && Object.prototype.hasOwnProperty.call(dict, ariaKey) ? dict[ariaKey] : null;
-      if (ariaVal) ariaNodes[ariaN].setAttribute("aria-label", ariaVal);
-      else if (!dict && ariaNodes[ariaN].getAttribute("data-aria-en")) ariaNodes[ariaN].setAttribute("aria-label", ariaNodes[ariaN].getAttribute("data-aria-en"));
-    }
-
-    var es = BM_I18N.es;
-    document.title = next === "es" ? es.es_page_title : es.page_title;
-    var desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute("content", next === "es" ? es.es_meta_desc : es.meta_desc);
-
-    root.lang = next;
-    lang = next;
-    if (toggle) {
-      toggle.textContent = next === "en" ? "ES" : "EN";
-      toggle.setAttribute("aria-label", next === "en" ? "Cambiar idioma" : "Switch language");
-    }
-    setMenu(menuOpen());
-  }
-
-  if (toggle) toggle.addEventListener("click", function () {
-    var next = lang === "en" ? "es" : "en";
-    try { window.localStorage.setItem("bm-lang", next); } catch (e) { /* storage blocked: choice lasts this page only */ }
-    apply(next);
-  });
-
-  /* the stored choice also applies to the page that just loaded */
-  if (lang === "es") apply("es");
 
   /* --- mobile menu --- */
   if (burger && panel) {

@@ -1,19 +1,227 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bifrost-devops.pages.dev/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/briefing.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/contact.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/cookies.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/ctf.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/disclosure.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/gauntlet.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/intelligence.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/login.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/operations.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/privacy.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/resources.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/security.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/signup.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bifrost-devops.pages.dev/terms.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bifrost-devops.pages.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/"/>
+    <changefreq>monthly</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/"/>
+    <changefreq>monthly</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/about"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/about"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/briefing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/briefing"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/briefing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/briefing"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/briefing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/briefing"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/briefing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/briefing"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/contact"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/contact"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/contact"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/contact"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/cookies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/cookies"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/cookies"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/cookies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/cookies"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/cookies"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/ctf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/ctf"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/ctf"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/ctf"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/ctf</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/ctf"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/ctf"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/ctf"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/disclosure</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/disclosure"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/disclosure"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/disclosure"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/disclosure</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/disclosure"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/disclosure"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/disclosure"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/gauntlet</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/gauntlet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/gauntlet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/gauntlet"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/gauntlet</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/gauntlet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/gauntlet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/gauntlet"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/intelligence</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/intelligence"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/intelligence"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/intelligence"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/intelligence</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/intelligence"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/intelligence"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/intelligence"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/login</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/login"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/login"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/login"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/login</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/login"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/login"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/login"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/operations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/operations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/operations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/operations"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/operations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/operations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/operations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/operations"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/privacy"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/privacy"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/resources</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/resources"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/resources"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/resources"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/resources</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/resources"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/resources"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/resources"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/security"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/security"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/security"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/security"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/security"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/security"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/signup</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/signup"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/signup"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/signup"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/signup</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/signup"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/signup"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/signup"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/terms"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bifrost-devops.pages.dev/es/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/terms"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
 </urlset>

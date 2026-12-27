@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CTF - Bifrost DevOps</title>
+<meta name="description" content="Competencias con tiempo límite basadas en incidentes reales de plataforma. Juega solo o con tu equipo, contra gente que también decidió no dormir.">
+<link rel="canonical" href="https://bifrost-devops.pages.dev/es/ctf">
+<link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/ctf">
+<link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/ctf">
+<link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/ctf">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bifrost DevOps">
+<meta property="og:title" content="CTF - Bifrost DevOps">
+<meta property="og:description" content="Competencias con tiempo límite basadas en incidentes reales de plataforma. Juega solo o con tu equipo, contra gente que también decidió no dormir.">
+<meta property="og:url" content="https://bifrost-devops.pages.dev/es/ctf">
+<meta property="og:image" content="https://bifrost-devops.pages.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CTF - Bifrost DevOps">
+<meta name="twitter:description" content="Competencias con tiempo límite basadas en incidentes reales de plataforma. Juega solo o con tu equipo, contra gente que también decidió no dormir.">
+<meta name="twitter:image" content="https://bifrost-devops.pages.dev/assets/og.png">
+<meta name="theme-color" content="#edf2fb">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/ctf.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Ir al contenido</a>
+
+<div class="top" id="top-panel">
+
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="/es/" aria-label="Bifrost DevOps — inicio">
+        <strong>Bifrost</strong>
+      </a>
+
+      <div class="menu" id="primary-menu">
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="/es/intelligence">Intelligence</a>
+          <a href="/es/gauntlet">The Gauntlet</a>
+          <a href="/es/ctf" aria-current="true">CTF</a>
+          <a href="/es/briefing">Briefing</a>
+          <a href="/es/operations">Operations</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="lang-toggle" href="/ctf" hreflang="en" lang="en" aria-label="View in English">EN</a>
+          <a class="text-link bare" href="/es/login">Iniciar sesión</a>
+          <a class="btn" href="/es/signup">Empezar</a>
+        </div>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Abrir menú">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 5.5h16M2 10h16M2 14.5h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="opening shell" aria-labelledby="hero-title">
+    <h1 id="hero-title"><span>El marcador no lee tu CV. Solo tu tiempo de resolución.</span></h1>
+    <p class="lead">Competencias con tiempo límite basadas en incidentes reales de plataforma. Juega solo o con tu equipo, contra gente que también decidió no dormir.</p>
+    <p class="jumps">
+      <a class="btn btn--ghost" href="#events">Ver próximos eventos</a>
+      <a class="btn btn--ghost" href="#rules">Leer las reglas</a>
+    </p>
+  </section>
+
+  <a class="scroll-cue" href="#events" aria-label="Desplazarse al contenido">
+    <svg width="22" height="13" viewBox="0 0 22 13" aria-hidden="true">
+      <path d="M1.5 1.5 11 11l10-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</div>
+
+<main id="main">
+
+  <!-- upcoming events -->
+  <section class="section shell" id="events" aria-labelledby="events-title">
+    <div class="section-head section-head--wide">
+      <h2 id="events-title">Próximos eventos</h2>
+      <p class="after">Las fechas se publican aquí primero. Agéndalas, o entérate por el ranking.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card event reveal">
+        <p class="event-when">[DATE]</p>
+        <h3>[EVENT NAME]</h3>
+        <p class="event-format">Jeopardy</p>
+        <p class="event-meta"><span>Solo o en equipo</span> · <span>48 h</span></p>
+        <p class="event-status">Inscripciones próximamente</p>
+      </article>
+
+      <article class="card event reveal">
+        <p class="event-when">[DATE]</p>
+        <h3>[EVENT NAME]</h3>
+        <p class="event-format">Stabilize-or-Degrade</p>
+        <p class="event-meta"><span>Solo equipos</span> · <span>24 h</span></p>
+      </article>
+
+      <article class="card event reveal">
+        <p class="event-when">[DATE]</p>
+        <h3>[EVENT NAME]</h3>
+        <p class="event-format">Incident Recovery</p>
+        <p class="event-meta"><span>Individual</span> · <span>8 h</span></p>
+      </article>
+    </div>
+
+    <p class="demo-note" role="note">
+      <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true">
+        <path d="M7.5 1.6 14 13.2H1z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M7.5 6v3.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="7.5" cy="11.2" r=".8" fill="currentColor"/>
+      </svg>
+      <span>Portafolio de demostración: la inscripción a los eventos no está activa.</span>
+    </p>
+  </section>
+
+  <!-- formats -->
+  <section class="section shell" id="formats" aria-labelledby="formats-title">
+    <div class="section-head section-head--wide">
+      <h2 id="formats-title">Formatos</h2>
+      <p class="after">Cada formato entrena algo distinto. La mayoría de la gente solo es buena en uno.</p>
+    </div>
+
+    <div class="cards cards--2">
+      <article class="card reveal">
+        <h3>Jeopardy</h3>
+        <p><span>Un tablero de retos por categoría y dificultad. Elige tus batallas, administra tu tiempo y no te encariñes con el reto de 500 puntos.</span></p>
+      </article>
+
+      <article class="card reveal">
+        <h3>Stabilize-or-Degrade</h3>
+        <p><span>Cada equipo recibe los mismos entornos degradados. Estabiliza el tuyo, degrada el suyo. Ambos al mismo tiempo.</span></p>
+      </article>
+
+      <article class="card reveal">
+        <h3>King of the Hill</h3>
+        <p><span>Toma un entorno y mantenlo dentro del SLO. Los demás intentan sacarte, y conocen los mismos trucos.</span></p>
+      </article>
+
+      <article class="card reveal">
+        <h3>Incident Recovery</h3>
+        <p><span>Nuestro propio formato: un incidente en vivo de la plataforma con logs, ruido y una fecha límite. Puntos por lo que encuentres y por lo que recuperes.</span></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- how to join -->
+  <section class="section shell" id="join" aria-labelledby="join-title">
+    <div class="section-head section-head--wide">
+      <h2 id="join-title">Cómo participar</h2>
+    </div>
+
+    <ol class="steps">
+      <li class="reveal">
+        <p class="step-no">01</p>
+        <div>
+          <p class="step-title"><span>Crea tu cuenta</span></p>
+          <p class="step-body"><span>La misma cuenta que en los laboratorios. Un perfil, una historia.</span></p>
+        </div>
+      </li>
+      <li class="reveal">
+        <p class="step-no">02</p>
+        <div>
+          <p class="step-title"><span>Regístrate solo o en escuadrón</span></p>
+          <p class="step-body"><span>Escuadrones de hasta [N] personas. Elige bien a tus compañeros. Vas a estar con ellos durante horas.</span></p>
+        </div>
+      </li>
+      <li class="reveal">
+        <p class="step-no">03</p>
+        <div>
+          <p class="step-title"><span>Juega la ventana</span></p>
+          <p class="step-body"><span>El reloj arranca para todos a la vez. Las soluciones enviadas después del cierre no cuentan, por elegantes que sean.</span></p>
+        </div>
+      </li>
+      <li class="reveal">
+        <p class="step-no">04</p>
+        <div>
+          <p class="step-title"><span>Escríbelo</span></p>
+          <p class="step-body"><span>Los mejores postmortems se publican en Briefing. Explicar lo que hiciste es la mitad de la habilidad.</span></p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- the rules -->
+  <section class="section shell" id="rules" aria-labelledby="rules-title">
+    <div class="section-head section-head--wide">
+      <h2 id="rules-title">Las reglas</h2>
+      <p class="after">Pocas reglas, aplicadas sin excepciones. Si rompes una, quedas fuera.</p>
+    </div>
+
+    <ol class="rules">
+      <li class="reveal"><span>Rompe los retos, nunca la infraestructura de la plataforma.</span></li>
+      <li class="reveal"><span>No compartas soluciones durante el evento, ni siquiera con amigos de otros equipos.</span></li>
+      <li class="reveal"><span>No intentes resolver por fuerza bruta. Si tienes que adivinar, no lo resolviste.</span></li>
+      <li class="reveal"><span>¿Encontraste un fallo real en la plataforma? Repórtalo con nuestra política de divulgación. Eso vale más que cualquier puntos.</span></li>
+      <li class="reveal"><span>Una persona, una cuenta. Los equipos se declaran antes de que empiece el evento.</span></li>
+    </ol>
+
+    <p class="rules-more">
+      <a class="text-link" href="/es/disclosure"><span>Política de divulgación de vulnerabilidades</span></a>
+      <span><span>[Reglas completas: próximamente]</span></span>
+    </p>
+  </section>
+
+  <!-- hall of fame -->
+  <section class="section shell" id="hall" aria-labelledby="hof-title">
+    <div class="section-head section-head--wide">
+      <h2 id="hof-title">Salón de la fama</h2>
+    </div>
+
+    <div class="hof">
+      <p class="hof-empty">Todavía no hay ganadores.</p>
+      <p class="hof-note">Aquí aparecerá el ranking del primer evento. El primer lugar está libre, por ahora.</p>
+    </div>
+  </section>
+
+  <!-- questions -->
+  <section class="section shell" id="questions" aria-labelledby="faq-title">
+    <div class="section-head section-head--wide">
+      <h2 id="faq-title">Preguntas</h2>
+    </div>
+
+    <div class="faq">
+      <details class="reveal">
+        <summary>¿Necesito un plan de pago para participar?</summary>
+        <p>[Se definirá junto con los precios]</p>
+      </details>
+      <details class="reveal">
+        <summary>Soy junior. ¿Vale la pena intentarlo?</summary>
+        <p>Sí. Cada evento incluye retos fáciles, y aprendes más perdiendo un game day que terminando diez tutoriales.</p>
+      </details>
+      <details class="reveal">
+        <summary>¿Hay premios?</summary>
+        <p>[Se anuncian con cada evento]</p>
+      </details>
+      <details class="reveal">
+        <summary>¿Mi empresa puede organizar un evento privado?</summary>
+        <p><span>Sí. Los eventos privados para equipos son parte de</span> <a href="/es/operations">Operations</a>.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- closing -->
+  <section class="closing" id="final" aria-labelledby="final-title">
+    <div class="shell">
+      <h2 id="final-title">¿Quieres calentar antes del evento?</h2>
+      <div class="actions">
+        <a class="btn" href="/es/gauntlet">Entrena en The Gauntlet</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <nav class="foot-col" aria-label="Empresa">
+        <p class="foot-title">Empresa</p>
+        <ul>
+          <li><a href="/es/about">Nosotros</a></li>
+          <li><a href="/es/briefing">Blog</a></li>
+          <li><a href="/es/contact">Contacto</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Plataforma">
+        <p class="foot-title">Plataforma</p>
+        <ul>
+          <li><a href="/es/gauntlet#labs">Laboratorios</a></li>
+          <li><a href="/es/gauntlet#paths">Rutas de aprendizaje</a></li>
+          <li><a href="/es/resources">Recursos</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Legal">
+        <p class="foot-title">Legal</p>
+        <ul>
+          <li><a href="/es/privacy">Política de privacidad</a></li>
+          <li><a href="/es/terms">Términos del servicio</a></li>
+          <li><a href="/es/cookies">Política de cookies</a></li>
+          <li><a href="/es/security">Whitepaper de seguridad</a></li>
+          <li><a href="/es/disclosure">Divulgación de vulnerabilidades</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <p>© 2027 Bifrost DevOps. <span>Todos los derechos reservados.</span></p>
+      <p>
+        <span>Sitio hecho por Karen Gil</span> ·
+        <a href="https://nheradev.com" target="_blank" rel="noopener noreferrer">nheradev.com</a> ·
+        <span>Parte de mi portafolio</span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<div class="demo-band">
+  <div class="shell">
+    <span>Página de demostración para portafolio. Ningún dato es recogido ni enviado.</span>
+  </div>
+</div>
+
+<script src="/js/ctf.js" defer></script>
+</body>
+</html>

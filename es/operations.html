@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operations - Bifrost DevOps</title>
+<meta name="description" content="Entrenamiento DevOps para equipos: rutas por rol, eventos privados, game days y reportes de avance. Entornos reales, no capacitación de trámite.">
+<link rel="canonical" href="https://bifrost-devops.pages.dev/es/operations">
+<link rel="alternate" hreflang="en" href="https://bifrost-devops.pages.dev/operations">
+<link rel="alternate" hreflang="es" href="https://bifrost-devops.pages.dev/es/operations">
+<link rel="alternate" hreflang="x-default" href="https://bifrost-devops.pages.dev/operations">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bifrost DevOps">
+<meta property="og:title" content="Operations - Bifrost DevOps">
+<meta property="og:description" content="Entrenamiento DevOps para equipos: rutas por rol, eventos privados, game days y reportes de avance. Entornos reales, no capacitación de trámite.">
+<meta property="og:url" content="https://bifrost-devops.pages.dev/es/operations">
+<meta property="og:image" content="https://bifrost-devops.pages.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Operations - Bifrost DevOps">
+<meta name="twitter:description" content="Entrenamiento DevOps para equipos: rutas por rol, eventos privados, game days y reportes de avance. Entornos reales, no capacitación de trámite.">
+<meta name="twitter:image" content="https://bifrost-devops.pages.dev/assets/og.png">
+<meta name="theme-color" content="#edf2fb">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/operations.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Ir al contenido</a>
+
+<div class="top" id="top-panel">
+
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="/es/" aria-label="Bifrost DevOps — inicio">
+        <strong>Bifrost</strong>
+      </a>
+
+      <div class="menu" id="primary-menu">
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="/es/intelligence">Intelligence</a>
+          <a href="/es/gauntlet">The Gauntlet</a>
+          <a href="/es/ctf">CTF</a>
+          <a href="/es/briefing">Briefing</a>
+          <a href="/es/operations" aria-current="true">Operations</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="lang-toggle" href="/operations" hreflang="en" lang="en" aria-label="View in English">EN</a>
+          <a class="text-link bare" href="/es/login">Iniciar sesión</a>
+          <a class="btn" href="/es/signup">Empezar</a>
+        </div>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Abrir menú">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 5.5h16M2 10h16M2 14.5h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M4 4l12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="opening shell" aria-labelledby="ops-title">
+    <h1 id="ops-title">
+      <span>Tu equipo va a romper producción.</span>
+      <span>Que no sea la primera vez.</span>
+    </h1>
+    <p class="lead">Entrenamiento para equipos de plataforma que necesitan rendir bajo presión, no solo aprobar una auditoría. Entornos reales, competencias privadas y reportes que tu dirección puede entender.</p>
+    <p class="jumps">
+      <a class="btn" href="#contact">Contáctanos</a>
+      <a class="btn btn--ghost" href="#offer">Ver qué incluye</a>
+    </p>
+  </section>
+
+  <a class="scroll-cue" href="#why" aria-label="Desplazarse al contenido">
+    <svg width="22" height="13" viewBox="0 0 22 13" aria-hidden="true">
+      <path d="M1.5 1.5 11 11l10-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</div>
+
+<main id="main">
+
+  <!-- why readiness is not certification -->
+  <section class="section shell" id="why" aria-labelledby="why-title">
+    <div class="section-head reveal">
+      <h2 id="why-title">Estar certificado no es estar preparado</h2>
+      <p class="after">La mayoría de los equipos descubre qué tan preparado está en su primer incidente real. Es una forma cara de aprender.</p>
+    </div>
+
+    <ul class="cards">
+      <li class="card reveal">
+        <h3>Los certificados no se practican</h3>
+        <p>Una certificación demuestra que alguien aprobó un examen una vez. No muestra cómo reacciona a las 2 a. m. con logs incompletos y el cliente esperando.</p>
+      </li>
+      <li class="card reveal">
+        <h3>No se puede practicar en producción</h3>
+        <p>Tu equipo necesita un lugar donde romper cosas, equivocarse y volver a intentarlo. Tu cluster real no es ese lugar.</p>
+      </li>
+      <li class="card reveal">
+        <h3>Las habilidades se pierden entre incidentes</h3>
+        <p>Si la última respuesta real fue hace un año, la memoria muscular ya no está. La práctica constante la mantiene.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- what is included -->
+  <section class="section shell" id="offer" aria-labelledby="offer-title">
+    <div class="section-head reveal">
+      <h2 id="offer-title">Qué incluye</h2>
+    </div>
+
+    <ul class="cards">
+      <li class="card reveal">
+        <h3>Rutas por rol</h3>
+        <p>Ingenieros de plataforma, backend, QA y soporte reciben una ruta acorde a su trabajo real.</p>
+      </li>
+      <li class="card reveal">
+        <h3>Eventos privados</h3>
+        <p>Game days solo para tu organización. Sirven para integrar al equipo y para descubrir quién sabe qué de verdad.</p>
+      </li>
+      <li class="card reveal">
+        <h3>Ejercicios de caos controlado</h3>
+        <p>Los que construyen y los que operan en el mismo escenario, en tiempo real. Cada lado aprende cómo piensa el otro.</p>
+      </li>
+      <li class="card reveal">
+        <h3>Escenarios basados en tu stack</h3>
+        <p>
+          <span>Laboratorios que reflejan las tecnologías que realmente usas.</span>
+          <span class="tbd">[Alcance por definir]</span>
+        </p>
+      </li>
+      <li class="card reveal">
+        <h3>Reportes de avance</h3>
+        <p>Revisa habilidades por persona y por equipo, y dónde están las brechas. Pensados para gerencias, no solo para ingenieros.</p>
+      </li>
+      <li class="card reveal">
+        <h3>Onboarding de nuevos integrantes</h3>
+        <p>Pon al día a quienes se suman con los mismos escenarios en los que ya entrenó tu equipo.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- how an engagement runs -->
+  <section class="section shell" id="process" aria-labelledby="proc-title">
+    <div class="section-head reveal">
+      <h2 id="proc-title">Cómo trabajamos con tu equipo</h2>
+    </div>
+
+    <ol class="steps">
+      <li class="reveal">
+        <p class="step-no" aria-hidden="true">01</p>
+        <div>
+          <p class="step-title">Diagnóstico</p>
+          <p class="step-body">Un ejercicio inicial para saber dónde está realmente tu equipo. Sin juicios, solo datos.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <p class="step-no" aria-hidden="true">02</p>
+        <div>
+          <p class="step-title">Plan</p>
+          <p class="step-body">Acordamos objetivos, rutas por rol y un calendario que no interfiera con la operación.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <p class="step-no" aria-hidden="true">03</p>
+        <div>
+          <p class="step-title">Entrenamiento</p>
+          <p class="step-body">Laboratorios, eventos privados y sesiones de caos controlado. Al ritmo del equipo, con presión real cuando hace falta.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <p class="step-no" aria-hidden="true">04</p>
+        <div>
+          <p class="step-title">Reporte</p>
+          <p class="step-body">Avance medible frente al diagnóstico inicial y recomendaciones para el siguiente ciclo.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- the team price slot; the source carries no figure -->
+  <section class="section shell" id="pricing" aria-labelledby="squad-title">
+    <div class="section-head reveal">
+      <h2 id="squad-title">Precios para equipos</h2>
+    </div>
+
+    <div class="squad-band reveal">
+      <div>
+        <p class="name">Escuadrón</p>
+        <p class="for">Precio por usuario, con descuentos por volumen. Los precios finales se anuncian pronto.</p>
+      </div>
+      <p class="price-tag"><span>[PRICE TBD]</span> <span class="unit">por usuario</span></p>
+    </div>
+  </section>
+
+  <!-- the team enquiry form; blocked on purpose because this is a portfolio demo -->
+  <section class="section shell" id="contact" aria-labelledby="contact-title">
+    <div class="section-head reveal">
+      <h2 id="contact-title">Cuéntanos sobre tu equipo</h2>
+      <p class="after">Respondemos en [N] días hábiles. Sin secuencias automáticas de ventas: una persona va a leer esto.</p>
+    </div>
+
+    <div class="form-card reveal">
+      <p class="form-note" role="note">
+        <span>Sitio de demostración: este formulario no envía datos.</span>
+      </p>
+
+      <form class="form-grid" id="team-form" novalidate>
+        <p class="sr-only">
+          <label for="o-bot"><span>No completes esto si eres humano:</span></label>
+          <input id="o-bot" name="bot-field" type="text" tabindex="-1" autocomplete="off" disabled aria-disabled="true">
+        </p>
+
+        <div class="field">
+          <label for="o-name">Nombre completo</label>
+          <input class="input" id="o-name" name="name" type="text" autocomplete="name" disabled aria-disabled="true">
+        </div>
+
+        <div class="field">
+          <label for="o-email">Correo de trabajo</label>
+          <input class="input" id="o-email" name="email" type="email" autocomplete="email" disabled aria-disabled="true">
+        </div>
+
+        <div class="field">
+          <label for="o-company">Empresa</label>
+          <input class="input" id="o-company" name="company" type="text" autocomplete="organization" disabled aria-disabled="true">
+        </div>
+
+        <div class="field">
+          <label for="o-size">Tamaño del equipo</label>
+          <select class="input" id="o-size" name="team-size" autocomplete="off" disabled aria-disabled="true">
+            <option value="">Elige una opción</option>
+            <option value="1-10">1-10</option>
+            <option value="11-50">11-50</option>
+            <option value="51-200">51-200</option>
+            <option value="200+">200+</option>
+          </select>
+        </div>
+
+        <fieldset class="field field--full">
+          <legend>¿Qué te interesa?</legend>
+          <div class="checks">
+            <label class="check"><input type="checkbox" name="interest" value="paths" disabled aria-disabled="true"> <span>Rutas por rol</span></label>
+            <label class="check"><input type="checkbox" name="interest" value="ctf" disabled aria-disabled="true"> <span>Eventos privados</span></label>
+            <label class="check"><input type="checkbox" name="interest" value="chaos" disabled aria-disabled="true"> <span>Ejercicios de caos controlado</span></label>
+            <label class="check"><input type="checkbox" name="interest" value="custom" disabled aria-disabled="true"> <span>Escenarios basados en tu stack</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field field--full">
+          <label for="o-msg">¿Algo más que debamos saber?</label>
+          <textarea class="input" id="o-msg" name="message" rows="5" aria-describedby="o-msg-help" disabled aria-disabled="true"></textarea>
+          <p class="field-help" id="o-msg-help">Opcional. No incluyas contraseñas, IPs internas ni otros datos sensibles.</p>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit" disabled aria-disabled="true">Enviar</button>
+          <p class="form-privacy">
+            <span>Solo usaremos esta información para responderte. Lee nuestra</span>
+            <a href="/es/privacy">política de privacidad</a>.
+          </p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- questions -->
+  <section class="section shell" id="questions" aria-labelledby="faq-title">
+    <div class="section-head reveal">
+      <h2 id="faq-title">Preguntas</h2>
+    </div>
+
+    <div class="faq">
+      <details class="reveal">
+        <summary>¿Es seguro entrenar con entornos que fallan a propósito?</summary>
+        <p>
+          <span>Sí. Los entornos corren aislados y nunca tocan tu infraestructura ni internet.</span>
+          <a href="/es/security">Lee cómo los aislamos</a>
+        </p>
+      </details>
+      <details class="reveal">
+        <summary>¿Quién puede ver los resultados de mis empleados?</summary>
+        <p class="tbd">[Por definir: roles de acceso y tiempo de retención de datos]</p>
+      </details>
+      <details class="reveal">
+        <summary>¿Entrenan a personal no técnico?</summary>
+        <p class="tbd">[Por definir: cultura DevOps para toda la empresa]</p>
+      </details>
+      <details class="reveal">
+        <summary>¿Las personas conservan su progreso si dejan la empresa?</summary>
+        <p class="tbd">[Por definir]</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <nav class="foot-col" aria-label="Empresa">
+        <p class="foot-title">Empresa</p>
+        <ul>
+          <li><a href="/es/about">Nosotros</a></li>
+          <li><a href="/es/briefing">Blog</a></li>
+          <li><a href="/es/contact">Contacto</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Plataforma">
+        <p class="foot-title">Plataforma</p>
+        <ul>
+          <li><a href="/es/gauntlet#labs">Laboratorios</a></li>
+          <li><a href="/es/gauntlet#paths">Rutas de aprendizaje</a></li>
+          <li><a href="/es/resources">Recursos</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Legal">
+        <p class="foot-title">Legal</p>
+        <ul>
+          <li><a href="/es/privacy">Política de privacidad</a></li>
+          <li><a href="/es/terms">Términos del servicio</a></li>
+          <li><a href="/es/cookies">Política de cookies</a></li>
+          <li><a href="/es/security">Whitepaper de seguridad</a></li>
+          <li><a href="/es/disclosure">Divulgación de vulnerabilidades</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <p>© 2027 Bifrost DevOps. <span>Todos los derechos reservados.</span></p>
+      <p>
+        <span>Sitio hecho por Karen Gil</span> ·
+        <a href="https://nheradev.com" target="_blank" rel="noopener noreferrer">nheradev.com</a> ·
+        <span>Parte de mi portafolio</span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<div class="demo-band">
+  <div class="shell">
+    <span>Página de demostración para portafolio. Ningún dato es recogido ni enviado.</span>
+  </div>
+</div>
+
+<script src="/js/operations.js" defer></script>
+</body>
+</html>
